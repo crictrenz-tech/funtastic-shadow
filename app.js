@@ -317,17 +317,23 @@
               : ''
           }
         </div>
-        <div class="talent-node">
+        <div class="talent-node ${tier.best === 'left' ? 'talent-node--best' : ''}">
           ${tier.left.icon ? `<img src="${tier.left.icon}" alt="${tier.left.name}" class="talent-node-icon" />` : ''}
           <div>
-            <div class="talent-node-name">${tier.left.name}</div>
+            <div class="talent-node-head">
+              <span class="talent-node-name">${tier.left.name}</span>
+              ${tier.best === 'left' ? '<span class="best-talent-tag">&#9733; Best One</span>' : ''}
+            </div>
             ${tier.left.description ? `<div class="talent-node-desc">${tier.left.description}</div>` : ''}
           </div>
         </div>
-        <div class="talent-node">
+        <div class="talent-node ${tier.best === 'right' ? 'talent-node--best' : ''}">
           ${tier.right.icon ? `<img src="${tier.right.icon}" alt="${tier.right.name}" class="talent-node-icon" />` : ''}
           <div>
-            <div class="talent-node-name">${tier.right.name}</div>
+            <div class="talent-node-head">
+              <span class="talent-node-name">${tier.right.name}</span>
+              ${tier.best === 'right' ? '<span class="best-talent-tag">&#9733; Best One</span>' : ''}
+            </div>
             ${tier.right.description ? `<div class="talent-node-desc">${tier.right.description}</div>` : ''}
           </div>
         </div>
@@ -351,10 +357,26 @@
           </div>`
         : '';
 
+    const skins = hero.skins || [];
+    const weapons = hero.weapons || [];
+    const armoryHtml =
+      skins.length || weapons.length
+        ? `<div class="detail-card armory-card">
+            <div class="armory-header">
+              <h4>Skins &amp; Weapons (${skins.length} Skins &bull; ${weapons.length} Weapons)</h4>
+              <div class="armory-tabs" role="tablist" aria-label="Skins and Weapons">
+                <button type="button" class="armory-tab is-active" data-armory-tab="skins" role="tab" aria-selected="true">Skins (${skins.length})</button>
+                <button type="button" class="armory-tab" data-armory-tab="weapons" role="tab" aria-selected="false">Weapons (${weapons.length})</button>
+              </div>
+            </div>
+            <div id="armoryPanelContent"></div>
+          </div>`
+        : '';
+
     heroModalBody.innerHTML = `
       <div class="hero-modal-top-row">
         <div class="details-portrait-box" data-faction="${hero.faction}">
-          <img src="${hero.image}" alt="${hero.name}" />
+          <img src="${hero.image}" alt="${hero.name}" id="modalPortraitImg" />
         </div>
 
         <div class="hero-modal-top-right">
@@ -404,10 +426,13 @@
         talentTreeHtml
           ? `<div class="detail-card">
               <h4>Talents &amp; Upgrades</h4>
+              <p class="talent-meta-note">Community meta picks (<strong style="color:var(--gold-bright)">&#9733; Best One</strong>) based on r/ShadowFightArena &amp; competitive SF4 builds.</p>
               <div class="talent-tiers">${talentTreeHtml}</div>
             </div>`
           : ''
       }
+
+      ${armoryHtml}
 
       <div class="sw-pair-row">
         <div class="detail-card detail-card--strengths">
@@ -444,6 +469,118 @@
         ${triviaFactsHtml}
       </section>
     `;
+
+    // Wire interactive Skins & Weapons armory
+    const armoryContent = document.getElementById('armoryPanelContent');
+    const modalPortraitImg = document.getElementById('modalPortraitImg');
+    let activeArmoryTab = skins.length ? 'skins' : 'weapons';
+    let activeWeaponRarity = 'all';
+    let selectedSkinIdx = 0;
+
+    function renderArmory() {
+      if (!armoryContent) return;
+      if (activeArmoryTab === 'skins') {
+        armoryContent.innerHTML = `
+          <p class="armory-hint">Click any skin to preview it in the portrait above &bull; <strong style="color:var(--gold-bright)">&#9733; Popular</strong> marks community-favorite skins.</p>
+          <div class="skins-grid">
+            ${skins
+              .map(
+                (s, idx) => `
+              <button type="button" class="skin-item ${s.popular ? 'skin-item--popular' : ''} ${idx === selectedSkinIdx ? 'is-active' : ''}" data-skin-idx="${idx}">
+                <div class="skin-item-media">
+                  <img src="${s.image}" alt="${s.name}" loading="lazy" />
+                  <span class="skin-rarity-tag skin-rarity-tag--${s.rarity}">${s.rarity}</span>
+                  ${s.popular ? '<span class="skin-popular-tag">&#9733; Popular</span>' : ''}
+                </div>
+                <div class="skin-item-name">${s.name}</div>
+              </button>
+            `
+              )
+              .join('')}
+          </div>
+        `;
+        armoryContent.querySelectorAll('.skin-item').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            selectedSkinIdx = Number(btn.dataset.skinIdx);
+            const chosen = skins[selectedSkinIdx];
+            if (chosen && modalPortraitImg) {
+              modalPortraitImg.src = chosen.image;
+              modalPortraitImg.alt = `${hero.name} — ${chosen.name}`;
+            }
+            armoryContent.querySelectorAll('.skin-item').forEach((b) => {
+              b.classList.toggle('is-active', Number(b.dataset.skinIdx) === selectedSkinIdx);
+            });
+          });
+        });
+      } else {
+        const rarities = ['all', ...new Set(weapons.map((w) => w.rarity))];
+        const visibleWeapons =
+          activeWeaponRarity === 'all'
+            ? weapons
+            : weapons.filter((w) => w.rarity === activeWeaponRarity);
+        armoryContent.innerHTML = `
+          ${
+            rarities.length > 2
+              ? `<div class="weapon-rarity-filters">
+                  ${rarities
+                    .map(
+                      (r) =>
+                        `<button type="button" class="weapon-filter-pill ${r === activeWeaponRarity ? 'is-active' : ''}" data-wr="${r}">${r === 'all' ? `All (${weapons.length})` : r}</button>`
+                    )
+                    .join('')}
+                </div>`
+              : ''
+          }
+          <div class="weapons-grid">
+            ${visibleWeapons
+              .map(
+                (w) => `
+              <div class="weapon-item weapon-item--${w.rarity} ${w.popular ? 'weapon-item--popular' : ''}">
+                <div class="weapon-item-thumb">
+                  ${
+                    w.image
+                      ? `<img src="${w.image}" alt="${w.name}" loading="lazy" />`
+                      : `<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.92 5L5 6.92l6.17 6.17-1.41 1.41 1.42 1.42 1.41-1.41 1.41 1.41 1.42-1.42-1.41-1.41L20.18 6.5 18.76 5.08 12.59 11.25 6.92 5z"/></svg>`
+                  }
+                </div>
+                <div class="weapon-item-info">
+                  <div class="weapon-item-top">
+                    <span class="weapon-item-name">${w.name}</span>
+                    <span class="skin-rarity-tag skin-rarity-tag--${w.rarity}" style="position:static;">${w.rarity}</span>
+                    ${w.popular ? '<span class="weapon-popular-tag">&#9733; Popular</span>' : ''}
+                  </div>
+                  <div class="weapon-item-stats">${w.stats}</div>
+                  ${w.ability ? `<p class="weapon-item-ability">${w.ability}</p>` : ''}
+                  ${w.includedSkin ? `<span class="weapon-item-skin">Included with ${w.includedSkin}</span>` : ''}
+                </div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        `;
+        armoryContent.querySelectorAll('.weapon-filter-pill').forEach((pill) => {
+          pill.addEventListener('click', () => {
+            activeWeaponRarity = pill.dataset.wr;
+            renderArmory();
+          });
+        });
+      }
+    }
+
+    heroModalBody.querySelectorAll('.armory-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeArmoryTab = tab.dataset.armoryTab;
+        heroModalBody.querySelectorAll('.armory-tab').forEach((t) => {
+          const sel = t === tab;
+          t.classList.toggle('is-active', sel);
+          t.setAttribute('aria-selected', String(sel));
+        });
+        renderArmory();
+      });
+    });
+
+    if (armoryContent) renderArmory();
 
     heroModalBody.querySelectorAll('.hero-video-mini').forEach((btn) => {
       btn.addEventListener('click', () => {

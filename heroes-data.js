@@ -1,4 +1,4 @@
-// Shadow Fight 4: Arena — All 31 Playable Heroes (with Fandom Lore, Story Videos & Popular Gameplay)
+// Shadow Fight 4: Arena — All 31 Playable Heroes (with Fandom Lore, Popular Skins & Weapons, Meta Talents & Channel Videos)
 const SF4_HEROES = [
   {
     "slug": "kate",
@@ -58,7 +58,8 @@ const SF4_HEROES = [
           "name": "At the Ready",
           "icon": "assets/icons/Icon_ability_Liquidator_t_2_2.png",
           "description": "Kate deals a lot more damage from the start of a round until she gets hit."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -72,7 +73,8 @@ const SF4_HEROES = [
           "name": "Coup de Grâce",
           "icon": "assets/icons/Icon_ability_execution.png",
           "description": "If your opponent has less than 30% health, Kate's successful heavy attack will defeat them instantly."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -86,7 +88,8 @@ const SF4_HEROES = [
           "name": "Legionary Assault",
           "icon": "assets/icons/Icon_ability_DamageBonus.png",
           "description": "Blocked attacks deal extra damage and push the opponent further."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -100,7 +103,8 @@ const SF4_HEROES = [
           "name": "Never Surrender!",
           "icon": "assets/icons/Icon_ability_Liquidator_t_10_2.png",
           "description": "Kate's successful attacks restore her health if she has less than 30% health left."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -114,7 +118,8 @@ const SF4_HEROES = [
           "name": "Fate of Thirst",
           "icon": "assets/icons/Supershade.png",
           "description": "Successful attacks give additional shadow energy to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -150,6 +155,223 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Liquidator Private",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Liquidator_base.png",
+        "popular": false
+      },
+      {
+        "name": "Twilight Soldier",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Liquidator_R_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Dawnburner",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Liquidator_R_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Scourge Liquidator",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Liquidator_E_White.png",
+        "popular": true
+      },
+      {
+        "name": "Storm of the Wolf Valley",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Liquidator_E_Valkyrie.png",
+        "popular": true
+      },
+      {
+        "name": "Liquidator Captain",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Liquidator_S_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Forged Wyvern",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Liquidator_E_Forged.png",
+        "popular": false
+      },
+      {
+        "name": "Heretic Tormentor",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Liquidator_E_Forged_Rec_Joust.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Soldier",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Liquidator_E_Valkyrie_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Duty",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Liquidator_E_Forged_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Rippers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Liquidator Private",
+        "image": "assets/weapons/Wpn_Liquidator_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Dusk Rippers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Twilight Soldier",
+        "image": "assets/weapons/Wpn_Liquidator_C_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Heroic Deeds",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Liquidator Captain",
+        "image": "assets/weapons/Wpn_Liquidator_C_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Elders' Fingers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Scourge Liquidator",
+        "image": "assets/weapons/Wpn_Liquidator_C_White.png",
+        "popular": false
+      },
+      {
+        "name": "Fire and Drought",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Dawnburner",
+        "image": "assets/weapons/Wpn_Liquidator_C_Default_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Wolfhounds",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Storm of the Wolf Valley",
+        "image": "assets/weapons/Wpn_Liquidator_C_Gold_Rec_Valkyrie.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Swords",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Soldier",
+        "image": "assets/weapons/Wpn_Liquidator_C_Gold_Rec_Valkyrie_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Steel Wings",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Forged Wyvern",
+        "image": "assets/weapons/Wpn_Liquidator_C_Default_Rec_For.png",
+        "popular": false
+      },
+      {
+        "name": "Tradition of Torture",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Heretic Tormentor",
+        "image": "assets/weapons/Wpn_Liquidator_C_Gold_Rec_Joust.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Swords",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Duty",
+        "image": "assets/weapons/Wpn_Liquidator_C_Gold_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Crimson and Gold",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "Shadow Burning drains even more shadow energy from the opponent.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_Gold_Rec_Bronze.png",
+        "popular": false
+      },
+      {
+        "name": "Ravagers",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Heavy attack damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_base_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Courage",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_Gold_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Fear",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_Gold_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Black Galaxy Pledge",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_Gold_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Razors",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_R_Gold_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Trenchant Obsidian",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +10%",
+        "ability": "Successful weapon attacks have a chance of dealing additional damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Liquidator_E_Obsidians.png",
+        "popular": true
       }
     ]
   },
@@ -211,7 +433,8 @@ const SF4_HEROES = [
           "name": "Persistence",
           "icon": "assets/icons/Icon_ability_Ironclad_t_2_2.png",
           "description": "Ranged attacks by an opponent make Ironclad temporarily invincible."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -225,7 +448,8 @@ const SF4_HEROES = [
           "name": "Shadow Respite",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "Upon entering shadow form, Ironclad spends all of his Stubbornness Charges, restoring health for each of them."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -239,7 +463,8 @@ const SF4_HEROES = [
           "name": "Like A Rock",
           "icon": "assets/icons/Defensetalent.png",
           "description": "Ironclad doesn't fall when receiving a critical attack and gains 3 Stubbornness Charges."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -253,7 +478,8 @@ const SF4_HEROES = [
           "name": "Phenomenal Stubbornness",
           "icon": "assets/icons/PHENOMENAL_STUBBORNNESS_RT2.png",
           "description": "If Ironclad has less than a third of his health, he gradually gains 10 Stubbornness Charges."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -267,7 +493,8 @@ const SF4_HEROES = [
           "name": "High Pain Threshold",
           "icon": "assets/icons/Icon_ability_Ironclad_t_10_2.png",
           "description": "Stubbornness Charges increase defense against all types of damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -281,7 +508,8 @@ const SF4_HEROES = [
           "name": "Fate of Resistance",
           "icon": "assets/icons/Shadowshield.png",
           "description": "The Heroes on your team have increased protection against shadow abilities and their alternatives."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -317,6 +545,247 @@ const SF4_HEROES = [
         "duration": "9:04",
         "views": "664K views",
         "tag": "664K Viral PvP"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Defaulter",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Ironclad_base.png",
+        "popular": false
+      },
+      {
+        "name": "Frontrunner",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Ironclad_R_Orange.png",
+        "popular": false
+      },
+      {
+        "name": "Bully in White",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ironclad_E_Rust_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Sir-Milord de Ironclad",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_skin_hero_Ironclad_E_Fervor.png",
+        "popular": false
+      },
+      {
+        "name": "Vibrant Vanquisher",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ironclad_E_Gladiator_Rec_Holi.png",
+        "popular": false
+      },
+      {
+        "name": "Champion of the Pit",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ironclad_E_Rust.png",
+        "popular": true
+      },
+      {
+        "name": "Lionclaw the Punisher",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ironclad_E_Gladiator.png",
+        "popular": false
+      },
+      {
+        "name": "The Monument",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_ironclad_e_fervor_rec_patina.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Gladiator",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Ironclad_E_Gladiator_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Bedlam",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Raikichi_E_Fervor_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Ironclad, the Gold-blooded Beast",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Ironclad_L_Bull.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Reliable Punchers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Defaulter",
+        "image": "assets/weapons/Wpn_Ironclad_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Fancy Bashers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Frontrunner",
+        "image": "assets/weapons/Wpn_Ironclad_C_Orange.png",
+        "popular": false
+      },
+      {
+        "name": "Concussion",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Champion of the Pit",
+        "image": "assets/weapons/Wpn_Ironclad_C_Rust.png",
+        "popular": false
+      },
+      {
+        "name": "His Walkin' Gloves",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Bully in White",
+        "image": "assets/weapons/Wpn_Ironclad_C_Rust_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Maw Shredders",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Lionclaw the Punisher",
+        "image": "assets/weapons/Wpn_Ironclad_C_Default_Rec_Gladiator.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Gloves",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Gladiator",
+        "image": "assets/weapons/Wpn_Ironclad_C_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Nobleman's Gloves",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Sir-Milord de Ironclad",
+        "image": "assets/weapons/Wpn_Ironclad_C_Fervor.png",
+        "popular": false
+      },
+      {
+        "name": "Paint-Throwers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Vibrant Vanquisher",
+        "image": "assets/weapons/Wpn_Ironclad_C_Base_Rec_Holi.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Fists",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Bedlam",
+        "image": "assets/weapons/Wpn_Ironclad_C_Fervor_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Pigeon Swatters",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "The Monument",
+        "image": "assets/weapons/Wpn_ironclad_c_base_rec_patina.png",
+        "popular": false
+      },
+      {
+        "name": "Brutal Bouncers",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Ironclad takes less damage from attacks when he is unbreakable.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_Default_Rec_Chess.png",
+        "popular": false
+      },
+      {
+        "name": "Furious Fists",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "Shadow energy gain is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_Pattern.png",
+        "popular": false
+      },
+      {
+        "name": "Meaning Destroyers",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Fists",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Detachment",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_Default_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Two Leeches",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_Base_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Recklessness",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_R_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "In-Your-Face Thrusters",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "Ironclad travels a longer distance when he uses a heavy attack.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ironclad_E_Puffer.png",
+        "popular": true
+      },
+      {
+        "name": "Dead End and Wrong Turn",
+        "rarity": "Epic",
+        "stats": "Shadow +10% • Defense +5%",
+        "ability": "Ironclad's Shadow Abilities are enhanced: Legionary Jump creates cracks that detonate with a delay, and Shadow Charge covers a larger area.",
+        "includedSkin": "Ironclad, the Gold-blooded Beast",
+        "image": "assets/weapons/Wpn_Ironclad_E_Minotaur.png",
+        "popular": true
       }
     ]
   },
@@ -378,7 +847,8 @@ const SF4_HEROES = [
           "name": "Aggression",
           "icon": "assets/icons/Icon_ability_Bulwark_t_4_1.png",
           "description": "If the opponent has 10 Fractures, Bulwark's damage increases."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -392,7 +862,8 @@ const SF4_HEROES = [
           "name": "Heated Gun",
           "icon": "assets/icons/Icon_ability_Bulwark_t_4_2.png",
           "description": "Bulwark's gun deals critical damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -406,7 +877,8 @@ const SF4_HEROES = [
           "name": "Inevitability",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Bulwark puts Fractures on the opponent, even when his attacks are blocked."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -420,7 +892,8 @@ const SF4_HEROES = [
           "name": "Persistent Bone Breaker",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Bulwark can now put an unlimited number of Fractures on his opponent."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -434,7 +907,8 @@ const SF4_HEROES = [
           "name": "Assault Fortress",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "When Bulwark enters shadow form, the Shadow Fortress activates."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -448,7 +922,8 @@ const SF4_HEROES = [
           "name": "Fate of Resistance",
           "icon": "assets/icons/Shadowshield.png",
           "description": "The Heroes on your team have increased protection against shadow abilities and their alternatives."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -485,6 +960,223 @@ const SF4_HEROES = [
         "views": "Short",
         "tag": "Short Highlight",
         "isShort": true
+      }
+    ],
+    "skins": [
+      {
+        "name": "Shadow Suppressor",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Bulwark_base.png",
+        "popular": false
+      },
+      {
+        "name": "Burning Protector",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Bulwark_R_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Blue Baron",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Bulwark_R_Jewel.png",
+        "popular": false
+      },
+      {
+        "name": "Golden Eraser",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Bulwark_E_Gold.png",
+        "popular": true
+      },
+      {
+        "name": "Fortune's Favorite",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Bulwark_E_Clover.png",
+        "popular": false
+      },
+      {
+        "name": "Jarl of the Frozen Sea",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Bulwark_E_Snow.png",
+        "popular": true
+      },
+      {
+        "name": "Scarlet Rampart",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Bulwark_R_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Ember Peacemaker",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Bulwark_E_Clover_Rec_Chill.png",
+        "popular": false
+      },
+      {
+        "name": "Martyr of the Thicket",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Bulwark_E_Ivy.png",
+        "popular": false
+      },
+      {
+        "name": "Mighty Protector",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Bulwark_E_Snow_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Protector's Kit",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Shadow Suppressor",
+        "image": "assets/weapons/Wpn_Bulwark_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Eraser's Tools",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Golden Eraser",
+        "image": "assets/weapons/Wpn_Bulwark_C_Golden.png",
+        "popular": false
+      },
+      {
+        "name": "Scarlet Valor",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Scarlet Rampart",
+        "image": "assets/weapons/Wpn_Bulwark_C_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Fortune's Blessing",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_C_base_Rec_Clover.png",
+        "popular": false
+      },
+      {
+        "name": "Solar Flare",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Burning Protector",
+        "image": "assets/weapons/Wpn_Bulwark_C_Default_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Cold Welcome",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Jarl of the Frozen Sea",
+        "image": "assets/weapons/Wpn_Bulwark_C_base_Rec_Snow.png",
+        "popular": false
+      },
+      {
+        "name": "Lucky Flail",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Blue Baron",
+        "image": "assets/weapons/Wpn_Bulwark_C_base_Rec_Jewel.png",
+        "popular": false
+      },
+      {
+        "name": "Elite Flail and Shield",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Mighty Protector",
+        "image": "assets/weapons/Wpn_Bulwark_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Servants of the Law",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Ember Peacemaker",
+        "image": "assets/weapons/Wpn_Bulwark_C_Default_Rec_Chill.png",
+        "popular": false
+      },
+      {
+        "name": "Deadfall",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Martyr of the Thicket",
+        "image": "assets/weapons/Wpn_Bulwark_C_base_Rec_Ivy.png",
+        "popular": false
+      },
+      {
+        "name": "Bastion and Cannonball",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Jack Bulwark takes less damage from blocked attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_R_Golden_Rec_Gray.png",
+        "popular": false
+      },
+      {
+        "name": "Havoc",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "An opponent with Fractures takes more damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_R_base_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Flail",
+        "rarity": "Rare",
+        "stats": "Attack +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_R_Gold_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Madness",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "New Horizons",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "When using a ranged attack in VS FRIEND mode, a cloud of steam shoots out of Bulwark's pistol instead of a bullet.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_R_Base_Rec_Steam.png",
+        "popular": false
+      },
+      {
+        "name": "Offensive Defense",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "By blocking an attack with Shadow Fortress, Bulwark's shield throws the opponent back and deals some damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_E_Pike.png",
+        "popular": true
+      },
+      {
+        "name": "Temporal Core",
+        "rarity": "Epic",
+        "stats": "Shadow +7% • Defense +8%",
+        "ability": "Bulwark's heavy attack or upper shadow ability leaves a crater on the ground, which deals damage to the opponent.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Bulwark_E_Streak.png",
+        "popular": true
       }
     ]
   },
@@ -551,7 +1243,8 @@ const SF4_HEROES = [
           "name": "Shield of Healing",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "Helga gradually restores her health while the Shield of Light is active."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -565,7 +1258,8 @@ const SF4_HEROES = [
           "name": "Light in the Shadows",
           "icon": "assets/icons/Icon_ability_Helga_t_radiance.png",
           "description": "While her opponent is in shadow form, an aura of searing light burns around Helga, causing damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -579,7 +1273,8 @@ const SF4_HEROES = [
           "name": "Shining Might",
           "icon": "assets/icons/Attacktalent.png",
           "description": "Shining Dash damage is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -593,7 +1288,8 @@ const SF4_HEROES = [
           "name": "Righteous Wrath",
           "icon": "assets/icons/attributelight.png",
           "description": "When an opponent enters shadow form, Helga gains a full charge of the Power of Light."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -607,7 +1303,8 @@ const SF4_HEROES = [
           "name": "Repentance",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Smite knocks down the opponent on hit."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -621,7 +1318,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -650,6 +1348,256 @@ const SF4_HEROES = [
         "duration": "7:34",
         "views": "4.9K views",
         "tag": "Pro Guide"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Abdicator",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Helga_base.png",
+        "popular": false
+      },
+      {
+        "name": "Tower's Novice",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Helga_R_Unsight.png",
+        "popular": false
+      },
+      {
+        "name": "Knight of the Tender Light",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Helga_R_Valentine.png",
+        "popular": false
+      },
+      {
+        "name": "High Abdicator",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Paladin.png",
+        "popular": true
+      },
+      {
+        "name": "Throne Keeper",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Phoenix_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Dreadmoon's Luminary",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "Amber Phoenix",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Phoenix.png",
+        "popular": true
+      },
+      {
+        "name": "Daybreak Angel",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Phoenix_Rec_Glory.png",
+        "popular": false
+      },
+      {
+        "name": "Warrior of the Blooming Tree",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Helga_E_Vampire_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "The Saint of Bright Swords",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_helga_e_duellist.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Priestess",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Helga_E_Vampire_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Ceremonial Blade",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Abdicator",
+        "image": "assets/weapons/Wpn_Helga_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Beam of Light",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "High Abdicator",
+        "image": "assets/weapons/Wpn_Helga_C_Paladin.png",
+        "popular": false
+      },
+      {
+        "name": "Diligence",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_C_Unsight.png",
+        "popular": false
+      },
+      {
+        "name": "Phoenix Tear",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Amber Phoenix",
+        "image": "assets/weapons/Wpn_Helga_C_base_Rec_Phoenix.png",
+        "popular": false
+      },
+      {
+        "name": "Oath",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Throne Keeper",
+        "image": "assets/weapons/Wpn_Helga_C_Phoenix_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Blade of Love",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Knight of the Tender Light",
+        "image": "assets/weapons/Wpn_Helga_C_base_Rec_Valentine.png",
+        "popular": false
+      },
+      {
+        "name": "Crimson Dawn",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_C_Paladin_Rec_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Blade",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Flawless Priestess",
+        "image": "assets/weapons/Wpn_Helga_C_Paladin_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Dispeller of Night",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Daybreak Angel",
+        "image": "assets/weapons/Wpn_Helga_C_Paladin_Rec_Glory.png",
+        "popular": false
+      },
+      {
+        "name": "Falling Petal",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Warrior of the Blooming Tree",
+        "image": "assets/weapons/Wpn_Helga_C_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Perfect and Sharp",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "The Saint of Bright Swords",
+        "image": "assets/weapons/Wpn_helga_c_base_rec_duellist.png",
+        "popular": false
+      },
+      {
+        "name": "Lustre",
+        "rarity": "Rare",
+        "stats": "Light +7% • Defense +3%",
+        "ability": "Helga recovers extra health each time she restores health.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_Paladin_Rec_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Vow of Guardianship",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Helga takes less damage from blocks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_December.png",
+        "popular": false
+      },
+      {
+        "name": "Defender of Knowledge",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Light +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Blade",
+        "rarity": "Rare",
+        "stats": "Light +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_Paladin_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Gullibility",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Light +3% • Defense +3%",
+        "ability": "Helga restores her health when using Shining Dashes.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_Paladin_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Spark of Diligence",
+        "rarity": "Rare",
+        "stats": "Defense +10%",
+        "ability": "The lower your health, the less physical damage you take. This effect is doubled if your opponent is also fighting with a weapon from the Bamboo Fair.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_R_base_Rec_Bamboo.png",
+        "popular": false
+      },
+      {
+        "name": "Moonwing",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Light +7%",
+        "ability": "Jumping up or forward grants Moon's Blessing, temporarily increasing all damage dealt.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_helga_r_paladin_rec_midautumn.png",
+        "popular": false
+      },
+      {
+        "name": "Shining Determination",
+        "rarity": "Epic",
+        "stats": "Light +10% • Defense +5%",
+        "ability": "Helga's sword damage is temporary increased after using Shining Dash.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_E_White_Star.png",
+        "popular": true
+      },
+      {
+        "name": "Sanguine Nemesis",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "Upon a successful opponent's attack, Helga's sword fills with blood. Its swings in the following combo are accompanied by a damage dealing trail.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Helga_E_Black_Star.png",
+        "popular": true
       }
     ]
   },
@@ -716,7 +1664,8 @@ const SF4_HEROES = [
           "name": "Will Destruction",
           "icon": "assets/icons/Icon_ability_Sarge_Floorfall_Upgrade.png",
           "description": "The duration of the Will Suppression is increased. The amount of bonus damage that the opponent takes is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -730,7 +1679,8 @@ const SF4_HEROES = [
           "name": "Unstoppable",
           "icon": "assets/icons/Icon_ability_healing.png",
           "description": "While Sarge is Invulnerable, he gradually restores his health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -744,7 +1694,8 @@ const SF4_HEROES = [
           "name": "Shadow Training",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "Shadow form duration is increased."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -758,7 +1709,8 @@ const SF4_HEROES = [
           "name": "Perseverance",
           "icon": "assets/icons/Icon_ability_Sarge_Explosive_Invulnerability.png",
           "description": "If Sarge receives an attack while he is Invulnerable, an explosion will burst around him, stunning the enemy and dealing damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -772,7 +1724,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -808,6 +1761,259 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Legion Commander",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Sarge_base.png",
+        "popular": false
+      },
+      {
+        "name": "The Hand of Elders",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Sarge_R_Dark.png",
+        "popular": false
+      },
+      {
+        "name": "Capital Savior",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Jailer_Rec_Boss.png",
+        "popular": true
+      },
+      {
+        "name": "Drevar of the Falcon's Gorge",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Viking.png",
+        "popular": false
+      },
+      {
+        "name": "Dire Metamorphosis",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Chitin.png",
+        "popular": false
+      },
+      {
+        "name": "Soul Warden",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Jailer.png",
+        "popular": true
+      },
+      {
+        "name": "Legion's Frost Shield",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Chitin_Rec_Winter.png",
+        "popular": false
+      },
+      {
+        "name": "Blonde Nostalgia",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Sarge_E_Sunny.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Commander",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Sarge_E_Viking_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Discipline",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Sarge_E_Chitin_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Squad Leader's Hammers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Legion Commander",
+        "image": "assets/weapons/Wpn_Sarge_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Knee Crushers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "The Hand of Elders",
+        "image": "assets/weapons/Wpn_Sarge_C_Dark.png",
+        "popular": false
+      },
+      {
+        "name": "Warden's Hammers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Soul Warden",
+        "image": "assets/weapons/Wpn_Sarge_C_base_Rec_Jailer.png",
+        "popular": false
+      },
+      {
+        "name": "Capital Boulders",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Capital Savior",
+        "image": "assets/weapons/Wpn_Sarge_C_Jailer_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Hope of the North",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_C_base_Rec_Viking.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Hammers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Commander",
+        "image": "assets/weapons/Wpn_Sarge_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Symbiosis",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Dire Metamorphosis",
+        "image": "assets/weapons/Wpn_Sarge_C_Patterns_Rec__hitin.png",
+        "popular": false
+      },
+      {
+        "name": "Permafrost Pioneers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_C_Patterns_Rec_Winter__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Bashers",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Discipline",
+        "image": "assets/weapons/wpn_Sarge_C_Patterns_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Past Glory",
+        "rarity": "Common",
+        "stats": "Defense +5%",
+        "ability": "",
+        "includedSkin": "Blonde Nostalgia",
+        "image": "assets/weapons/Wpn_Sarge_C_Patterns_Rec_Sunny.png",
+        "popular": false
+      },
+      {
+        "name": "Straight Hitters",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "The damage of critical attacks is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns.png",
+        "popular": false
+      },
+      {
+        "name": "Tyranny",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Will Suppression makes an opponent take more damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Rumbling Words",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Hammers",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The Hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Ambition",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Vitality Crushers",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Force of Gravity",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Pile Drivers",
+        "rarity": "Rare",
+        "stats": "Defense +10%",
+        "ability": "The lower your health, the less physical damage you take. This effect is doubled if your opponent is also fighting with a weapon from the Bamboo Fair.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_R_Patterns_Rec_Bamboo.png",
+        "popular": false
+      },
+      {
+        "name": "Deathcaps",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Knocking down your opponent or attacking them on the ground deals bonus damage with poisonous spores.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_sarge_r_lord_rec_mycelium_council.png",
+        "popular": false
+      },
+      {
+        "name": "Detonators",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "Spinning attacks or attacks, that hit the ground, are accompanied by explosions.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Sarge_E_Burn.png",
+        "popular": true
+      },
+      {
+        "name": "Prison of Souls",
+        "rarity": "Epic",
+        "stats": "Shadow +10% • Defense +5%",
+        "ability": "When you enter the shadow form, the opponent is dragged towards you and continues to be pulled until the shadow form ends.",
+        "includedSkin": "",
+        "image": "",
+        "popular": true
       }
     ]
   },
@@ -864,7 +2070,8 @@ const SF4_HEROES = [
           "name": "Shadow Warrior",
           "icon": "assets/icons/Icon_ability_SE_accumulation.png",
           "description": "Marcus gets more shadow energy for his successful attacks."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -878,7 +2085,8 @@ const SF4_HEROES = [
           "name": "Glitch-Block",
           "icon": "assets/icons/Icon_glitchblock.png",
           "description": "When Marcus enters Glitch state, his next weapon attack will break through the opponent's block."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -892,7 +2100,8 @@ const SF4_HEROES = [
           "name": "Power Through Pain",
           "icon": "assets/icons/Icon_power_through_pain.png",
           "description": "The first time you enter Glitch state, Marcus' random attribute is enhanced. Each subsequent entry into the Glitch state further enhances this attribute."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -906,7 +2115,8 @@ const SF4_HEROES = [
           "name": "Heart of Peace",
           "icon": "assets/icons/Icon_heart_of_peace.png",
           "description": "When Marcus dodges an attack using a Glitch or blocks an attack with invincibility, he restores his health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -920,7 +2130,8 @@ const SF4_HEROES = [
           "name": "Fate of Thirst",
           "icon": "assets/icons/Supershade.png",
           "description": "Successful attacks give additional shadow energy to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -956,6 +2167,277 @@ const SF4_HEROES = [
         "duration": "9:04",
         "views": "664K views",
         "tag": "Popular PvP"
+      }
+    ],
+    "skins": [
+      {
+        "name": "General of the Legion",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Marcus_base.png",
+        "popular": false
+      },
+      {
+        "name": "Leader of the Crimson Army",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Marcus_R_Winy.png",
+        "popular": false
+      },
+      {
+        "name": "Shadow Lord",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Lord.png",
+        "popular": true
+      },
+      {
+        "name": "Master of the Hunt",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Lord_Rec_Fall.png",
+        "popular": false
+      },
+      {
+        "name": "Bugmarcus..?",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Magma_Rec_Glitch.png",
+        "popular": false
+      },
+      {
+        "name": "Knight of the Golden Thorns",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Royal.png",
+        "popular": false
+      },
+      {
+        "name": "Magmarcus",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Magma.png",
+        "popular": true
+      },
+      {
+        "name": "Eternal War General",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Veteran.png",
+        "popular": false
+      },
+      {
+        "name": "Meridian Watcher",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Marcus_E_Veteran_Rec_Nouveau.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless General",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Marcus_E_Veteran_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Old-TimerGeneral's Sword",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "General of the Legion",
+        "image": "assets/weapons/Wpn_Marcus_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Dragonslayer",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Shadow Lord",
+        "image": "assets/weapons/Wpn_Marcus_C_Lord.png",
+        "popular": false
+      },
+      {
+        "name": "Bravery",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Leader of the Crimson Army",
+        "image": "assets/weapons/Wpn_Marcus_C_Winy.png",
+        "popular": false
+      },
+      {
+        "name": "Golden Thorns Justice",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Knight of the Golden Thorns",
+        "image": "assets/weapons/Wpn_Marcus_C_Royal.png",
+        "popular": false
+      },
+      {
+        "name": "Fire of the Legion",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Magmarcus",
+        "image": "assets/weapons/Wpn_Marcus_C_base_Rec_Magma.png",
+        "popular": false
+      },
+      {
+        "name": "Fall Thunder",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Master of the Hunt",
+        "image": "assets/weapons/Wpn_Marcus_C_Lord_Rec_Fall.png",
+        "popular": false
+      },
+      {
+        "name": "Last Hope",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Eternal War General",
+        "image": "assets/weapons/Wpn_Marcus_C_Default_Rec_Veteran.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Giant Sword",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless General",
+        "image": "assets/weapons/wpn_Marcus_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Bugmarion..?",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Bugmarcus..?",
+        "image": "assets/weapons/wpn_Marcus_C_Lord_Rec_Glitch.png",
+        "popular": false
+      },
+      {
+        "name": "Afternoon Swelter",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Meridian Watcher",
+        "image": "assets/weapons/Wpn_Marcus_C_Base_Rec_Nouveau.png",
+        "popular": false
+      },
+      {
+        "name": "Shadow Razor",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "The amount of shadow energy Marcus receives from his attack is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Brown.png",
+        "popular": false
+      },
+      {
+        "name": "Onyx",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "As long as Through the Glitch ability is active, all of Marcus' attacks deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_base_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Glory",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Memories",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Praying Constellations",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Long Night",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Steel Ninja",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "In VS FRIEND mode, Marcus uses his fists instead of his sword.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_promo_1.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Monolith",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Labor Prowess",
+        "rarity": "Rare",
+        "stats": "Defense +10%",
+        "ability": "The lower your health, the less physical damage you take. This effect is doubled if your opponent is also fighting with a weapon from the Bamboo Fair.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_base_Rec_Bamboo.png",
+        "popular": false
+      },
+      {
+        "name": "Library Sentinel",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_R_Lord_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Heart Rot",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Knocking down your opponent or attacking them on the ground deals bonus damage with poisonous spores.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_marcus_r_lord_rec_mycelium_council.png",
+        "popular": false
+      },
+      {
+        "name": "Magmarion",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +10%",
+        "ability": "A successful heavy attack sets the opponent on fire.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_E_Lava.png",
+        "popular": false
+      },
+      {
+        "name": "Precept of the Legion",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +5% • Defense +5%",
+        "ability": "All healing effects restore more health to Marcus. When Marcus is invincible, he gradually recovers his health.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Marcus_E_Knight.png",
+        "popular": true
       }
     ]
   },
@@ -1022,7 +2504,8 @@ const SF4_HEROES = [
           "name": "Sizzling Iris Petals",
           "icon": "assets/icons/SIZZLING_IRIS_PETALS_RT.png",
           "description": "New Shadow Ability: Gideon throws out some petals which deal increased damage, knocking back the opponent and temporarily lowering their defense."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -1036,7 +2519,8 @@ const SF4_HEROES = [
           "name": "When Gideon fulfills a",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "Contract, he restores some health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -1050,7 +2534,8 @@ const SF4_HEROES = [
           "name": "Cycle of Blood and Gold",
           "icon": "assets/icons/CYCLE_OF_BLOOD_AND_GOLD_RT.png",
           "description": "When Gideon fulfills a Contract, after a short delay, he designates his opponent as the Contract Target again."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -1064,7 +2549,8 @@ const SF4_HEROES = [
           "name": "Shadow Embrace",
           "icon": "assets/icons/SHADOW_EMBRACE_RT.png",
           "description": "Guardian Specter's duration and effectiveness are increased."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -1078,7 +2564,8 @@ const SF4_HEROES = [
           "name": "Waltz of Lead",
           "icon": "assets/icons/WALTS_OF_LEAD_RT.png",
           "description": "Gideon instantly reloads his rifle upon designating the opponent as the Contract Target."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -1092,7 +2579,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -1128,6 +2616,154 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Soul Collector",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Gideon_default.png",
+        "popular": false
+      },
+      {
+        "name": "Carnivorous Socialite",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Gideon_E_Mask.png",
+        "popular": true
+      },
+      {
+        "name": "Aristocrat of the Prairies",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_skin_hero_Gideon_R_Cowboy.png",
+        "popular": false
+      },
+      {
+        "name": "Polar Pioneer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Gideon_E_Forwarder.png",
+        "popular": false
+      },
+      {
+        "name": "Cursed by the Hunger",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_gideon_e_raider.png",
+        "popular": true
+      },
+      {
+        "name": "Sovereign of Luxury",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Gideon_E_Mask_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Josephine",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Soul Collector",
+        "image": "assets/weapons/Wpn_Gideon_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Mademoiselle Valerie",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Carnivorous Socialite",
+        "image": "assets/weapons/Wpn_Gideon_C_Default_Rec_Mask.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Eris",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Luxury",
+        "image": "assets/weapons/Wpn_Gideon_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Freya the Encouraging",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Polar Pioneer",
+        "image": "assets/weapons/Wpn_Gideon_C_Base_Rec_Forwarder.png",
+        "popular": false
+      },
+      {
+        "name": "Daredevil Dusty",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Aristocrat of the Prairies",
+        "image": "assets/weapons/Wpn_Gideon_C_Base_Rec_Cowboy.png",
+        "popular": false
+      },
+      {
+        "name": "Carnivorous Caroline",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Cursed by the Hunger",
+        "image": "assets/weapons/Wpn_gideon_c_base_rec_raider.png",
+        "popular": false
+      },
+      {
+        "name": "Assassination Plot",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "When you have accumulated a full bar of shadow energy, the next successful series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_R_Base_Rec_Cobra.png",
+        "popular": false
+      },
+      {
+        "name": "Lady of the Azure Wave",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Arrogance",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_R_Default_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Reliable Contractor",
+        "rarity": "Rare",
+        "stats": "Defense +10%",
+        "ability": "The lower your health, the less physical damage you take. This effect is doubled if your opponent is also fighting with a weapon from the Bamboo Fair.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_R_base_Rec_Bamboo.png",
+        "popular": false
+      },
+      {
+        "name": "Frida the Fire Worshiper",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "After using a ranged attack or upper shadow ability, attacks with the weapon temporarily deal more damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_E_Fiery.png",
+        "popular": true
+      },
+      {
+        "name": "Bloodthirsty Maxine",
+        "rarity": "Epic",
+        "stats": "Shadow +10% • Defense +5%",
+        "ability": "Gideon's rifle now has two charges. Each bullet inflicts Wounds on the opponent, which deal damage over time. The Wounds effect stacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Gideon_E_Hunter.png",
+        "popular": true
       }
     ]
   },
@@ -1194,7 +2830,8 @@ const SF4_HEROES = [
           "name": "Guided Be the Lost",
           "icon": "assets/icons/INQUISITOR_RT_1.png",
           "description": "Attacking opponents marked with Stigmata increases the damage dealt by its Flash."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -1208,7 +2845,8 @@ const SF4_HEROES = [
           "name": "Banishing Blasphemy",
           "icon": "assets/icons/INQUISITOR_RT_2.png",
           "description": "The opponent receives Stigmata upon entering shadow form. If Stigmata is already applied, it flashes instead."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -1222,7 +2860,8 @@ const SF4_HEROES = [
           "name": "After a short while,",
           "icon": "assets/icons/INQUISITOR_RT_3.png",
           "description": "Salvation smites the same spot again."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -1236,7 +2875,8 @@ const SF4_HEROES = [
           "name": "Righteousness",
           "icon": "assets/icons/INQUISITOR_RT_4.png",
           "description": "When Salvation hits an opponent, the Grand Inquisitor gains up to 12 Blessings. Each Blessing increases his defense and that of his allies."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -1250,7 +2890,8 @@ const SF4_HEROES = [
           "name": "Sacred Euphoria",
           "icon": "assets/icons/INQUISITOR_RT_5.png",
           "description": "The Grand Inquisitor restores health when dealing Light damage to an opponent."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -1264,7 +2905,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -1291,6 +2933,49 @@ const SF4_HEROES = [
         "duration": "12:50",
         "views": "Best Fights",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "His Radiance",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_inquisitor_base.png",
+        "popular": false
+      },
+      {
+        "name": "Hierophant of the First Word",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_inquisitor_r_black.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Hand of Light",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "His Radiance",
+        "image": "assets/weapons/Wpn_inquisitor_c_base.png",
+        "popular": false
+      },
+      {
+        "name": "Primordial Testament",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Hierophant of the First Word",
+        "image": "assets/weapons/Wpn_inquisitor_c_base_rec_black.png",
+        "popular": false
+      },
+      {
+        "name": "Reckoning",
+        "rarity": "Rare",
+        "stats": "Light +5% • Defense +5%",
+        "ability": "An opponent with Stigmata deals reduced damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_inquisitor_r_base_rec_faint.png",
+        "popular": true
       }
     ]
   },
@@ -1357,7 +3042,8 @@ const SF4_HEROES = [
           "name": "Withering Pilum",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "After performing a successful ranged attack, the King of the Legion regains some of his health."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -1371,7 +3057,8 @@ const SF4_HEROES = [
           "name": "Nightmare",
           "icon": "assets/icons/Icon_ability_Legion_King_Start_Damage.png",
           "description": "From the start of the round and until the King of the Legion takes damage, all his attacks deal increased shadow damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -1385,7 +3072,8 @@ const SF4_HEROES = [
           "name": "Ceaseless Night",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "Shadow form duration is increased."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -1399,7 +3087,8 @@ const SF4_HEROES = [
           "name": "Blasphemous Oath",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "All damage dealt by the King of the Legion in the Dark Incarnation restore his temporary health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -1413,7 +3102,8 @@ const SF4_HEROES = [
           "name": "Sovereignty of the Damned",
           "icon": "assets/icons/Icon_ability_Monk_t_10_2.png",
           "description": "The Sacrificial Pact now allows the King of the Legion to instantly transform his health into shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -1427,7 +3117,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -1463,6 +3154,193 @@ const SF4_HEROES = [
         "duration": "9:12",
         "views": "Best Fights",
         "tag": "Best Fights"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Overlord",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_King_base.png",
+        "popular": false
+      },
+      {
+        "name": "Regal Purple",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_King_R_Viny.png",
+        "popular": false
+      },
+      {
+        "name": "Flaming Ruler",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Legion_King_R_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Lord of the Dreadmoon",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Legion_King_E_Bone.png",
+        "popular": true
+      },
+      {
+        "name": "Devourer of the Will",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Legion_King_E_Bone_Rec_Lich.png",
+        "popular": false
+      },
+      {
+        "name": "Paragon",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Legion_King_E_Prince.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Necromancer",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Legion_King_E_Prince_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "King of the Legion, the Founder",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Legion_King_L_Castle.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Sword of the Damned",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Overlord",
+        "image": "assets/weapons/Wpn_Legion_King_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Conqueror",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Regal Purple",
+        "image": "assets/weapons/Wpn_Legion_King_C_base_Rec_Viny.png",
+        "popular": false
+      },
+      {
+        "name": "Right Hand Aflame",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Flaming Ruler",
+        "image": "assets/weapons/Wpn_Legion_King_C_Default_Rec_Boss.png",
+        "popular": false
+      },
+      {
+        "name": "Ashes of the Past",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Lord of the Dreadmoon",
+        "image": "assets/weapons/Wpn_Legion_King_C_base_Rec_Bone.png",
+        "popular": false
+      },
+      {
+        "name": "Verdict",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Devourer of the Will",
+        "image": "assets/weapons/Wpn_Legion_King_C_Bone_Rec_Lich.png",
+        "popular": false
+      },
+      {
+        "name": "Golden Age",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Paragon",
+        "image": "assets/weapons/Wpn_Legion_King_C_base_Rec_Prince.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Claymore",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Necromancer",
+        "image": "assets/weapons/Wpn_Legion_King_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Sword",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_LegionKing_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Remorse",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Legion_King_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Insatiable Darkness",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "Attacks in shadow form restore more health to the King of the Legion.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Legion_King_R_Default_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "End of Eternity",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Legion_King_R_Default_Rec_Star__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Night's Verdict",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Jumping up or forward grants Moon's Blessing, temporarily increasing all damage dealt.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_legion_king_r_base_rec_midautumn.png",
+        "popular": false
+      },
+      {
+        "name": "Requiem",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "Upon receiving lethal damage in the Dark Incarnation, the King of the Legion temporarily becomes incorporeal, with the ability to use physical attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_Legion_King_E_Witchblade.png",
+        "popular": false
+      },
+      {
+        "name": "Banefall",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +10%",
+        "ability": "The King of the Legion absorbs the opponent's Soul Fragments with a successful sword attack. A successful spinning attack consumes all Fragments and deals additional damage based on their accumulated amount.",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_Legion_King_E_Abyssblade.png",
+        "popular": true
+      },
+      {
+        "name": "Oathbound",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +5% • Defense +5%",
+        "ability": "Successful shadow abilities and weapon attacks in shadow form grant the King up to five Oaths. When the King takes damage outside of shadow form, an Oath is fulfilled -calling forth a Legionnaire's soul to shield him, partly absorb the damage, and restore the King's shadow energy.",
+        "includedSkin": "King of the Legion, the Founder",
+        "image": "assets/weapons/Wpn_Legion_King_E_Castle.png",
+        "popular": true
       }
     ]
   },
@@ -1529,7 +3407,8 @@ const SF4_HEROES = [
           "name": "Survival of the Fittest",
           "icon": "assets/icons/RT_1_Nonna.png",
           "description": "If the opponent has less than 25% health, a successful True Shape attack instantly defeats them."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -1543,7 +3422,8 @@ const SF4_HEROES = [
           "name": "Hot Blood",
           "icon": "assets/icons/RT_2_Nonna.png",
           "description": "When Nonna is low on health, she is invulnerable when entering Flame form."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -1557,7 +3437,8 @@ const SF4_HEROES = [
           "name": "A Beast Hungry as Flame",
           "icon": "assets/icons/RT_3_Nonna.png",
           "description": "The more Flames Nonna has when entering Flame Form, the more damage her True Shape attacks will deal."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -1571,7 +3452,8 @@ const SF4_HEROES = [
           "name": "Flame Tongues",
           "icon": "assets/icons/GOLDEN_HARMONY_RT.png",
           "description": "If the ranged attack was successful, it recharges immediately after Owl returns."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -1585,7 +3467,8 @@ const SF4_HEROES = [
           "name": "Legends of the Northlands",
           "icon": "assets/icons/RT_5_Nonna.png",
           "description": "If Nonna did not reactivate the ranged attack, the Fire spirit in the form of an Owl will return on its own."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -1599,7 +3482,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -1635,6 +3519,115 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Northern Chieftain",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Nonna_base.png",
+        "popular": false
+      },
+      {
+        "name": "Silver Oak",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Nonna_R_Celtic.png",
+        "popular": false
+      },
+      {
+        "name": "Skald of Death",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Nonna_E_Valkyrie.png",
+        "popular": true
+      },
+      {
+        "name": "Haunted Warlady",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Nonna_E_Valkyrie_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Monarch's Demise",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Northern Chieftain",
+        "image": "assets/weapons/Wpn_Nonna_C_Base.png",
+        "popular": false
+      },
+      {
+        "name": "Proud Tree Splitter",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Silver Oak",
+        "image": "assets/weapons/Wpn_Nonna_C_Base_Rec_Celtic.png",
+        "popular": false
+      },
+      {
+        "name": "Fatal Kenning",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Skald of Death",
+        "image": "assets/weapons/Wpn_Nonna_C_Base_Rec_Valkyrie.png",
+        "popular": false
+      },
+      {
+        "name": "Spirit of Perseverance",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Warlady",
+        "image": "assets/weapons/Wpn_Nonna_S_Base_Rec_Valkyrie.png",
+        "popular": false
+      },
+      {
+        "name": "Ursa Major",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Nonna_R_Base_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Fair Leader",
+        "rarity": "Rare",
+        "stats": "Defense +10%",
+        "ability": "The lower your health, the less physical damage you take. This effect is doubled if your opponent is also fighting with a weapon from the Bamboo Fair.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Nonna_R_base_Rec_Bamboo.png",
+        "popular": false
+      },
+      {
+        "name": "Taleweaver",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Nonna_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Axe",
+        "rarity": "Rare",
+        "stats": "+5% Attribute",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Nonna_R_base_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Sindri's Legacy",
+        "rarity": "Epic",
+        "stats": "Attack +10%",
+        "ability": "After Owl's return, Nonna's damage is temporarily increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Nonna_E_Owl_1.png",
+        "popular": true
       }
     ]
   },
@@ -1696,7 +3689,8 @@ const SF4_HEROES = [
           "name": "Scourge Arrow",
           "icon": "assets/icons/SCOURGE_ARROW_RT2.png",
           "description": "Shang's ranged attack deals shadow damage and paralyzes his opponent on hit."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -1710,7 +3704,8 @@ const SF4_HEROES = [
           "name": "Shadow Finale",
           "icon": "assets/icons/Icon_ability_Monk_4_2.png",
           "description": "When Shang takes fatal damage, he retains one health point and enters shadow form."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -1724,7 +3719,8 @@ const SF4_HEROES = [
           "name": "Gloom Explosion",
           "icon": "assets/icons/Icon_ability_Monk_t_2_2.png",
           "description": "If the enemy knocks Shang out of his shadow form, his Shadow Protection will explode."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -1738,7 +3734,8 @@ const SF4_HEROES = [
           "name": "Trance",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Shadow Protection withstands more damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -1752,7 +3749,8 @@ const SF4_HEROES = [
           "name": "Style of the Viper",
           "icon": "assets/icons/Monkability.png",
           "description": "Shadow Abilities \"Arrow Rain\" and \"Eruption\" become quicker - the start time of each ability is reduced."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -1766,7 +3764,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -1809,6 +3808,241 @@ const SF4_HEROES = [
         "duration": "9:12",
         "views": "3.8K views",
         "tag": "Patch Meta"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Mysterious Cultist",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Monk_base.png",
+        "popular": false
+      },
+      {
+        "name": "Shadow Elite",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Monk_R_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Path of Redemption",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_White.png",
+        "popular": true
+      },
+      {
+        "name": "Guide of Treacherous Bloods",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_preview_art_Monk_E_Cursed_Rec_Creepy.png",
+        "popular": false
+      },
+      {
+        "name": "Despair Envoy",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_Royal.png",
+        "popular": false
+      },
+      {
+        "name": "Soul of the Thicket",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_Cursed.png",
+        "popular": false
+      },
+      {
+        "name": "Rebirth of the Sky Tyrant",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_Royal_Rec_Gold.png",
+        "popular": true
+      },
+      {
+        "name": "Widow's Chosen",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_Moth.png",
+        "popular": false
+      },
+      {
+        "name": "Siren's Mercy",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monk_E_Moth_Rec_Seahorse.png",
+        "popular": false
+      },
+      {
+        "name": "Servant of Luxury",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Monk_E_Moth_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Cultist's Guandao",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Mysterious Cultist",
+        "image": "assets/weapons/Wpn_Monk_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Malice",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Shadow Elite",
+        "image": "assets/weapons/Wpn_Monk_C_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Curse",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Soul of the Thicket",
+        "image": "assets/weapons/Wpn_Monk_C_Cursed.png",
+        "popular": false
+      },
+      {
+        "name": "Vision",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Path of Redemption",
+        "image": "assets/weapons/Wpn_Monk_C_Cursed_Rec_White.png",
+        "popular": false
+      },
+      {
+        "name": "Vile Zephyr",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Rebirth of the Sky Tyrant",
+        "image": "assets/weapons/Wpn_Monk_C_Rec_Royal.png",
+        "popular": false
+      },
+      {
+        "name": "Essence of Betrayal",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Guide of Treacherous Bloods",
+        "image": "assets/weapons/Wpn_Monk_C_Rec_Creepy.png",
+        "popular": false
+      },
+      {
+        "name": "Anguish Bitter Taste",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Despair Envoy",
+        "image": "assets/weapons/Wpn_Monk_C_Royal_Rec_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Wing of the Moth",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_C_NeatBlade_Rec_Moth.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Guandao",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Servant of Luxury",
+        "image": "assets/weapons/Wpn_Monk_C_NeatBlade_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Deadly Desire",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_C_NeatBlade_Rec_Seahorse.png",
+        "popular": false
+      },
+      {
+        "name": "Temple Defender",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "Recharge time of ranged attacks is reduced.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade.png",
+        "popular": false
+      },
+      {
+        "name": "Atrocity",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Shadow form duration is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Serenity",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Vice",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Glacial Star Voice",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_Star__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Dark Ritual",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Persistent Ignorance",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Guandao",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_R_NeatBlade_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Wild Affliction Blade",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "While in shadow form and for a short time afterward, Monk's weapon attacks deal increased shadow damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monk_E_Druid.png",
+        "popular": true
       }
     ]
   },
@@ -1870,7 +4104,8 @@ const SF4_HEROES = [
           "name": "Blazing Flight",
           "icon": "assets/icons/BLAZING_FLIGHT_RT.png",
           "description": "Ranged attack: Hong-Joo throws a Firework that explodes and deals splash damage when it hits the opponent, the back wall or travelled through a set distance."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -1884,7 +4119,8 @@ const SF4_HEROES = [
           "name": "Encore",
           "icon": "assets/icons/ROYAL_COMBO_LT.png",
           "description": "Hong-Joo may end the Triumph with another attack. (By holding the Triumph button or pressing the button again at the right time, Hong-Joo performs a second Triumph with..."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -1898,7 +4134,8 @@ const SF4_HEROES = [
           "name": "Rehearsed Combo",
           "icon": "assets/icons/REHEARSED_COMBO_RT.png",
           "description": "Hong-Joo's Fireworks give him a lot of energy when they hit the opponent."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -1912,7 +4149,8 @@ const SF4_HEROES = [
           "name": "Special Effects",
           "icon": "assets/icons/Icon_ability_HongJoo_t_blind.png",
           "description": "Hong-Joo's Fireworks temporarily blind the opponent on hit."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -1926,7 +4164,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -1962,6 +4201,217 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Acrobat",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_HongJoo_base.png",
+        "popular": false
+      },
+      {
+        "name": "Son of the Sun",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_HongJoo_R_base_Rec_Flame.png",
+        "popular": false
+      },
+      {
+        "name": "Theater of Legends",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Equilibrist.png",
+        "popular": true
+      },
+      {
+        "name": "Flourishing Cavalier",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Equilibrist_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Juggler of Feelings",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Cupid.png",
+        "popular": false
+      },
+      {
+        "name": "Wandering Performer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Pilgrim.png",
+        "popular": true
+      },
+      {
+        "name": "Vulture of Desires",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Cupid_Rec_Dark.png",
+        "popular": false
+      },
+      {
+        "name": "Turquoise Wetlands Croaker",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_HongJoo_E_Frog.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Acrobat",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_HongJoo_E_Pilgrim_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Sanjiegun",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Acrobat",
+        "image": "assets/weapons/Wpn_HongJoo_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Three Wishes",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Theater of Legends",
+        "image": "assets/weapons/Wpn_HongJoo_C_Equilibrist.png",
+        "popular": false
+      },
+      {
+        "name": "Flourishing Gift",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Flourishing Cavalier",
+        "image": "assets/weapons/wpn_HongJoo_C_Equilibrist_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Sunset Rays",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Son of the Sun",
+        "image": "assets/weapons/Wpn_HongJoo_R_base_Rec_Flame.png",
+        "popular": false
+      },
+      {
+        "name": "Trusted Companions",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Wandering Performer",
+        "image": "assets/weapons/Wpn_HongJu_C_Default_Rec_Pilgrim.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Sanjiegun",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Flawless Acrobat",
+        "image": "assets/weapons/Wpn_HongJoo_C_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Tools of Love",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Juggler of Feelings",
+        "image": "assets/weapons/Wpn_HongJoo_C_base_Rec_Cupid.png",
+        "popular": false
+      },
+      {
+        "name": "Pandemonium Lackeys",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Vulture of Desires",
+        "image": "assets/weapons/Wpn_HongJoo_C_Default_Rec_Dark.png",
+        "popular": false
+      },
+      {
+        "name": "Verdant Hoppers",
+        "rarity": "Common",
+        "stats": "Triumph +5%",
+        "ability": "",
+        "includedSkin": "Turquoise Wetlands Croaker",
+        "image": "assets/weapons/Wpn_HongJoo_C_Base_Rec_Frog.png",
+        "popular": false
+      },
+      {
+        "name": "Dragon's Triumph",
+        "rarity": "Rare",
+        "stats": "Triumph +10%",
+        "ability": "Triumph damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Equilibrist_Rec_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Firecrackers",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Triumph +5%",
+        "ability": "Firework damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Good Jokes",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Triumph +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Dragons",
+        "rarity": "Rare",
+        "stats": "Triumph +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Equilibrist_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Naivety",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Triumph +3% • Defense +3%",
+        "ability": "Hong-Joo restores his health when using Triumph.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Equilibrist_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Devastating Pirouette",
+        "rarity": "Rare",
+        "stats": "Triumph +7% • Defense +3%",
+        "ability": "After using a Shadow Ability or its analog, the Hero temporarily restores health with their successful weapon attacks, Shadow Ability or its analog.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Default_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Jester's Sparklers",
+        "rarity": "Rare",
+        "stats": "Attack +4% • Triumph +4% • Defense +2%",
+        "ability": "Combos with ignited weapon summon fireworks that damage the opponent, after which your weapon extinguishes. Successful opponent attacks will reignite your weapon.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_R_Base_Rec_CNY.png",
+        "popular": false
+      },
+      {
+        "name": "Loong Flame",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "Triumph sets the opponent on fire.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_HongJoo_E_FireShow.png",
+        "popular": true
       }
     ]
   },
@@ -2018,7 +4468,8 @@ const SF4_HEROES = [
           "name": "Mercenary Expert",
           "icon": "assets/icons/Icon_ability_SE_accumulation.png",
           "description": "Jet's successful ranged attacks give her bonus shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -2032,7 +4483,8 @@ const SF4_HEROES = [
           "name": "Mirage",
           "icon": "assets/icons/Icon_ability_Jet_invisible.png",
           "description": "At the start of the round, Jet temporarily becomes invisible. Successful attacks of the opponent remove the invisibility."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -2046,7 +4498,8 @@ const SF4_HEROES = [
           "name": "Reflex",
           "icon": "assets/icons/REFLEX_RT.png",
           "description": "When falling from a critical or an air attack, Jet braces herself and performs a roll."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2060,7 +4513,8 @@ const SF4_HEROES = [
           "name": "Bold Maneuver",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "Jet gains a new Shadow Ability. Shadow form duration is increased."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -2074,7 +4528,8 @@ const SF4_HEROES = [
           "name": "Sand Storm",
           "icon": "assets/icons/Icon_ability_Jet_Stacks_Magic_Damage.png",
           "description": "Harmony Charges increase both physical and shadow damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -2088,7 +4543,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -2124,6 +4580,226 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Nomad",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Jet_base.png",
+        "popular": false
+      },
+      {
+        "name": "Dawn of the Dynasty",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Jet_E_RedMask.png",
+        "popular": true
+      },
+      {
+        "name": "Blooming Creek",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Jet_E_Water_Rec_Pink.png",
+        "popular": false
+      },
+      {
+        "name": "Ruby Rogue",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Jet_R_base_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Immaterial",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Jet_E_Water.png",
+        "popular": true
+      },
+      {
+        "name": "Wind Raised",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Jet_E_Nomad.png",
+        "popular": false
+      },
+      {
+        "name": "Dustbound Renegade",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Jet_E_Burglar.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Wanderer",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Jet_E_Nomad_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Thief",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Jet_E_Burglar_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Fireflies",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Nomad",
+        "image": "assets/weapons/Wpn_Jet_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Solar Flares",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Dawn of the Dynasty",
+        "image": "assets/weapons/Wpn_Jet_C_Golden.png",
+        "popular": false
+      },
+      {
+        "name": "Ruby Glaives",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Ruby Rogue",
+        "image": "assets/weapons/Wpn_Jet_C_base_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Gleam From Beyond",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Immaterial",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Water.png",
+        "popular": false
+      },
+      {
+        "name": "Tranquility",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Blooming Creek",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Pink.png",
+        "popular": false
+      },
+      {
+        "name": "Harsh Wind",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Wind Raised",
+        "image": "assets/weapons/wpn_Jet_C_Golden_Rec_Nomad.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Composite Glaive",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless Wanderer",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Noncomformists",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Dustbound Renegade",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Burglar.png",
+        "popular": false
+      },
+      {
+        "name": "Spirit of Ambition",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Thief",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Season2.png",
+        "popular": false
+      },
+      {
+        "name": "Nightly Wanderers",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "Recharge time of ranged attacks is reduced.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_Golden_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Echoes of the Future",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "The amount of damage given by Harmony Charges has been increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_base_Rec_Brown.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Harmony",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_Golden_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Despair",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Touch of Impossibility",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Predatory Wasteland",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_Golden_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Glaives",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_C_Golden_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Novelist's Pens",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Jet_R_Golden_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Seeds of Aeons",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +5% • Defense +5%",
+        "ability": "At the beginning of the round Jet receives 8 Aeon Seeds. Jet loses one Seed instead of 2 Harmony Charges when she takes damage from an attack.",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_Jet_E_Prism.png",
+        "popular": true
       }
     ]
   },
@@ -2190,7 +4866,8 @@ const SF4_HEROES = [
           "name": "Numerous Wounds",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "The maximum amount of Wounds is increased to 7."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -2204,7 +4881,8 @@ const SF4_HEROES = [
           "name": "Teamwork",
           "icon": "assets/icons/TEAMWORK_RT.png",
           "description": "If Yukka successfully hits her opponent with a heavy attack, Shade's next attack will be critical."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -2218,7 +4896,8 @@ const SF4_HEROES = [
           "name": "Moral Boost",
           "icon": "assets/icons/MORAL_BOOST_RT.png",
           "description": "When the Guillotine activates, Yukka restores some of her health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2232,7 +4911,8 @@ const SF4_HEROES = [
           "name": "Deep Wounds",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Wounds last longer."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -2246,7 +4926,8 @@ const SF4_HEROES = [
           "name": "Fresh Wounds",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Blocked attacks prolong Wounds duration."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -2260,7 +4941,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing1.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -2294,6 +4976,217 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Hunter",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Yukka_base.png",
+        "popular": false
+      },
+      {
+        "name": "Northern Wanderer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yukka_E_Cat.png",
+        "popular": true
+      },
+      {
+        "name": "Bounty Hunter",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yukka_E_Cat_Rec_Black.png",
+        "popular": true
+      },
+      {
+        "name": "Insusceptible",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Yukka_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Caravanner of Storm Valley",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yukka_E_Wayfarer.png",
+        "popular": false
+      },
+      {
+        "name": "The Corsaire",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yukka_E_Rebel.png",
+        "popular": false
+      },
+      {
+        "name": "Spark of Resistance",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yukka_E_Wayfarer_Rec_Flower.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Rebel",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Yukka_E_Rebel_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Vagabond",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_yukka_e_cat_rec_season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Dadao",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Hunter",
+        "image": "assets/weapons/Wpn_Yukka_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Edge of the Revolution",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Insusceptible",
+        "image": "assets/weapons/Wpn_Yukka_C_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Wanderer's Dadao",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Northern Wanderer",
+        "image": "assets/weapons/Wpn_Yukka_C_Cat.png",
+        "popular": false
+      },
+      {
+        "name": "Thousand Roads Dadao",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Caravanner Of Storm Valley",
+        "image": "assets/weapons/Wpn_Yukka_C_Rec_Wayfarer.png",
+        "popular": false
+      },
+      {
+        "name": "Steel Professional",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Bounty Hunter",
+        "image": "assets/weapons/Wpn_Yukka___Default_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Rogue Wave",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "The Corsaire",
+        "image": "assets/weapons/Wpn_Yukka___Default_Rec_Rebel.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Dadao",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless Rebel",
+        "image": "assets/weapons/Wpn_Yukka_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Free Will",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Spark of Resistance",
+        "image": "assets/weapons/Wpn_Yukka_C_Monograms_Rec_Flower.png",
+        "popular": false
+      },
+      {
+        "name": "Spirit of Search",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Vagabond",
+        "image": "assets/weapons/Wpn_yukka_c_base_rec_season2.png",
+        "popular": false
+      },
+      {
+        "name": "Heavy Blade",
+        "rarity": "Rare",
+        "stats": "Shadow +3% • Defense +7%",
+        "ability": "Wounds damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_Monograms.png",
+        "popular": false
+      },
+      {
+        "name": "Anarchy",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Guillotine damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_Monograms_Rec_Antique.png",
+        "popular": false
+      },
+      {
+        "name": "Sabre Cutter",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_Monograms_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Dadao",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Tyranny",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_Monograms_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Cupid's Paw",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Increases the efficiency of all healing effects.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_Default_Rec_Valentine.png",
+        "popular": false
+      },
+      {
+        "name": "Insurrection Instigator",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "When you have accumulated a full bar of shadow energy, the next successful series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_R_base_Rec_Cobra.png",
+        "popular": false
+      },
+      {
+        "name": "Steel of Raging Winds",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "Yukka dashes forward when performing a heavy attack.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yukka_E_Wind.png",
+        "popular": true
       }
     ]
   },
@@ -2360,7 +5253,8 @@ const SF4_HEROES = [
           "name": "Replenishing Melody",
           "icon": "assets/icons/REPLENISHING_MELODY_RT.png",
           "description": "Yunlin receives a new Flute Melody. This Shadow Ability draws her opponent's shadow energy when used."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -2374,7 +5268,8 @@ const SF4_HEROES = [
           "name": "Twilight Echoes",
           "icon": "assets/icons/TWILIGHT_ECHOES_RT.png",
           "description": "Successfully performing Flute Melodies gives Yunlin echo charges that increase her damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -2388,7 +5283,8 @@ const SF4_HEROES = [
           "name": "Charm of Mists",
           "icon": "assets/icons/CHARM_OF_MISTS_RT.png",
           "description": "Yunlin receives a new Charm Chime. This Shadow Ability makes her temporarily invisible."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2402,7 +5298,8 @@ const SF4_HEROES = [
           "name": "Scorching Moonbeam",
           "icon": "assets/icons/SCORCHING_MOONBEAM_RT.png",
           "description": "The Charm Chimes leave a moonbeam in place of Yunlin, which sets the opponent on fire."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -2416,7 +5313,8 @@ const SF4_HEROES = [
           "name": "Each",
           "icon": "assets/icons/RABBIT_OF_CHANG_E_RT.png",
           "description": "Shadow Ability draws only a quarter of Yunlin's shadow energy."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -2430,7 +5328,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -2466,6 +5365,226 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Moon Messenger",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Yunlin_C_default.png",
+        "popular": false
+      },
+      {
+        "name": "Mystery of Mists",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Yunlin_R_Haz_.png",
+        "popular": false
+      },
+      {
+        "name": "Timid Blush",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Yunlin_R_Spring.png",
+        "popular": false
+      },
+      {
+        "name": "Sacrificial Bride",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yunlin_E_Bride.png",
+        "popular": true
+      },
+      {
+        "name": "Benevolent Karma",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yunlin_E_Bride_Rec_Indian.png",
+        "popular": false
+      },
+      {
+        "name": "Pilgrim of the Whispering Peaks",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Yunlin_E_Winter.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Musician",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Yunlin_E_Bride_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Demigoddess",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Yunlin_E_Winter_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Yunlin, Chang'e's Reflection",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Yunlin_L_Moon.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Flute-Staff",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Moon Messenger",
+        "image": "assets/weapons/Wpn_Yunlin_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Luring Lullaby",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Mystery Of Mists",
+        "image": "assets/weapons/Wpn_Yunlin_C_Default_Rec_Haz_.png",
+        "popular": false
+      },
+      {
+        "name": "Deliverance Prayer",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sacrificial Bride",
+        "image": "assets/weapons/Wpn_Yunlin_C_Default_Rec_Bride.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Flute-Staff",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless Musician",
+        "image": "assets/weapons/Wpn_Yunlin_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Pure Deeds",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Benevolent Karma",
+        "image": "assets/weapons/Wpn_Yunlin_C_base_Rec_Indian.png",
+        "popular": false
+      },
+      {
+        "name": "Breath of the Highlands",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Pilgrim of the Whispering Peaks",
+        "image": "assets/weapons/Wpn_Yunlin_C_Base_Rec_Winter.png",
+        "popular": false
+      },
+      {
+        "name": "First Applause",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Timid Blush",
+        "image": "assets/weapons/Wpn_Yunlin___Base_Rec_Spring.png",
+        "popular": false
+      },
+      {
+        "name": "Spirit of Unknown",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Demigoddess",
+        "image": "assets/weapons/Wpn_Yunlin_C_Base_Rec_Season2.png",
+        "popular": false
+      },
+      {
+        "name": "Mystery Tune",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Apathy",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "Yunlin restores her health when using the Shadow Abilities.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Enchanting Sound",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Enchanted opponents take more damage from Yunlin's attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_Default_Deceit.png",
+        "popular": false
+      },
+      {
+        "name": "Chord of Faraway Worlds",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Disharmony",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "After using a Shadow Ability or its analog, the Hero temporarily restores health with their successful weapon attacks, Shadow Ability or analog.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_Base_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Flute",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Musician's Flare",
+        "rarity": "Rare",
+        "stats": "Attack +4% • Shadow +4% • Defense +2%",
+        "ability": "Combos with ignited weapon summon fireworks that damage the opponent, after which your weapon extinguishes. Successful opponent attacks will reignite your weapon.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_R_Base_Rec_CNY.png",
+        "popular": false
+      },
+      {
+        "name": "Tide's Lullaby",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Jumping up or forward grants Moon's Blessing, temporarily increasing all damage dealt.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_yunlin_r_base_rec_midautumn.png",
+        "popular": false
+      },
+      {
+        "name": "Lunar Jade Aria",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Defense +10%",
+        "ability": "After using three shadow abilities, Yunlin gains Lunar Inspiration, which increases all damage she deals until the end of the round.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_E_Golden_Red.png",
+        "popular": true
+      },
+      {
+        "name": "Silver Crescent",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +5% • Defense +5%",
+        "ability": "Lunar Flute Melodies spawn Moonblossom Glades beneath Yunlin, as well as beneath the opponent upon a successful hit - up to two at a time. Chime of the Forest Charms enchants the Moonblossoms - after one second, they burst into bloom, dealing shadow damage to the opponent.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Yunlin_E_Moon.png",
+        "popular": true
       }
     ]
   },
@@ -2527,7 +5646,8 @@ const SF4_HEROES = [
           "name": "Severe Dismemberment",
           "icon": "assets/icons/DISMEMBERMENT_RT.png",
           "description": "Each successful weapon attack makes you Gorge. This effect reduces the enemy's maximum health and increases yours."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -2541,7 +5661,8 @@ const SF4_HEROES = [
           "name": "Sadist",
           "icon": "assets/icons/SADIST_RT.png",
           "description": "If your opponent has less than 30% health, Butcher's successful heavy attack will instantly defeat them."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -2555,7 +5676,8 @@ const SF4_HEROES = [
           "name": "Wrath Hook",
           "icon": "assets/icons/WRATH_HOOK_RT.png",
           "description": "After a successful Hook throw, the next cleaver attack will break through block."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2569,7 +5691,8 @@ const SF4_HEROES = [
           "name": "Fresh Carcass",
           "icon": "assets/icons/FRESH_CARCASS_RT.png",
           "description": "If the Butcher has less than 30% health, he recovers it with successful attacks."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -2583,7 +5706,8 @@ const SF4_HEROES = [
           "name": "Despair",
           "icon": "assets/icons/DESPAIR_RT.png",
           "description": "Inside the Cage the Butcher takes a lot less damage, and it cannot be lethal."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -2597,7 +5721,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -2626,6 +5751,211 @@ const SF4_HEROES = [
         "duration": "18:00",
         "views": "23K views",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Wrath Demon",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Butcher_base.png",
+        "popular": false
+      },
+      {
+        "name": "Wasp's Quartermaster",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Butcher_R_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Dark Wasteland Rider",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Butcher_R_Biker.png",
+        "popular": false
+      },
+      {
+        "name": "Fearmonger Demon",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Butcher_E_Mogwai.png",
+        "popular": true
+      },
+      {
+        "name": "Khan of the Ashen Shores",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Butcher_E_Khan.png",
+        "popular": true
+      },
+      {
+        "name": "Fishmonger",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Butcher_E_Sushi.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Cutthroat",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Butcher_E_Mogwai_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Cruelty",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Butcher_E_Khan_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Cleavers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Wrath Demon",
+        "image": "assets/weapons/Wpn_Butcher_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Wicked Pillagers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_C_Default_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Slicers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Fearmonger Demon",
+        "image": "assets/weapons/Wpn_Butcher_C_Default_Rec_Mogwai.png",
+        "popular": false
+      },
+      {
+        "name": "Trusted Choppers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Dark Wasteland Rider",
+        "image": "assets/weapons/Wpn_Butcher_C_Biker.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Cleavers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Cutthroat",
+        "image": "assets/weapons/Wpn_Butcher_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Age of Iron",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Khan of the Ashen Shores",
+        "image": "assets/weapons/Wpn_Butcher_C_Default_Rec_Khan.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Cleavers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Cruelty",
+        "image": "assets/weapons/Wpn_Butcher_C_Base_Rec_Season2.png",
+        "popular": false
+      },
+      {
+        "name": "Fish Scaler",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Fishmonger",
+        "image": "assets/weapons/Wpn_Butcher_C_Base_Rec_Sushi.png",
+        "popular": false
+      },
+      {
+        "name": "Book Choppers",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Sorrow",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_R_Default_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Void Execution",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_R_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Threat to Witnesses",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "When you have accumulated a full bar of shadow energy, the next successful series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_R_Base_Rec_Cobra.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Cleavers",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_R_base_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Minions of Gluttony",
+        "rarity": "Epic",
+        "stats": "Shadow +10% • Defense +5%",
+        "ability": "Successful attacks with this weapon while in the Cage restore Butcher's shadow energy.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_E_Wolf.png",
+        "popular": true
+      },
+      {
+        "name": "The Abomination",
+        "rarity": "Legendary",
+        "stats": "Attack +10% • Defense +10%",
+        "ability": "Legendary attack: series of basic weapon attacks. When landing or taking successful attacks, Butcher gains Sadism charges. The Butcher automatically spends 6 Sadism charges to make his Legendary attack unbreakable. Maximum charges: 8.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Butcher_L_Gore.png",
+        "popular": true
+      },
+      {
+        "name": "*Shadow Ripper",
+        "rarity": "Legendary",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "",
+        "image": "",
+        "popular": false
+      },
+      {
+        "name": "*Oblivion Crusher",
+        "rarity": "Legendary",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_Butcher_L_Gore_3.png",
+        "popular": false
       }
     ]
   },
@@ -2687,7 +6017,8 @@ const SF4_HEROES = [
           "name": "Equilibrium",
           "icon": "assets/icons/Icon_ability_auto_roll.png",
           "description": "When falling from critical or an air attack, Emperor (or Shadow Beast) braces himself and performs a roll."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -2701,7 +6032,8 @@ const SF4_HEROES = [
           "name": "Innate Shadow Energy",
           "icon": "assets/icons/CUTTING_EDGE_RT.png",
           "description": "When the Shadow Beast bursts out, it fully recovers its shadow energy."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -2715,7 +6047,8 @@ const SF4_HEROES = [
           "name": "Survival of the Fittest",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "The Emperor recovers his health when he enters shadow form."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2729,7 +6062,8 @@ const SF4_HEROES = [
           "name": "Wild Explosion",
           "icon": "assets/icons/Icon_ability_Emperor_t_4_1_2.png",
           "description": "Transformation explosion is accompanied by a devastating wave, that spreads across the ground."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -2743,7 +6077,8 @@ const SF4_HEROES = [
           "name": "Shadow Glands",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "Full shadow energy bar allows the Shadow Beast to use 2 shadow abilities."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -2757,7 +6092,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -2793,6 +6129,202 @@ const SF4_HEROES = [
         "duration": "8:56",
         "views": "Best Fights",
         "tag": "Best Fights"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Forgotten Ruler",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Emperor_base.png",
+        "popular": false
+      },
+      {
+        "name": "Catharsis",
+        "rarity": "Epic",
+        "image": "assets/skins/preview_art_Emperor_E_Doomed_Rec_Enlighten_alone.png",
+        "popular": false
+      },
+      {
+        "name": "Zenith of Power",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Emperor_E_Dragon.png",
+        "popular": true
+      },
+      {
+        "name": "Shadow Sapphire",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Emperor_R_Cyan.png",
+        "popular": false
+      },
+      {
+        "name": "Corrupted Monarch",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Emperor_E_Doomed.png",
+        "popular": true
+      },
+      {
+        "name": "Past Glory",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Emperor_E_Dragon_Rec_Orange.png",
+        "popular": false
+      },
+      {
+        "name": "The Prominent Tea-bringer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_emperor_e_teamaster.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Ruler",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Emperor_E_Dragon_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Royal Gloves",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Forgotten Ruler",
+        "image": "assets/weapons/Wpn_Emperor_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Shadows of Doubt",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Shadow Sapphire",
+        "image": "assets/weapons/Wpn_Emperor_C_Cyan.png",
+        "popular": false
+      },
+      {
+        "name": "Monarch's Remorse",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Corrupted Monarch",
+        "image": "assets/weapons/Wpn_Emperor_C_Doomed.png",
+        "popular": false
+      },
+      {
+        "name": "The Shackle Destroyers",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Catharsis",
+        "image": "assets/weapons/Wpn_Emperor_C_base_Rec_Enlighten.png",
+        "popular": false
+      },
+      {
+        "name": "Royal Regalia",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Zenith of Power",
+        "image": "assets/weapons/Wpn_Emperor_C_Default_Rec_Dragon.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Gloves",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Flawless Ruler",
+        "image": "assets/weapons/Wpn_Emperor_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Flashes of Power",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Past Glory",
+        "image": "assets/weapons/Wpn_Emperor_C_Base_Rec_Orange.png",
+        "popular": false
+      },
+      {
+        "name": "Gloves of Pacification",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "The Prominent Tea-bringer",
+        "image": "assets/weapons/Wpn_emperor_c_teamaster.png",
+        "popular": false
+      },
+      {
+        "name": "Drainers",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Shadow +3%",
+        "ability": "The amount of health the Shadow Beast restores from his attacks is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_Default_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Silver Linings",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "The amount of '''Shadow Beast's''' health has been increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_base_Rec_Silver.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Wisdom",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Violence",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Mourning of Time",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Keys to the Treasury",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "When you have accumulated a full bar of shadow energy, the next successful series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_base_Rec_Cobra.png",
+        "popular": false
+      },
+      {
+        "name": "Chronicle Keepers",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Corrupted Thorns",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Defense +10%",
+        "ability": "The Emperor's health is protected by two thorns encrusted into his gloves. The damage from an opponent's attack that breaks the thorn will be absorbed, and the Emperor himself will become temporarily invulnerable.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Emperor_E_Stone_Gloves.png",
+        "popular": true
       }
     ]
   },
@@ -2859,7 +6391,8 @@ const SF4_HEROES = [
           "name": "Adrenalin Trace",
           "icon": "assets/icons/ADRENALIN_TRACE_RT.png",
           "description": "By losing Adrenaline, Xiang Tzu gains Rage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -2873,7 +6406,8 @@ const SF4_HEROES = [
           "name": "Prison Shank",
           "icon": "assets/icons/PRISON_SHANK_RT.png",
           "description": "Xiang Tzu gains a ranged attack. While on a Rampage, a successful ranged attack knocks down the opponent and gives additional Rage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -2887,7 +6421,8 @@ const SF4_HEROES = [
           "name": "Immediate Payback",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "Successful weapon attack turns all stored Adrenaline into health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -2901,7 +6436,8 @@ const SF4_HEROES = [
           "name": "Vendetta",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Adrenaline level cannot drop below a certain point."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -2915,7 +6451,8 @@ const SF4_HEROES = [
           "name": "Pain is Nothing",
           "icon": "assets/icons/PAIN_IS_NOTHING_RT.png",
           "description": "Now instead of damage, Xiang Tzu receives Adrenaline. But the decrease of Adrenaline takes away his health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -2929,7 +6466,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Xiang Tzu's Rampage duration is increased. Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -2957,6 +6495,202 @@ const SF4_HEROES = [
         "duration": "8:21",
         "views": "Best Fights",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Three Styles Master",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_base.png",
+        "popular": false
+      },
+      {
+        "name": "Emerald Brawler",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_R_Fighter.png",
+        "popular": false
+      },
+      {
+        "name": "Maharaja",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_E_Indian.png",
+        "popular": true
+      },
+      {
+        "name": "Finalist of the Pit",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_E_Winner.png",
+        "popular": false
+      },
+      {
+        "name": "Hero of All Trades",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_E_Reaver.png",
+        "popular": false
+      },
+      {
+        "name": "Rakshasa Fighter",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_E_Indian_Rec_White.png",
+        "popular": true
+      },
+      {
+        "name": "Flawless Fighter",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Xiang_Tzu_E_Reaver_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Daredevil",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_xiang_tzu_e_serpent_rec_season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Priceless Junk",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Three Styles Master",
+        "image": "assets/weapons/Wpn_Xiang_tzu_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Emerald Arsenal",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Emerald Brawler",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Default_Rec_Figh.png",
+        "popular": false
+      },
+      {
+        "name": "Freedom Lions",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Finalist of the Pit",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Default_Rec_Winner.png",
+        "popular": false
+      },
+      {
+        "name": "Slicker Tools",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Hero of All Trades",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Default_Rec_Reav.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Arsenal",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Flawless Fighter",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Impostor's Regalia",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Maharaja",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Base_Rec_Indian.png",
+        "popular": false
+      },
+      {
+        "name": "Vajra's Tribute",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Rakshasa Fighter",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_C_Base_Rec_White.png",
+        "popular": false
+      },
+      {
+        "name": "Spirits of Fury",
+        "rarity": "Common",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "Haunted Daredevil",
+        "image": "assets/weapons/Wpn_xiang_tzu_c_default_rec_season2.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Envy",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +3%",
+        "ability": "Xiang Tzu restores his health when he enters the Rampage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_Default_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Kit of the Desperate",
+        "rarity": "Rare",
+        "stats": "Defense +5%",
+        "ability": "While in Rampage, Xiang Tzu takes less damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_Default_Guard.png",
+        "popular": false
+      },
+      {
+        "name": "Greedy Companions",
+        "rarity": "Rare",
+        "stats": "Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_Default_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Treasures",
+        "rarity": "Rare",
+        "stats": "+5% Attribute",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Leo Constellation",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_Base_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Madman's Firecrackers",
+        "rarity": "Rare",
+        "stats": "Attack +4% • Defense +2%",
+        "ability": "Combos with ignited weapon summon fireworks that damage the opponent, after which your weapon extinguishes. Successful opponent attacks will reignite your weapon.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_Base_Rec_CNY__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Diligent Students",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Xiang Tzu Property!",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "After hitting an opponent once with the staff, once with the sai, and once with the sword, Xiang Tzu will steal the stats of the opponent's weapon for a while.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Xiang_Tzu_E_Stolen.png",
+        "popular": true
       }
     ]
   },
@@ -3023,7 +6757,8 @@ const SF4_HEROES = [
           "name": "Devotion",
           "icon": "assets/icons/Widowtalent1a.png",
           "description": "A portion of the opponent's health is always enchanted."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -3037,7 +6772,8 @@ const SF4_HEROES = [
           "name": "Sacrifice Savouring",
           "icon": "assets/icons/Widowtalent2a.png",
           "description": "Destroying enchanted health with Shadow Ability will restore some of Widow's health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -3051,7 +6787,8 @@ const SF4_HEROES = [
           "name": "Gift of Purpose",
           "icon": "assets/icons/Widowtalent3a.png",
           "description": "The opponent's health restoration gives Widow shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3065,7 +6802,8 @@ const SF4_HEROES = [
           "name": "Pain",
           "icon": "assets/icons/Widowtalent4a.png",
           "description": "Each attack under the effect of Demonic Intuition permanently reduces the opponent's maximum health."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -3079,7 +6817,8 @@ const SF4_HEROES = [
           "name": "Final Ritual",
           "icon": "assets/icons/Widowtalent5a.png",
           "description": "Upon taking fatal damage, Widow calls upon the power of her cult, restoring some health to herself and some health to her opponent."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -3093,7 +6832,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -3129,6 +6869,136 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Demon of Love",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Widow_base.png",
+        "popular": false
+      },
+      {
+        "name": "Witch of Grievous Tears",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Widow_R_Seer.png",
+        "popular": false
+      },
+      {
+        "name": "Bonewinged Banshee",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Widow_E_Bonemoth.png",
+        "popular": false
+      },
+      {
+        "name": "Bejeweled Enchantress",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Widow_E_Night.png",
+        "popular": true
+      },
+      {
+        "name": "Porcelain Demon",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_widow_e_night_rec_blue.png",
+        "popular": true
+      },
+      {
+        "name": "Sovereign of Silk",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Widow_E_Bonemoth_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Wings of Perfection",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Demon of Love",
+        "image": "assets/weapons/Wpn_Widow_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Bewitching Rite",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Witch of Grievous Tears",
+        "image": "assets/weapons/Wpn_Widow_C_Default_Rec_Seer.png",
+        "popular": false
+      },
+      {
+        "name": "Silkweavers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Bonewinged Banshee",
+        "image": "assets/weapons/Wpn_Widow_C_Base_Bonemoth.png",
+        "popular": false
+      },
+      {
+        "name": "Luxury War Fans",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Silk",
+        "image": "assets/weapons/Wpn_Widow_C_Base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Honeyed Lies",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Bejeweled Enchantress",
+        "image": "assets/weapons/Wpn_Widow_C_Base_Rec_Night.png",
+        "popular": false
+      },
+      {
+        "name": "Blue Flowers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Porcelain Demon",
+        "image": "assets/weapons/Wpn_widow_c_base_rec_blue.png",
+        "popular": false
+      },
+      {
+        "name": "Informant Recruiters",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "When you have accumulated a full bar of shadow energy, the next successful series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Widow_R_base_Rec_Cobra.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Caprices",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Widow_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Fans",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Widow_R_base_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Merciless Resonance",
+        "rarity": "Epic",
+        "stats": "Attack +7% • Shadow +8%",
+        "ability": "Sanguine Silk grants Widow 3 wave charges that ripple from her fan attacks, dealing damage in their path.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Widow_E_Bonemoth.png",
+        "popular": true
       }
     ]
   },
@@ -3190,7 +7060,8 @@ const SF4_HEROES = [
           "name": "Heavenly Power",
           "icon": "assets/icons/Icon_ability_Monkey_King_Unblockable_Damage_Charge.png",
           "description": "The longer the Monkey King is in Ascension, the stronger his Heavenly Attack will be."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -3204,7 +7075,8 @@ const SF4_HEROES = [
           "name": "Godlike Dexterity",
           "icon": "assets/icons/Icon_ability_auto_roll.png",
           "description": "When falling from a critical or an air attack, Monkey King braces himself and performs a roll."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -3218,7 +7090,8 @@ const SF4_HEROES = [
           "name": "Smugness",
           "icon": "assets/icons/SMUGNESS_RT.png",
           "description": "Each successful staff attack increases the damage of subsequent Jingu Techniques."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3232,7 +7105,8 @@ const SF4_HEROES = [
           "name": "Healing Winds",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "When the Monkey King is in Ascension, he gradually regains his health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -3246,7 +7120,8 @@ const SF4_HEROES = [
           "name": "Rude Mockery",
           "icon": "assets/icons/Icon_ability_Monkey_King_Taunt_Bonus.png",
           "description": "By using Taunts, the Monkey King gains the Power of Jingu. The Monkey King can now use a taunt while in Ascension."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -3260,7 +7135,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing1.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -3298,6 +7174,232 @@ const SF4_HEROES = [
         "views": "Top Short",
         "tag": "Popular Short",
         "isShort": true
+      }
+    ],
+    "skins": [
+      {
+        "name": "Sun Wukong",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Monkey_King_base.png",
+        "popular": false
+      },
+      {
+        "name": "Sanzang's Disciple",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Monkey_King_R_base_Rec_Blaze.png",
+        "popular": false
+      },
+      {
+        "name": "The Great Sage",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monkey_King_E_Stranger.png",
+        "popular": true
+      },
+      {
+        "name": "Singing Grove Keeper",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monkey_King_E_Sylvan.png",
+        "popular": false
+      },
+      {
+        "name": "Master of Transformation",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monkey_King_E_Dragon.png",
+        "popular": false
+      },
+      {
+        "name": "Dark Heavens",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_monkeyking_E_Cruel.png",
+        "popular": false
+      },
+      {
+        "name": "Keeper of the Silver Garden",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Monkey_king_E_Sylvan_Rec_Moon.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Legend",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Monkey_King_E_Cruel_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Pretender",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Monkey_King_E_Dragon_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Monkey King, the Crystal's Voice",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Monkey_King_L_Crystal.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Ruyi Jingu Bang",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Sun Wukong",
+        "image": "assets/weapons/Wpn_Monkey_King_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Sage's Fortune",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "The Great Sage",
+        "image": "assets/weapons/Wpn_Monkey_King_C_Stranger.png",
+        "popular": false
+      },
+      {
+        "name": "Companion Staff",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_Blaze.png",
+        "popular": false
+      },
+      {
+        "name": "Dusky Staff",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Dark Heavens",
+        "image": "assets/weapons/Wpn_Monkey_King_C_base_Rec_Cruel.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Staff",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Legend",
+        "image": "assets/weapons/Wpn_Monkey_King_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Weeping Magnolia Branch",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Singing Grove Keeper",
+        "image": "assets/weapons/Wpn_Monkey_King_C_Default_Rec_Sylvan.png",
+        "popular": false
+      },
+      {
+        "name": "Trickster's Tool",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Master of Transformation",
+        "image": "assets/weapons/Wpn_Monkey_King_C_Base_Rec_Dragon.png",
+        "popular": false
+      },
+      {
+        "name": "Spirit of Audacity",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Haunted Pretender",
+        "image": "assets/weapons/Monkey_King_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Moon Pillar",
+        "rarity": "Common",
+        "stats": "Monkey +5%",
+        "ability": "",
+        "includedSkin": "Keeper of the Silver Garden",
+        "image": "assets/weapons/Wpn_Monkey_king_C_Default_Rec_Moon.png",
+        "popular": false
+      },
+      {
+        "name": "Ao Guang's Gift",
+        "rarity": "Rare",
+        "stats": "Attack +10%",
+        "ability": "Heavenly Attacks damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_Default_Rec_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Defiance",
+        "rarity": "Rare",
+        "stats": "Monkey +10%",
+        "ability": "Power of Jingu gain is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Outlandish Staff",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Monkey +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Ardor",
+        "rarity": "Rare",
+        "stats": "Monkey +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Pride",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Monkey +3% • Defense +3%",
+        "ability": "Monkey King restores his health when using the Power of Jingu.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Divine Thirst",
+        "rarity": "Rare",
+        "stats": "Monkey +7% • Defense +3%",
+        "ability": "After using a Shadow Ability or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_Base_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Staff",
+        "rarity": "Rare",
+        "stats": "Monkey +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Jade",
+        "rarity": "Epic",
+        "stats": "Monkey +5% • Defense +10%",
+        "ability": "The jade pillar makes Monkey King invulnerable while performing the Jingu Techniques.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_E_Nephritis.png",
+        "popular": true
+      },
+      {
+        "name": "Prismatic Deceiver",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Monkey +5%",
+        "ability": "A successful Heavenly Attack temporarily summons a clone of the Monkey King, which deals damage to the opponent upon collision.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Monkey_King_E_Crystal.png",
+        "popular": true
       }
     ]
   },
@@ -3364,7 +7466,8 @@ const SF4_HEROES = [
           "name": "Inner Peace",
           "icon": "assets/icons/INNER_PEACE_RT.png",
           "description": "June deals more damage in the Balance zone."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -3378,7 +7481,8 @@ const SF4_HEROES = [
           "name": "Brinkmanship",
           "icon": "assets/icons/BRINKMANSHIP_RT.png",
           "description": "In the Chaos zone, Astral abilities deal guaranteed critical damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -3392,7 +7496,8 @@ const SF4_HEROES = [
           "name": "Meteorite Shower",
           "icon": "assets/icons/METEORITE_SHOWER_RT.png",
           "description": "In Control form, heavy attacks that hit the opponent summon a Meteorite."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3406,7 +7511,8 @@ const SF4_HEROES = [
           "name": "Golden Harmony",
           "icon": "assets/icons/GOLDEN_HARMONY_RT.png",
           "description": "You can switch between the Chaos form and Control form without a cooldown."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -3420,7 +7526,8 @@ const SF4_HEROES = [
           "name": "Empress of Chaos",
           "icon": "assets/icons/EMPRESS_OF_CHAOS_RT.png",
           "description": "In Control form, the Astral ability button shifts the Collapse Gauge to the maximum Chaos. After that, the Gauge value temporarily cannot be moved."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -3434,7 +7541,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -3471,6 +7579,61 @@ const SF4_HEROES = [
         "duration": "14:07",
         "views": "34K views",
         "tag": "Legendary PvP"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Old Friend",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_June_default.png",
+        "popular": false
+      },
+      {
+        "name": "Star Whisperer",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_June_R_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Petals of Renewal",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_June_E_Sakura.png",
+        "popular": true
+      },
+      {
+        "name": "Empress of Sapphire Skies",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_June_E_Empress.png",
+        "popular": true
+      },
+      {
+        "name": "Junior Arcanist",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_june_e_witch.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Empress",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_June_E_Empress_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Princess",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_June_E_Sakura_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Collapse, Ruin Bringer",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "June starts the fight with the Collapse Gauge in the Balance zone.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_June_E_Default.png",
+        "popular": true
       }
     ]
   },
@@ -3532,7 +7695,8 @@ const SF4_HEROES = [
           "name": "Radical Neutralization",
           "icon": "assets/icons/Icon_ability_SF_DamageBonus.png",
           "description": "A Neutralized opponent takes increased shadow damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -3546,7 +7710,8 @@ const SF4_HEROES = [
           "name": "Intensive Treatment",
           "icon": "assets/icons/SHADOW_BURN_RT.png",
           "description": "The application of Neutralization infuses Azurma's kunai with shadow energy. This ranged attack now deals shadow damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -3560,7 +7725,8 @@ const SF4_HEROES = [
           "name": "Precision and Efficiency",
           "icon": "assets/icons/Icon_ability_Feldsher_t_8_2.png",
           "description": "The application of Neutralization requires 1 less charge."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3574,7 +7740,8 @@ const SF4_HEROES = [
           "name": "Painful Neutralization",
           "icon": "assets/icons/PURSUIT_OF_EXCELLENCE_RT.png",
           "description": "The application of Neutralization deals shadow damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -3588,7 +7755,8 @@ const SF4_HEROES = [
           "name": "Double Dose",
           "icon": "assets/icons/COUNTERMEASURES_RT.png",
           "description": "Ranged attack launches two kunai instead of one."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -3602,7 +7770,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -3631,6 +7800,208 @@ const SF4_HEROES = [
         "duration": "7:44",
         "views": "Best Fights",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Foreman",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Feldsher_base.png",
+        "popular": false
+      },
+      {
+        "name": "Field Specialist",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Feldsher_R_Rusty.png",
+        "popular": false
+      },
+      {
+        "name": "Guide of the Darklands",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Feldsher_E_Plague_Rec_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "Restrainer of Depths",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Feldsher_E_Diver.png",
+        "popular": false
+      },
+      {
+        "name": "Colonel Azuma",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Feldsher_E_Suit.png",
+        "popular": true
+      },
+      {
+        "name": "Harbinger of Grief",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Feldsher_E_Plague.png",
+        "popular": true
+      },
+      {
+        "name": "Magma Driller",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Feldsher_E_Diver_Rec_Heated.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Neutraliser",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Feldsher_E_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Purgation",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Feldsher_E_Diver_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Sharpest Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Foreman",
+        "image": "assets/weapons/Wpn_Feldsher_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Field Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Field Specialist",
+        "image": "assets/weapons/Wpn_Feldsher_C_Rusty.png",
+        "popular": false
+      },
+      {
+        "name": "Colonel's Honor",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Colonel Azuma",
+        "image": "assets/weapons/Wpn_Feldsher_C_Suit.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Neutraliser",
+        "image": "assets/weapons/Wpn_Feldsher_E_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Autopser",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Harbinger of Grief",
+        "image": "assets/weapons/Wpn_Feldsher_C_Rec_Plague.png",
+        "popular": false
+      },
+      {
+        "name": "Terror Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Guide of the Darklands",
+        "image": "assets/weapons/Wpn_Feldsher_C_SpicyBlade_Rec_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "Unbending Support",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Restrainer of Depths",
+        "image": "assets/weapons/Wpn_Feldsher_C_Default_Rec_Diver.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Purgation",
+        "image": "assets/weapons/Wpn_Feldsher_C_Diver_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Tempered Naginata",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Magma Driller",
+        "image": "assets/weapons/Wpn_Feldsher_C_Base_Rec_Heated.png",
+        "popular": false
+      },
+      {
+        "name": "Scalpel",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "The amount of shadow energy Azuma receives for his attacks is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_R_SpicyBlade.png",
+        "popular": false
+      },
+      {
+        "name": "Different Approach",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Damage dealt to the opponent's block is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_R_base_Rec_Elegant.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Naginata",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_R_SpicyBlade_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Doubts",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_R_SpicyBlade_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Impending Inevitability",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_R_SpicyBlade_Rec_Star__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Transfusion",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Defense +10%",
+        "ability": "Azuma restores his health after using Consequence Management.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_E_RedVampire.png",
+        "popular": true
+      },
+      {
+        "name": "Immerser",
+        "rarity": "Epic",
+        "stats": "Shadow +15%",
+        "ability": "Azuma can enter his shadow form with half the bar of shadow energy.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Feldsher_E_Diver.png",
+        "popular": true
       }
     ]
   },
@@ -3697,7 +8068,8 @@ const SF4_HEROES = [
           "name": "Raging Flames",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Opponent Burns longer."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -3711,7 +8083,8 @@ const SF4_HEROES = [
           "name": "Earth on Fire",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Flamethrower creates a fire zone on the ground that Burns the opponent."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -3725,7 +8098,8 @@ const SF4_HEROES = [
           "name": "Shadow Flames",
           "icon": "assets/icons/SHADOW_FLAMES_RT.png",
           "description": "The Burning opponent gradually loses shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3739,7 +8113,8 @@ const SF4_HEROES = [
           "name": "Effective Flamethrower",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Flamethrower recharges faster."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -3753,7 +8128,8 @@ const SF4_HEROES = [
           "name": "Reinforced Body",
           "icon": "assets/icons/REINFORCED_BODY_RT.png",
           "description": "Fireguard is invulnerable when he is in shadow form."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -3767,7 +8143,8 @@ const SF4_HEROES = [
           "name": "Fate of Trickery",
           "icon": "assets/icons/Reg.png",
           "description": "Heroes on your team have a reduced ranged attack cooldown."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -3803,6 +8180,232 @@ const SF4_HEROES = [
         "duration": "6:01",
         "views": "5.9K views",
         "tag": "Pro Guide"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Model 2.3.7",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Fireguard_base.png",
+        "popular": false
+      },
+      {
+        "name": "Incinerator",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Fireguard_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Melted Amber",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_Porcelain.png",
+        "popular": false
+      },
+      {
+        "name": "Constellation Algorithm",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_Porcelain_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Phantom",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_White.png",
+        "popular": true
+      },
+      {
+        "name": "Metachitinous Scarab",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_White_Rec_Void.png",
+        "popular": true
+      },
+      {
+        "name": "Aquamarine Abyss",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_Cyber.png",
+        "popular": false
+      },
+      {
+        "name": "Delta Mantis",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Fireguard_E_Cyber_Rec_Green.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Incinerator",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Fireguard_E_Cyber_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Pyromancy",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Fireguard_E_Porcelain_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Cauterizers",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Model 2.3.7",
+        "image": "assets/weapons/Wpn_Fireguard_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Heating Element",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Incinerator",
+        "image": "assets/weapons/Wpn_Fireguard_C_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Blue Flame Kamas",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Phantom",
+        "image": "assets/weapons/Wpn_Fireguard_C_White.png",
+        "popular": false
+      },
+      {
+        "name": "Mandibles Module",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Metachitinous Scarab",
+        "image": "assets/weapons/Wpn_Fireguard_C_base_Rec_Void.png",
+        "popular": false
+      },
+      {
+        "name": "Voice of the Deep",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Aquamarine Abyss",
+        "image": "assets/weapons/wpn_Fireguard_C_Simplified_Rec_Cyber.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Kamas",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Incinerator",
+        "image": "assets/weapons/Wpn_Fireguard_C_Simplified_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "White-Hot Kamas",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Melted Amber",
+        "image": "assets/weapons/Wpn_Fireguard_C_Simplified_Rec_Porcelain.png",
+        "popular": false
+      },
+      {
+        "name": "Antigravity Navigators",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Constellation Algorithm",
+        "image": "assets/weapons/Wpn_Fireguard_C_Simplified_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Desolators",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Pyromancy",
+        "image": "assets/weapons/Wpn_Fireguard_C_Porcelain_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Mandibles-VII",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Delta Mantis",
+        "image": "assets/weapons/Wpn_Fireguard_C_Simplified_Rec_Green.png",
+        "popular": false
+      },
+      {
+        "name": "Flame Bearers",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "Opponent Burns longer.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_Simplified.png",
+        "popular": false
+      },
+      {
+        "name": "Scorching Essence",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Chance of critical attacks is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_Yellow.png",
+        "popular": false
+      },
+      {
+        "name": "Manuscript Burners",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_Simplified_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Kamas",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Conscience",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Supernova Shards",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_Simplified_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Intelligence",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_R_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Phantom Catalysts",
+        "rarity": "Epic",
+        "stats": "Shadow +10% • Defense +5%",
+        "ability": "By successfully attacking an opponent with kamas, Fireguard gains shadow energy.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Fireguard_E_Bones.png",
+        "popular": true
       }
     ]
   },
@@ -3869,7 +8472,8 @@ const SF4_HEROES = [
           "name": "Ardor",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "Cobra regains her health if she hits the opponent with the charged katars."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -3883,7 +8487,8 @@ const SF4_HEROES = [
           "name": "Self-Sharpening Blades",
           "icon": "assets/icons/FIERCE_ONSLAUGHT_RT.png",
           "description": "Cobra's katar damage increases every time she hits the opponent with charged katars."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -3897,7 +8502,8 @@ const SF4_HEROES = [
           "name": "Diffusing Blast",
           "icon": "assets/icons/DIFFUSING_BLAST_RT.png",
           "description": "Use of Shadow Ability leaves behind a cloud of Serpentoxin."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -3911,7 +8517,8 @@ const SF4_HEROES = [
           "name": "Plan B",
           "icon": "assets/icons/FIERCE_ONSLAUGHT_RT.png",
           "description": "Cobra deals increased damage if she has used up all Serpentoxin pods."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -3925,7 +8532,8 @@ const SF4_HEROES = [
           "name": "Flagship Product",
           "icon": "assets/icons/FLAGSHIP_PRODUCT_RT.png",
           "description": "Chargebite<nowiki/>'s cooldown starts immediately after its activation."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -3939,7 +8547,8 @@ const SF4_HEROES = [
           "name": "Fate of Belief",
           "icon": "assets/icons/Healing2.png",
           "description": "All healing effects restore more health to the Heroes on your team."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -3966,6 +8575,193 @@ const SF4_HEROES = [
         "duration": "7:11",
         "views": "5.9K views",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "The Outlaw",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Viper_base.png",
+        "popular": false
+      },
+      {
+        "name": "Neon Serpent",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Viper_R_base_Rec_Brat.png",
+        "popular": false
+      },
+      {
+        "name": "Vampire Lord",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Viper_R_base_Rec_Vampire.png",
+        "popular": false
+      },
+      {
+        "name": "Backstage Governor",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Viper_E_Mobster.png",
+        "popular": false
+      },
+      {
+        "name": "Urban Legend",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Viper_E_Graffiti.png",
+        "popular": true
+      },
+      {
+        "name": "Vindictive Capitalist",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Viper_E_Mobster_Rec_Glow.png",
+        "popular": false
+      },
+      {
+        "name": "Shogunate's Negotiator",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Viper_E_Shogun.png",
+        "popular": true
+      },
+      {
+        "name": "Flawless Ringleader",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Viper_E_Graffiti_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Vipers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "The Outlaw",
+        "image": "assets/weapons/Wpn_Viper_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Neon Fangs",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Neon Serpent",
+        "image": "assets/weapons/Wpn_Viper_C_base_Rec_Brat.png",
+        "popular": false
+      },
+      {
+        "name": "Double Troublemakers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Urban Legend",
+        "image": "assets/weapons/Wpn_Viper_C_base_Rec_Graffiti.png",
+        "popular": false
+      },
+      {
+        "name": "Vampire Kiss",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Vampire Lord",
+        "image": "",
+        "popular": false
+      },
+      {
+        "name": "Serpentine Wiles",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Backstage Governor",
+        "image": "assets/weapons/Wpn_Viper_C_base_Rec_Mobster.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Whip-Katars",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless Ringleader",
+        "image": "assets/weapons/Wpn_Viper_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Means of Production",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Vindictive Capitalist",
+        "image": "assets/weapons/Wpn_Viper_C_base_Rec_Glow.png",
+        "popular": false
+      },
+      {
+        "name": "Compromises",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_C_Base_Rec_Shogun.png",
+        "popular": false
+      },
+      {
+        "name": "Multichrome",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "Chargebite damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_base_Rec_Snake.png",
+        "popular": false
+      },
+      {
+        "name": "Ultraviolet",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Chargebite's recharge time has been lowered.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_base_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Ambition",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Lies",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Pale Quasar Venom",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Whips",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Goldfang Extravagant",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "Chargebite activation releases Serpentoxin around Cobra.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Viper_E_Chargeboom.png",
+        "popular": true
       }
     ]
   },
@@ -4027,7 +8823,8 @@ const SF4_HEROES = [
           "name": "Improved Flask",
           "icon": "assets/icons/GOLDEN_HARMONY_RT.png",
           "description": "Ling's Flask recharges faster and deals more damage."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -4041,7 +8838,8 @@ const SF4_HEROES = [
           "name": "Perfect Balance",
           "icon": "assets/icons/Shadowtalent.png",
           "description": "Ling gains a new Shadow Ability. Shadow form duration is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -4055,7 +8853,8 @@ const SF4_HEROES = [
           "name": "Shadow Flask",
           "icon": "assets/icons/Icon_ability_SE_accumulation.png",
           "description": "When Ling drinks from his Flask, he gains shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -4069,7 +8868,8 @@ const SF4_HEROES = [
           "name": "Flask Throw",
           "icon": "assets/icons/Icon_ability_Ling_t_4_2.png",
           "description": "When Slashing Strike is ready, Ling's ranged attack becomes a Flask Throw. It always deals critical damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -4083,7 +8883,8 @@ const SF4_HEROES = [
           "name": "Samurai Focus",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "A successful series of attacks by an opponent lowers the Ling's Slashing Strike counter by one."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -4097,7 +8898,8 @@ const SF4_HEROES = [
           "name": "Fate of Trickery",
           "icon": "assets/icons/Reg.png",
           "description": "Heroes on your team have a reduced ranged attack cooldown."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -4134,6 +8936,259 @@ const SF4_HEROES = [
         "duration": "1:12",
         "views": "Members",
         "tag": "Legendary Weapon"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Old Master",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Ling_base.png",
+        "popular": false
+      },
+      {
+        "name": "Lucky Samurai",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Ling_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Silver Dragon",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Samurai.png",
+        "popular": true
+      },
+      {
+        "name": "Guardian of the Banner",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Samurai_Rec_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Raven of the Looming Night",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Raven.png",
+        "popular": true
+      },
+      {
+        "name": "Ronin",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Ronin.png",
+        "popular": false
+      },
+      {
+        "name": "Prefecture's Defender",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Ronin_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Raven of the Still Twilight",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Ling_E_Raven_Rec_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Samurai",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Ling_E_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Experience",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Ling_E_Ronin_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Swallow",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Old Master",
+        "image": "assets/weapons/Wpn_Ling_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Snowfall",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Silver Dragon",
+        "image": "assets/weapons/Wpn_Ling_C_Samurai.png",
+        "popular": false
+      },
+      {
+        "name": "War Token",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Lucky Samurai",
+        "image": "assets/weapons/Wpn_Ling_C_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Guardian's Pride",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Guardian of the Banner",
+        "image": "assets/weapons/Wpn_Ling_C_Samurai_Rec_Gold.png",
+        "popular": false
+      },
+      {
+        "name": "Raven's Talon",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Raven of the Looming Night",
+        "image": "assets/weapons/Wpn_Ling_C_base_Rec_Raven.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Katana",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Samurai",
+        "image": "assets/weapons/Wpn_Ling_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Martyr's Reward",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Ronin",
+        "image": "assets/weapons/Wpn_Ling_C_base_Rec_Ronin.png",
+        "popular": false
+      },
+      {
+        "name": "Blade of a Thousand Fights",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_C_Default_Ronin_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Katana",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Experience",
+        "image": "assets/weapons/Wpn_Ling_C_base_Rec_Seasons.png",
+        "popular": false
+      },
+      {
+        "name": "Porcelain Vesper",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Raven of the Still Twilight",
+        "image": "assets/weapons/Wpn_Ling_C_Base_Rec_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Cherry-Steel Striker",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Ling's heavy attack damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_RedBlade.png",
+        "popular": false
+      },
+      {
+        "name": "Splendor",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "Ling gains bonus shadow energy from all sources.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_base_Rec_Dark.png",
+        "popular": false
+      },
+      {
+        "name": "Forbidden Knowledge",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Katana",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_Samurai_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Prejudice",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_Samurai_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Proficiency",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Shadow +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_R_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Candlesnuff",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Knocking down your opponent or attacking them on the ground deals bonus damage with poisonous spores.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_ling_r_base_rec_mycelium_council.png",
+        "popular": false
+      },
+      {
+        "name": "Shadow Damascus",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "Successful Slashing Strike burns out some of your opponent's shadow energy.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_E_Shadow_Edge.png",
+        "popular": true
+      },
+      {
+        "name": "Blade of the Primordials",
+        "rarity": "Legendary",
+        "stats": "Attack +10% • Shadow +10%",
+        "ability": "Legendary attack: ranged attack. When using a ranged attack, Ling takes a step back. He invokes the Guardian of the Shimmering Depths, who breathes a crystalline flame at the enemy. After summoning the spirit twice, Ling becomes invulnerable to the opponent's next attack.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_L_Spirit.png",
+        "popular": true
+      },
+      {
+        "name": "*Primordial of Fire",
+        "rarity": "Legendary",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_L_Spirit_1.png",
+        "popular": false
+      },
+      {
+        "name": "*Primordial of Shadow",
+        "rarity": "Legendary",
+        "stats": "+5% Attribute",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Ling_L_Spirit_3.png",
+        "popular": false
       }
     ]
   },
@@ -4195,7 +9250,8 @@ const SF4_HEROES = [
           "name": "Fierce Onslaught",
           "icon": "assets/icons/FIERCE_ONSLAUGHT_RT.png",
           "description": "Shadow Onslaught's damage is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -4209,7 +9265,8 @@ const SF4_HEROES = [
           "name": "Shadow Excellence",
           "icon": "assets/icons/SHADOW_EXCELLENCE_RT.png",
           "description": "After taking fatal damage, Kibo emits a shadow impulse, gains a lot of shadow energy, and regains some health."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -4223,7 +9280,8 @@ const SF4_HEROES = [
           "name": "Straight to the Point",
           "icon": "assets/icons/Icon_ability_SF_DamageBonus.png",
           "description": "First use of Kibo's Shadow Ability in a round deals increased damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -4237,7 +9295,8 @@ const SF4_HEROES = [
           "name": "On the Edge",
           "icon": "assets/icons/ON_THE_EDGE_RT.png",
           "description": "If Kibo is on low health, the Shadow Onslaught activates."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -4251,7 +9310,8 @@ const SF4_HEROES = [
           "name": "Shadow Supremacy",
           "icon": "assets/icons/SHADOW_SUPREMACY_RT.png",
           "description": "Kibo is invulnerable while Shadow Onslaught is active."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -4265,7 +9325,8 @@ const SF4_HEROES = [
           "name": "Fate of Ruthlessness",
           "icon": "assets/icons/Bullet.png",
           "description": "Heroes on your team have increased ranged attack damage."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -4294,6 +9355,214 @@ const SF4_HEROES = [
         "duration": "9:01",
         "views": "Best Fights",
         "tag": "Popular Gameplay"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Loner",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Kibo_base.png",
+        "popular": false
+      },
+      {
+        "name": "Crimson Death",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Kibo_R_Rose.png",
+        "popular": false
+      },
+      {
+        "name": "Duelist",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_Gray.png",
+        "popular": true
+      },
+      {
+        "name": "Oath to the Vermilion Dawn",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_Oriental.png",
+        "popular": false
+      },
+      {
+        "name": "Sunrise Bringer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_Oriental_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Call of the Silent Manor",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_Crane.png",
+        "popular": false
+      },
+      {
+        "name": "Rattlesnake",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_Gray_Rec_Venom.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Arbiter",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Kibo_E_judge.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Vengeance",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Kibo_E_Crane_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Kibo, the Final Eclipse",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Kibo_L_Eclipse.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "One True Companion",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Loner",
+        "image": "assets/weapons/Wpn_Kibo_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Solitude",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Duelist",
+        "image": "assets/weapons/Wpn_Kibo_C_Gray.png",
+        "popular": false
+      },
+      {
+        "name": "Gray Feather",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Call of the Silent Manor",
+        "image": "assets/weapons/Wpn_Kibo_C_Gray_Rec_Crane.png",
+        "popular": false
+      },
+      {
+        "name": "Farewell Kiss",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Crimson Death",
+        "image": "assets/weapons/Wpn_Kibo_C_Rose.png",
+        "popular": false
+      },
+      {
+        "name": "Vermilion Alloy",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Oath to the Vermilion Dawn",
+        "image": "assets/weapons/Wpn_Kibo_C_Oriental.png",
+        "popular": false
+      },
+      {
+        "name": "The First Ray",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sunrise Bringer",
+        "image": "assets/weapons/Wpn_Kibo_C_Oriental_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Katana",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Flawless Vengeance",
+        "image": "assets/weapons/Wpn_Kibo_C_Gray_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sharpened Emerald",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Rattlesnake",
+        "image": "assets/weapons/Wpn_Kibo_C_Gray_Rec_Venom.png",
+        "popular": false
+      },
+      {
+        "name": "Fate's End",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Grand Arbiter",
+        "image": "assets/weapons/Wpn_kibo_c_base_rec_judge.png",
+        "popular": false
+      },
+      {
+        "name": "Abyss",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "Chance of critical attacks is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_R_Gray_Rec_Purple.png",
+        "popular": false
+      },
+      {
+        "name": "Paradigm",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Kibo's blocked attacks deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_R_base_Rec_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Passion",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Defense +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_R_Gray_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Hatred",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_R_Gray_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Gaze into Nothingness",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_R_Gray_Rec_Star__1_.png",
+        "popular": false
+      },
+      {
+        "name": "Scarlet Vengeance",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Defense +5%",
+        "ability": "After successfully using a Shadow Ability, Kibo regains her health.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Kibo_E_RedVampire.png",
+        "popular": true
+      },
+      {
+        "name": "Burning Promises",
+        "rarity": "Epic",
+        "stats": "Attack +7% • Shadow +8%",
+        "ability": "Successful attacks with Shadow Onslaught or shadow abilities grant Kibo Prophecies. After accumulating 5 Prophecies, she briefly enters the state of Revelation, during which her shadow energy is not consumed.",
+        "includedSkin": "Kibo, the Final Eclipse",
+        "image": "assets/weapons/Wpn_Kibo_E_Eclipse.png",
+        "popular": true
       }
     ]
   },
@@ -4360,7 +9629,8 @@ const SF4_HEROES = [
           "name": "Perfect Stealth",
           "icon": "assets/icons/PERFECT_STEALTH_RT.png",
           "description": "The duration of the Hunter in the Shadows ability is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -4374,7 +9644,8 @@ const SF4_HEROES = [
           "name": "The",
           "icon": "assets/icons/Icon_ability_gear.png",
           "description": "Mark of the Order duration is increased."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -4388,7 +9659,8 @@ const SF4_HEROES = [
           "name": "Sharpest Blades",
           "icon": "assets/icons/SHARPEST_BLADES_RT.png",
           "description": "Each successful claw attack has a chance to deal increased damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 4,
@@ -4402,7 +9674,8 @@ const SF4_HEROES = [
           "name": "Egoist",
           "icon": "assets/icons/EGOIST_RT.png",
           "description": "As long as the opponent bears the Mark of the Order, he/she cannot gain any shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 5,
@@ -4416,7 +9689,8 @@ const SF4_HEROES = [
           "name": "Unrivaled Assassin",
           "icon": "assets/icons/UNRIVALED_ASSASSIN_RT.png",
           "description": "A successful attack while invisible greatly reduces the cooldown time of the Hunter in the Shadows ability."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -4430,7 +9704,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -4466,6 +9741,202 @@ const SF4_HEROES = [
         "duration": "8:27",
         "views": "Best Fights",
         "tag": "Best Fights"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Shadow Demon",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Lynx_base.png",
+        "popular": false
+      },
+      {
+        "name": "Predator of Sneer Street",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Lynx_E_Mafia.png",
+        "popular": false
+      },
+      {
+        "name": "Head of the Order",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Lynx_E_Original.png",
+        "popular": true
+      },
+      {
+        "name": "Venturer",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Lynx_R_base_Rec_Fancy.png",
+        "popular": false
+      },
+      {
+        "name": "Daimyo Shinobi",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Lynx_E_Original_Rec_White.png",
+        "popular": false
+      },
+      {
+        "name": "Syndicate Duke",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Lynx_E_Mafia_Rec_Violet.png",
+        "popular": false
+      },
+      {
+        "name": "Flawless Demon",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Lynx_E_Mafia_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Lynx, the Namestealer",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Lynx_L_Hood.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Order's Claws",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Shadow Demon",
+        "image": "assets/weapons/Wpn_Lynx_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Legacy",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Head of the Order",
+        "image": "assets/weapons/Wpn_Lynx_C_Original.png",
+        "popular": false
+      },
+      {
+        "name": "Venturer Luck",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Venturer",
+        "image": "assets/weapons/Wpn_Lynx_C_base_Rec_Fancy.png",
+        "popular": false
+      },
+      {
+        "name": "Tekkō-Kagi",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Daimyo Shinobi",
+        "image": "assets/weapons/Wpn_Lynx_C_Original_Rec_White.png",
+        "popular": false
+      },
+      {
+        "name": "Stained Claws",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Predator of Sneer Street",
+        "image": "assets/weapons/Wpn_Lynx_C_Original_Rec_Mafia.png",
+        "popular": false
+      },
+      {
+        "name": "Trophy Tekko-Kagi",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Flawless Demon",
+        "image": "assets/weapons/Wpn_Lynx_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Silent Enforcers",
+        "rarity": "Common",
+        "stats": "Shadow +5%",
+        "ability": "",
+        "includedSkin": "Syndicate Duke",
+        "image": "assets/weapons/Wpn_Lynx_C_Base_Rec_Violet.png",
+        "popular": false
+      },
+      {
+        "name": "Assassin's Pride",
+        "rarity": "Rare",
+        "stats": "Attack +10%",
+        "ability": "An attack from invisibility deals extra damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_Rich.png",
+        "popular": false
+      },
+      {
+        "name": "Ruthless Onyx",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "Mark damage is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_base_Black.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Vanity",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Betrayal",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Infinity Scar",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Artery Hunters",
+        "rarity": "Rare",
+        "stats": "Shadow +7% • Defense +3%",
+        "ability": "After entering the Shadow Form or its analog, the Hero temporarily restores health with their successful weapon attacks.",
+        "includedSkin": "",
+        "image": "assets/weapons/wpn_Lynx_R_Default_Rec_Vamp.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Claws",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Paper Shredders",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Assassin's Legacy",
+        "rarity": "Epic",
+        "stats": "Attack +7% • Shadow +8%",
+        "ability": "If Lynx's health falls low, his Demonic Power awakens.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Lynx_E_Legacy.png",
+        "popular": true
       }
     ]
   },
@@ -4527,7 +9998,8 @@ const SF4_HEROES = [
           "name": "Survival Course",
           "icon": "assets/icons/CAT_TRAINING_LT.png",
           "description": "When Midnight successfully uses Blink, she restores some health."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -4541,7 +10013,8 @@ const SF4_HEROES = [
           "name": "Cornered Beast",
           "icon": "assets/icons/FIERCE_ONSLAUGHT_RT.png",
           "description": "If Midnight has less than 35% health, her attacks deal bonus damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -4555,7 +10028,8 @@ const SF4_HEROES = [
           "name": "Distant Shift",
           "icon": "assets/icons/DISTANT_SHIFT_RT.png",
           "description": "Midnight's Ranged attack activates Shadow Shift."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -4569,7 +10043,8 @@ const SF4_HEROES = [
           "name": "Precise Shift",
           "icon": "assets/icons/PRECISE_SHIFT_RT.png",
           "description": "When Shadow Shift is activated, Midnight can attack or move away to appear closer or further away from the opponent respectively."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -4583,7 +10058,8 @@ const SF4_HEROES = [
           "name": "For the Chancellor",
           "icon": "assets/icons/CUTTING_EDGE_RT.png",
           "description": "When Midnight is in shadow form, her successful sai attacks deal critical damage."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -4597,7 +10073,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -4633,6 +10110,241 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Herald's Agent",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Midnight_base.png",
+        "popular": false
+      },
+      {
+        "name": "Nocturnal Huntress",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Midnight_R_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Ice-Cold Assassin",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Midnight_E_Ghost.png",
+        "popular": true
+      },
+      {
+        "name": "Barracuda",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Midnight_E_Witch.png",
+        "popular": false
+      },
+      {
+        "name": "Twilight Hunt Triumphant",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Midnight_E_Assassin.png",
+        "popular": false
+      },
+      {
+        "name": "Paradise Killer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Midnight_E_Asassin_Rec_White.png",
+        "popular": true
+      },
+      {
+        "name": "Sinister's Ball Swan",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Midnight_E_Shinobi.png",
+        "popular": false
+      },
+      {
+        "name": "Enigmatic Guest",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_midnight_e_shinobi_rec_purple.png",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Assassin",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_Art_Midnight_E_Witch_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Sovereign of Suddenness",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Midnight_E_Asassin_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Agent's Sai",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Icy Slicers",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Ice-Cold Assassin",
+        "image": "assets/weapons/Wpn_Midnight_C_Ghost.png",
+        "popular": false
+      },
+      {
+        "name": "Nocturnal Duet",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Nocturnal Huntress",
+        "image": "assets/weapons/Wpn_Midnight_C_Blue.png",
+        "popular": false
+      },
+      {
+        "name": "Ritual",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Barracuda",
+        "image": "assets/weapons/Wpn_Midnight_C_base_Rec_Witch.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Sai",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Assassin",
+        "image": "assets/weapons/Wpn_Midnight_C_base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Abductors of Mysteries",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Twilight Hunt Triumphant",
+        "image": "assets/weapons/Wpn_Midnight_C_base_Rec_Assassin-1.png",
+        "popular": false
+      },
+      {
+        "name": "Opulent and Lethal",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Paradise Killer",
+        "image": "assets/weapons/Wpn_Midnight_C_base_Rec_White.png",
+        "popular": false
+      },
+      {
+        "name": "Luxurious Sai",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Sovereign of Suddenness",
+        "image": "assets/weapons/Wpn_Midnight_C_Base_Rec_Season_2.png",
+        "popular": false
+      },
+      {
+        "name": "Malignant Curtsey",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_C_Base_Rec_Shinobi.png",
+        "popular": false
+      },
+      {
+        "name": "Prestige",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Enigmatic Guest",
+        "image": "assets/weapons/Wpn_midnight_c_base_rec_purple.png",
+        "popular": false
+      },
+      {
+        "name": "Infiltrators",
+        "rarity": "Rare",
+        "stats": "Shadow +5% • Defense +5%",
+        "ability": "The amount of shadow energy Midnight receives for using Evasion Technique is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_Default_Rec_GoldenDark.png",
+        "popular": false
+      },
+      {
+        "name": "Heartbreakers",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Shadow +5%",
+        "ability": "Critical attack chance is increased.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_base_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Hidden Meanings Sai",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_Base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Sai",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_base_Rec_Summer_22.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Mercilessness",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Elusiveness",
+        "rarity": "Rare",
+        "stats": "Attack +7% • Defense +3%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_R_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Ebb and Flow",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Jumping up or forward grants Moon's Blessing, temporarily increasing all damage dealt.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_midnight_r_base_rec_midautumn.png",
+        "popular": false
+      },
+      {
+        "name": "Crystallizers",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "Parrying with the Blink freezes the opponent.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_E_Trident.png",
+        "popular": true
+      },
+      {
+        "name": "Nocturne",
+        "rarity": "Epic",
+        "stats": "Attack +15%",
+        "ability": "Each use of the Evasion Technique grants Nocturne a charge. At 4 charges, the next series of weapon attacks becomes critical and breaks opponent's block.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Midnight_E_Feather.png",
+        "popular": true
       }
     ]
   },
@@ -4699,7 +10411,8 @@ const SF4_HEROES = [
           "name": "Lightning Leap",
           "icon": "assets/icons/RT_1_Raikichi.png",
           "description": "Hop backward is replaced by lightning-fast leap. Needs time to recharge."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -4713,7 +10426,8 @@ const SF4_HEROES = [
           "name": "Athlete Reflex",
           "icon": "assets/icons/RT_2_Raikichi.png",
           "description": "When Raikichi's health drops below 20%, he enters Overload."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -4727,7 +10441,8 @@ const SF4_HEROES = [
           "name": "Sparkling Duel",
           "icon": "assets/icons/RT_3_Raikichi.png",
           "description": "While Electric Field is active, Raikichi receives Sparks from opponent's attacks."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -4741,7 +10456,8 @@ const SF4_HEROES = [
           "name": "Breath Control",
           "icon": "assets/icons/RT_4_Raikichi.png",
           "description": "Non-amplified Stunt uses up 3 Sparks instead of all of them."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -4755,7 +10471,8 @@ const SF4_HEROES = [
           "name": "Cool Talent",
           "icon": "assets/icons/RT_5_Raikichi.png",
           "description": "Raikichi can use Dash while attacking with his legs."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 6,
@@ -4769,7 +10486,8 @@ const SF4_HEROES = [
           "name": "Fate of Pain",
           "icon": "assets/icons/Shadetime.png",
           "description": "Raikichi's Overload duration is increased. Heroes on your team have increased shadow form duration."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -4804,6 +10522,121 @@ const SF4_HEROES = [
         "duration": "12:58",
         "views": "40K views",
         "tag": "Top Skilled Duel"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Athlete",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Raikichi_base.png",
+        "popular": false
+      },
+      {
+        "name": "Red Lightning",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Raikichi_R_Base_Rec_Inky.png",
+        "popular": false
+      },
+      {
+        "name": "Scorched Gusoku",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Raikichi_E_Burned.png",
+        "popular": true
+      },
+      {
+        "name": "Roaring Hurricane",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Raikichi_E_brawler.png",
+        "popular": true
+      },
+      {
+        "name": "Haunted Champion",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Raikichi_E_Burned_Rec_Season.png",
+        "popular": false
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Electroplated Knuckles",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Athlete",
+        "image": "assets/weapons/Wpn_Raikichi_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Anode and Cathode",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Red Lightning",
+        "image": "assets/weapons/Wpn_Raikichi_C_Base_Rec_Inky.png",
+        "popular": false
+      },
+      {
+        "name": "Bolt-Eaters",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Scorched Gusoku",
+        "image": "assets/weapons/Wpn_Raikichi_C_Base_Rec_Burned.png",
+        "popular": false
+      },
+      {
+        "name": "Spirits of Victory",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Champion",
+        "image": "assets/weapons/Wpn_Raikichi_C_Base_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Biters",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Roaring Hurricane",
+        "image": "assets/weapons/Wpn_Raikichi_C_base_Rec_Brawler.png",
+        "popular": false
+      },
+      {
+        "name": "Illegal Bets",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Thunder +5%",
+        "ability": "When you enter Overload, the next series of attacks will deal increased damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Raikichi_R_Base_Rec_Viper.png",
+        "popular": false
+      },
+      {
+        "name": "Reapers of Impulsiveness",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Thunder +3% • Defense +3%",
+        "ability": "Raikichi restores some health upon entering Overload.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Raikichi_R_Base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Sickeners",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Thunder +5%",
+        "ability": "Knocking down your opponent or attacking them on the ground deals bonus damage with poisonous spores.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_raikichi_r_lord_rec_mycelium_council.png",
+        "popular": false
+      },
+      {
+        "name": "Possessed Cinders",
+        "rarity": "Epic",
+        "stats": "Thunder +10% • Defense +5%",
+        "ability": "Using Stunts in Overload extends the duration of Overload.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Raikichi_E_Burned.png",
+        "popular": true
       }
     ]
   },
@@ -4865,7 +10698,8 @@ const SF4_HEROES = [
           "name": "Shadow Sync",
           "icon": "assets/icons/SHADOW_SYNC_RT.png",
           "description": "At the start of the round, Itu instantly gains some shadow energy."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 2,
@@ -4879,7 +10713,8 @@ const SF4_HEROES = [
           "name": "Cutting Edge",
           "icon": "assets/icons/CUTTING_EDGE_RT.png",
           "description": "If the Spacetime Slash fails, Itu leaves an energy impulse that deals damage to the opponent on impact."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 3,
@@ -4893,7 +10728,8 @@ const SF4_HEROES = [
           "name": "Metaphysical Calculation",
           "icon": "assets/icons/METAPHYSICAL_CALCULATION_RT.png",
           "description": "Itu restores health while concentrating before the Spacetime Slash."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -4907,7 +10743,8 @@ const SF4_HEROES = [
           "name": "Pursuit of Excellence",
           "icon": "assets/icons/PURSUIT_OF_EXCELLENCE_RT.png",
           "description": "Each successful attack by Itu increases his damage. A successful attack of the opponent resets this effect."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -4921,7 +10758,8 @@ const SF4_HEROES = [
           "name": "Behold The Future",
           "icon": "assets/icons/BEHOLD_THE_FUTURE_RT.png",
           "description": "Upon achieving maximum concentration before the Spacetime Slash, Itu performs an attack that is impossible to evade."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 6,
@@ -4935,7 +10773,8 @@ const SF4_HEROES = [
           "name": "Fate of Thirst",
           "icon": "assets/icons/Supershade.png",
           "description": "Successful attacks give additional shadow energy to the Heroes on your team."
-        }
+        },
+        "best": "left"
       }
     ],
     "trivia": [
@@ -4978,6 +10817,193 @@ const SF4_HEROES = [
         "duration": "2:38",
         "views": "4.3K views",
         "tag": "Pro Guide"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Chancellor",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Itu_base.png",
+        "popular": false
+      },
+      {
+        "name": "Seeker of Truth",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Itu_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Stargazer",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Itu_R_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Dark Puppeteer",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Itu_E_Master.png",
+        "popular": false
+      },
+      {
+        "name": "The Destroyer of Epochs",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_Itu_E_Demon.png",
+        "popular": true
+      },
+      {
+        "name": "Seasoned Chancellor",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_Itu_E_Deamon_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Haunted Scholar",
+        "rarity": "Seasonal",
+        "image": "assets/skins/Preview_art_itu_e_master_rec_season.png",
+        "popular": false
+      },
+      {
+        "name": "Itu, the Void's Dream",
+        "rarity": "Legendary",
+        "image": "assets/skins/Preview_art_Itu_L_Cosmic.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Shinken",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Chancellor",
+        "image": "assets/weapons/wpn_Itu_C_Default.png",
+        "popular": false
+      },
+      {
+        "name": "Burden of Truth",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seeker of Truth",
+        "image": "assets/weapons/wpn_Itu_C_Default_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Blade of Timelessness",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "The Destroyer of Epochs",
+        "image": "assets/weapons/wpn_Itu_C_Default_Rec_Demon.png",
+        "popular": false
+      },
+      {
+        "name": "Cold Cosmos",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Stargazer",
+        "image": "assets/weapons/Wpn_Itu_C_Default_Rec_Star.png",
+        "popular": false
+      },
+      {
+        "name": "Grand Blade",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Seasoned Chancellor",
+        "image": "assets/weapons/Wpn_Itu_C_Default_Rec_Season.png",
+        "popular": false
+      },
+      {
+        "name": "Manipulator",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Dark Puppeteer",
+        "image": "assets/weapons/Wpn_Itu_C_Default_Rec_Master.png",
+        "popular": false
+      },
+      {
+        "name": "Spirits of Logic",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Haunted Scholar",
+        "image": "assets/weapons/Wpn_itu_c_base_rec_season2.png",
+        "popular": false
+      },
+      {
+        "name": "Thousand Pages' Blade",
+        "rarity": "Rare",
+        "stats": "Attack +6% • Shadow +6% • Defense +6%",
+        "ability": "The attribute bonus is doubled in Stories.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_R_base_Rec_April.png",
+        "popular": false
+      },
+      {
+        "name": "Reaper of Knowledge",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +3% • Defense +3%",
+        "ability": "The Hero restores some health upon entering the shadow form.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_R_base_Rec_Mystic.png",
+        "popular": false
+      },
+      {
+        "name": "Universe Razor",
+        "rarity": "Rare",
+        "stats": "Attack +15% • Defense -5%",
+        "ability": "Your damage increases if your opponent has 20% more health than you.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_R_Universe.png",
+        "popular": false
+      },
+      {
+        "name": "Azure Wave Shinken",
+        "rarity": "Rare",
+        "stats": "Shadow +10%",
+        "ability": "The hero starts the round with a partially filled energy bar.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_R_base_Rec_Summer.png",
+        "popular": false
+      },
+      {
+        "name": "Blossoming Omniscience",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Increases protection from Shadow Abilities and its alternatives.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_R_Base_Rec_Sakura.png",
+        "popular": false
+      },
+      {
+        "name": "Lonely Moonbeam",
+        "rarity": "Rare",
+        "stats": "Attack +3% • Shadow +7%",
+        "ability": "Jumping up or forward grants Moon's Blessing, temporarily increasing all damage dealt.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_itu_r_base_rec_midautumn.png",
+        "popular": false
+      },
+      {
+        "name": "Blade of Dimensions",
+        "rarity": "Epic",
+        "stats": "Attack +10% • Shadow +5%",
+        "ability": "During Time Manipulation, Blade of Dimensions attacks teleport Itu.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_E_Vortex.png",
+        "popular": true
+      },
+      {
+        "name": "Key to Infinity",
+        "rarity": "Epic",
+        "stats": "Attack +8% • Shadow +8%",
+        "ability": "Upon entering the shadow form, Itu charges his katana. The next heavy attack leaves a space gap at the point of impact, which deals damage to the opponent and collapses after a few seconds.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Itu_E_Cosmic.png",
+        "popular": true
       }
     ]
   },
@@ -5044,7 +11070,8 @@ const SF4_HEROES = [
           "name": "Obedience Training",
           "icon": "assets/icons/Shogun1_right.png",
           "description": "The damage dealt by Dog's attacks is increased, and the duration of the stun is extended."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 2,
@@ -5058,7 +11085,8 @@ const SF4_HEROES = [
           "name": "Heavy Execution",
           "icon": "assets/icons/Shogun2_right.png",
           "description": "While holding down the attack button, Shogun charges up a heavy attack, increasing its damage and range. If the attack is charged sufficiently, it will become critical."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 3,
@@ -5072,7 +11100,8 @@ const SF4_HEROES = [
           "name": "Ruthless Advance",
           "icon": "assets/icons/Icon_ability_Sarge_Heavy_Kick_Upgrade.png",
           "description": "Shogun gains a special kick that makes him unbreakable while using it."
-        }
+        },
+        "best": "left"
       },
       {
         "tier": 4,
@@ -5086,7 +11115,8 @@ const SF4_HEROES = [
           "name": "Overlord of Oppression",
           "icon": "assets/icons/Shogun5_right.png",
           "description": "When Shogun takes fatal damage, he uses Dog to restore some health. Dog falls into Agony - for a short time, he moves and recovers faster."
-        }
+        },
+        "best": "right"
       },
       {
         "tier": 5,
@@ -5100,7 +11130,8 @@ const SF4_HEROES = [
           "name": "Fate of Strength",
           "icon": "assets/icons/Ground_blast.png",
           "description": "Heroes on your team have increased critical damage."
-        }
+        },
+        "best": "right"
       }
     ],
     "trivia": [
@@ -5143,6 +11174,73 @@ const SF4_HEROES = [
         "duration": "5:12",
         "views": "18K views",
         "tag": "Unlock Guide"
+      }
+    ],
+    "skins": [
+      {
+        "name": "Demon of Power",
+        "rarity": "Common",
+        "image": "assets/skins/Preview_art_Shogun_base.png",
+        "popular": false
+      },
+      {
+        "name": "Blaze of War",
+        "rarity": "Rare",
+        "image": "assets/skins/Preview_art_Shogun_R_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Doomed to Dominion",
+        "rarity": "Epic",
+        "image": "assets/skins/Preview_art_shogun_e_lycoris.png",
+        "popular": true
+      }
+    ],
+    "weapons": [
+      {
+        "name": "Usurper",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Demon of Power",
+        "image": "assets/weapons/Wpn_Shogun_C_Base.png",
+        "popular": false
+      },
+      {
+        "name": "Apotheosis",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Blaze of War",
+        "image": "assets/weapons/Shogun_C_Base_Rec_Red.png",
+        "popular": false
+      },
+      {
+        "name": "Devastation",
+        "rarity": "Common",
+        "stats": "Attack +5%",
+        "ability": "",
+        "includedSkin": "Doomed to Dominion",
+        "image": "assets/weapons/Wpn_shogun_c_base_rec_lycoris.png",
+        "popular": false
+      },
+      {
+        "name": "Guarantor of Obedience",
+        "rarity": "Rare",
+        "stats": "Attack +5% • Defense +5%",
+        "ability": "Attacks against opponents stunned by Dog deal additional damage.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_Shogun_R_base_Rec_Vassal.png",
+        "popular": false
+      },
+      {
+        "name": "Brood of Supremacy",
+        "rarity": "Epic",
+        "stats": "Attack +5% • Shadow +10%",
+        "ability": "In Shadow Form, a successful weapon attack applies Corruption to the opponent, which deals damage when it expires. Further successful attacks extend Corruption and increase its damage exponentially.",
+        "includedSkin": "",
+        "image": "assets/weapons/Wpn_shogun_e_lycoris.png",
+        "popular": true
       }
     ]
   }

@@ -958,6 +958,281 @@ button {
   margin-top: 0.25rem;
 }
 
+/* Skins & Weapons Showcase inside Hero Pop-up */
+.armory-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.armory-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.armory-header h4 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.armory-tabs {
+  display: inline-flex;
+  gap: 0.45rem;
+  background: rgba(7, 6, 11, 0.7);
+  padding: 0.28rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+}
+
+.armory-tab {
+  padding: 0.36rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.armory-tab.is-active {
+  background: var(--purple);
+  color: #fff;
+}
+
+.armory-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.skins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 0.75rem;
+}
+
+.skin-item {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: rgba(7, 6, 11, 0.72);
+  border: 1px solid var(--border-subtle);
+  color: inherit;
+  text-align: left;
+  transition: transform 0.18s ease, border-color 0.2s ease;
+}
+
+.skin-item:hover,
+.skin-item.is-active {
+  transform: translateY(-2px);
+  border-color: var(--gold-bright);
+}
+
+.skin-item--popular {
+  border-color: rgba(251, 191, 36, 0.48);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.08), rgba(7, 6, 11, 0.78));
+}
+
+.skin-popular-tag {
+  position: absolute;
+  bottom: 0.42rem;
+  left: 0.42rem;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.42rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.94), rgba(217, 119, 6, 0.94));
+  color: #110f1a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.weapon-item--popular {
+  border-color: rgba(251, 191, 36, 0.52);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(7, 6, 11, 0.78));
+}
+
+.weapon-popular-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.12rem 0.44rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.26), rgba(16, 185, 129, 0.2));
+  border: 1px solid rgba(251, 191, 36, 0.6);
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+.skin-item-media {
+  position: relative;
+  height: 150px;
+  background: radial-gradient(circle at 50% 42%, rgba(139, 92, 246, 0.22), #090810 80%);
+  overflow: hidden;
+}
+
+.skin-item-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  transform: scale(1.12);
+}
+
+.skin-rarity-tag {
+  position: absolute;
+  top: 0.4rem;
+  left: 0.4rem;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.42rem;
+  border-radius: 999px;
+  background: rgba(7, 6, 11, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e2e8f0;
+}
+
+.skin-rarity-tag--Rare {
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.5);
+}
+.skin-rarity-tag--Epic {
+  color: #e9d5ff;
+  border-color: rgba(168, 85, 247, 0.55);
+}
+.skin-rarity-tag--Seasonal {
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.5);
+}
+.skin-rarity-tag--Legendary {
+  color: var(--gold-bright);
+  border-color: rgba(251, 191, 36, 0.6);
+}
+
+.skin-item-name {
+  padding: 0.55rem 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.weapon-rarity-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.weapon-filter-pill {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.weapon-filter-pill.is-active {
+  background: var(--gold);
+  border-color: var(--gold-bright);
+  color: #110f1a;
+}
+
+.weapons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+  gap: 0.75rem;
+}
+
+.weapon-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(7, 6, 11, 0.72);
+  border: 1px solid var(--border-subtle);
+}
+
+.weapon-item--Epic,
+.weapon-item--Legendary {
+  border-color: rgba(168, 85, 247, 0.35);
+}
+
+.weapon-item-thumb {
+  width: 68px;
+  height: 68px;
+  border-radius: 8px;
+  background: radial-gradient(circle at center, rgba(139, 92, 246, 0.2), #0a0912);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 4px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.weapon-item-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.weapon-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  min-width: 0;
+}
+
+.weapon-item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.weapon-item-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.weapon-item-stats {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--emerald);
+}
+
+.weapon-item-ability {
+  margin: 0;
+  font-size: 0.77rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.weapon-item-skin {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
 .empty-state {
   text-align: center;
   padding: 2.5rem 1rem;
@@ -1469,6 +1744,11 @@ button {
   border: 1px solid var(--border-subtle);
 }
 
+.talent-node--best {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(245, 158, 11, 0.08));
+  border-color: rgba(251, 191, 36, 0.45);
+}
+
 .talent-node-icon {
   width: 40px;
   height: 40px;
@@ -1480,11 +1760,40 @@ button {
   flex-shrink: 0;
 }
 
+.talent-node-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.2rem;
+}
+
 .talent-node-name {
   font-weight: 700;
   font-size: 0.84rem;
   color: var(--text-primary);
-  margin-bottom: 0.15rem;
+}
+
+.best-talent-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.12rem 0.48rem;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(16, 185, 129, 0.22));
+  border: 1px solid rgba(251, 191, 36, 0.6);
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+.talent-meta-note {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
 }
 
 .talent-node-desc {
@@ -2240,6 +2549,16 @@ button {
     padding: 0.65rem 0.5rem;
     font-size: 0.8rem;
     text-align: center;
+  }
+  .skins-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .skin-item-media {
+    height: 132px;
+  }
+  .weapons-grid {
+    grid-template-columns: 1fr;
   }
   .footer-inner {
     flex-direction: column;
