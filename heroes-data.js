@@ -1,4 +1,4 @@
-// Shadow Fight 4: Arena — All 31 Playable Heroes (with Fandom Lore, Connections, Trivia, Abilities, Talents & Icons)
+// Shadow Fight 4: Arena — All 31 Playable Heroes (with Fandom Lore, Story Videos & Popular Gameplay)
 const SF4_HEROES = [
   {
     "slug": "kate",
@@ -128,7 +128,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Member of the Legion Liquidators; sworn enemy of heavy shadow-energy users like Shang, Marcus, and Emperor.",
-    "whyPopular": "Go-to F2P counter against shadow-reliant teams thanks to satisfying Shadow Burn drains."
+    "whyPopular": "Go-to F2P counter against shadow-reliant teams thanks to satisfying Shadow Burn drains.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "ironclad",
@@ -272,7 +295,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Outcast Legion brawler from Shadow Fight 3; fights bare-handed after an unjust trial stripped his right to bear arms.",
-    "whyPopular": "Adored by aggressive players for unstoppable Unbreakable brawling, zero weapon needed, and hilarious raw toughness."
+    "whyPopular": "Adored by aggressive players for unstoppable Unbreakable brawling, zero weapon needed, and hilarious raw toughness.",
+    "storyVideo": {
+      "id": "ymM-TtcnvNg",
+      "title": "FULL Story of Ironclad l Shadow Fight Lore",
+      "duration": "10:48",
+      "views": "7.2K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "sacOXpP8OrM",
+        "title": "One Legendary Ironclad vs Full Team… What Happened Next?",
+        "duration": "7:03",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      }
+    ]
   },
   {
     "slug": "jack-bulwark",
@@ -416,7 +462,31 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Future Legion defender of the Shadow Squad era; plucked out of time by the Shadow Mind right before the capital fell.",
-    "whyPopular": "The ultimate anti-meta wall: stacking Fractures and parrying shadow forms with Shadow Fortress feels unstoppable."
+    "whyPopular": "The ultimate anti-meta wall: stacking Fractures and parrying shadow forms with Shadow Fortress feels unstoppable.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "JTrZKeBM-4w",
+        "title": "THIS WEAPON IS BUILT DIFFERENT! 😈 | How to Play with Jack Bulwark's Epic Weapon",
+        "duration": "12:11",
+        "views": "5.4K views",
+        "tag": "Epic Weapon"
+      },
+      {
+        "id": "NWSb6427PsU",
+        "title": "Bulwark Temporal Epic Weapon is Best #shadowfight4",
+        "duration": "SHORT",
+        "views": "Short",
+        "tag": "Short Highlight",
+        "isShort": true
+      }
+    ]
   },
   {
     "slug": "helga",
@@ -565,7 +635,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Daughter of the King of the Legion (Moira/Helga royal bloodline) who fled the Tower of Abdicators to forge her own path.",
-    "whyPopular": "Comeback queen—Shield of Light turns fatal hits into a glowing golden counter-attack."
+    "whyPopular": "Comeback queen—Shield of Light turns fatal hits into a glowing golden counter-attack.",
+    "storyVideo": {
+      "id": "cDfIFsZOG38",
+      "title": "The Secret Family (Part-2) of Shadow Fight 4 Arena | You Missed This",
+      "duration": "4:38",
+      "views": "5.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "sJ1ZMMydEpY",
+        "title": "How to use Helga Like a Pro🔥 | Full Guide Shadow fight 4 arena",
+        "duration": "7:34",
+        "views": "4.9K views",
+        "tag": "Pro Guide"
+      }
+    ]
   },
   {
     "slug": "sarge",
@@ -700,7 +786,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Commander Otto Heim of the Legion Shadow Squad; carries deep personal grief and vengeance against the Heralds.",
-    "whyPopular": "Easy to understand yet terrifying to face—invulnerable Hammer Shadow Form punishes greedy attackers instantly."
+    "whyPopular": "Easy to understand yet terrifying to face—invulnerable Hammer Shadow Form punishes greedy attackers instantly.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "marcus",
@@ -825,7 +934,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Legendary Legion General and key Shadow Fight 3 ally alongside June and Itu, caught in a temporal glitch.",
-    "whyPopular": "Surged to the top after reworks—his Glitch state, giant greatsword hits, and healing talents crush passive campers."
+    "whyPopular": "Surged to the top after reworks—his Glitch state, giant greatsword hits, and healing talents crush passive campers.",
+    "storyVideo": {
+      "id": "ZhMtCCqjpNc",
+      "title": "Truth behind Marcus Glitch in Game🤔 | Marcus Full Story Explained",
+      "duration": "4:14",
+      "views": "4.1K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "jrHvkuNRdjo",
+        "title": "How to use Marcus Like a Pro🔥 | Full Guide Shadow fight 4 arena",
+        "duration": "6:50",
+        "views": "9.4K views",
+        "tag": "Pro Guide"
+      },
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "Popular PvP"
+      }
+    ]
   },
   {
     "slug": "lord-gideon",
@@ -974,7 +1106,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Charismatic Legion aristocrat and bounty hunter tied to the dark underworld of the Shadow Fight universe.",
-    "whyPopular": "Stands out as a stylish gunslinger-duelist bringing rifle spacing into a melee fighting game."
+    "whyPopular": "Stands out as a stylish gunslinger-duelist bringing rifle spacing into a melee fighting game.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "grand-inquisitor",
@@ -1121,7 +1276,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Grand Inquisitor Ingvar, fanatical head of the Tower of Light—the same order Helga escaped from.",
-    "whyPopular": "Flashy airborne Form of Light visuals and huge combo extensions off Stigmata explosions."
+    "whyPopular": "Flashy airborne Form of Light visuals and huge combo extensions off Stigmata explosions.",
+    "storyVideo": {
+      "id": "DKhBmDoewnw",
+      "title": "EVERYTHING YOU NEED TO KNOW ABOUT THE NEW HERO GRAND INQUISITOR! 🔥",
+      "duration": "7:31",
+      "views": "14K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "YcF8pnMNEuc",
+        "title": "The Strongest MAX INQUISITOR Player? 🥶 I Ever Faced!",
+        "duration": "12:50",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "king-of-the-legion",
@@ -1270,7 +1441,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Fallen sovereign of the Legion, father of the royal line (tied to Helga), and one of Shadow’s greatest historical rivals.",
-    "whyPopular": "Iconic boss aura, massive greatsword presence, and dramatic Dark Incarnation comebacks make him a fan magnet."
+    "whyPopular": "Iconic boss aura, massive greatsword presence, and dramatic Dark Incarnation comebacks make him a fan magnet.",
+    "storyVideo": {
+      "id": "4fZyxweeEhE",
+      "title": "The Fallen King: Shadow Fight KOTL Lore",
+      "duration": "4:59",
+      "views": "8.2K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "M0d529-y3qw",
+        "title": "This is Why King is best Legion 👑 | Kotl Domination in Shadow Fight 4 Arena",
+        "duration": "14:22",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "Nr9DwFni2wA",
+        "title": "Best KOTL Player Destroyed Me? 😱 | shadow fight 4 arena",
+        "duration": "9:12",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      }
+    ]
   },
   {
     "slug": "nonna",
@@ -1419,7 +1613,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Ancient of Fire from the frozen North who stood at the Legion’s origins alongside the Ancient of Light.",
-    "whyPopular": "Brings fresh berserker energy with Fire Spirit wolves and her ferocious True Shape bear transformation."
+    "whyPopular": "Brings fresh berserker energy with Fire Spirit wolves and her ferocious True Shape bear transformation.",
+    "storyVideo": {
+      "id": "2bAFo_6bfmY",
+      "title": "Story of Nonna | Why She Killed King👑 || Shadow fight story",
+      "duration": "4:52",
+      "views": "4.2K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "shang",
@@ -1563,7 +1780,37 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Fanatical monk devoted to the Shadow Mind itself, treating the Shadow Tournament as a sacred ritual.",
-    "whyPopular": "A staple for combo lovers—chaining multiple shadow abilities back-to-back feels cinematic and rewarding."
+    "whyPopular": "A staple for combo lovers—chaining multiple shadow abilities back-to-back feels cinematic and rewarding.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "80NMIRSnbOE",
+        "title": "He DESTROYED My ENTIRE Team with Shang💀 | The Most Skilled Shang I've EVER Faced !!",
+        "duration": "10:58",
+        "views": "34K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "HsN-jW3QnME",
+        "title": "The Shadow Monster😰| Shang DESTROYS Top Rank player in one combo!!",
+        "duration": "8:15",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      },
+      {
+        "id": "Vp6IcOrtp2k",
+        "title": "I Tried PATCHED SHANG & OTHERS! Who Is the MOST POWERFUL Now? 😈",
+        "duration": "9:12",
+        "views": "3.8K views",
+        "tag": "Patch Meta"
+      }
+    ]
   },
   {
     "slug": "hong-joo",
@@ -1693,7 +1940,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Flamboyant Dynastian performer and arena entertainer who rejects Shadow Energy in favor of pure crowd-pleasing spectacle.",
-    "whyPopular": "Huge Triumph finishers and sweeping crowd-control range make every win theatrical."
+    "whyPopular": "Huge Triumph finishers and sweeping crowd-control range make every win theatrical.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "jet",
@@ -1832,7 +2102,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Wasteland nomad from the harsh borderlands who forged her own Harmony fighting art outside royal Dynasty courts.",
-    "whyPopular": "Flashy multi-hit polearm strings and Shadow Harmony guard-breaks for technical players."
+    "whyPopular": "Flashy multi-hit polearm strings and Shadow Harmony guard-breaks for technical players.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "yukka",
@@ -1979,7 +2272,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Dynastian rebel assassin partnered for life with Shade, her loyal lynx companion.",
-    "whyPopular": "Tag-team synergy with Shade lets players extend combos and escape pressure creatively."
+    "whyPopular": "Tag-team synergy with Shade lets players extend combos and escape pressure creatively.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "yunlin",
@@ -2128,7 +2444,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Mystical Dynastian flute weaver connected to lunar spirits and ancient Dynasty folklore.",
-    "whyPopular": "Playful flute illusions, stuns, and teleport mind games make every match unpredictable."
+    "whyPopular": "Playful flute illusions, stuns, and teleport mind games make every match unpredictable.",
+    "storyVideo": {
+      "id": "vCxdz-ttx58",
+      "title": "The TRAGIC Lore of Yunlin🐇 | Shadow Fight Story Explained",
+      "duration": "5:54",
+      "views": "3.6K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "butcher",
@@ -2272,7 +2611,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "One of the original Shadow Demons from Shadow Fight 2, summoned back into the Arena alongside Lynx, Widow, and Shogun.",
-    "whyPopular": "Players love trapping opponents inside his Shadow Cage for high-stakes close-range brawls."
+    "whyPopular": "Players love trapping opponents inside his Shadow Cage for high-stakes close-range brawls.",
+    "storyVideo": {
+      "id": "4t3IIKbY6Rg",
+      "title": "The DARK Story of Butcher | Shadow Fight Lore",
+      "duration": "11:07",
+      "views": "6.3K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "0ILPxrDVGbk",
+        "title": "Defeating This Butcher Is IMPOSSIBLE! 💀 | Shadow Fight 4 Arena",
+        "duration": "18:00",
+        "views": "23K views",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "emperor",
@@ -2416,7 +2771,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Ruler of the Dynasty and father of June; cursed by Shadow Energy that transforms him into the monstrous Shadow Beast.",
-    "whyPopular": "Thrilling risk-reward transformation turning a martial artist into a lethal Shadow Beast."
+    "whyPopular": "Thrilling risk-reward transformation turning a martial artist into a lethal Shadow Beast.",
+    "storyVideo": {
+      "id": "wylxHhYkv6g",
+      "title": "The Secret Family of Shadow Fight 4 Arena (You Missed This)",
+      "duration": "5:04",
+      "views": "14K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "prE_REWb600",
+        "title": "We were wrong about Emperor... He's an absolute beast even before update.",
+        "duration": "10:18",
+        "views": "17K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "2eUW_caQhqI",
+        "title": "Emperor is Already BROKEN 💥 | Shadow Fight 4 Emperor OCV",
+        "duration": "8:56",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      }
+    ]
   },
   {
     "slug": "xiang-tzu",
@@ -2564,7 +2942,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Hot-headed former student of multiple dojos in Shadow Fight 3 who abandoned faction loyalty to master every style via Rage.",
-    "whyPopular": "Beloved SF3 comic-relief-turned-beast who brings multi-weapon Rage chaos with no shadow bar."
+    "whyPopular": "Beloved SF3 comic-relief-turned-beast who brings multi-weapon Rage chaos with no shadow bar.",
+    "storyVideo": {
+      "id": "C0r_2NrTtC0",
+      "title": "DARK STORY of Bosses in Shadow Fight 4 Arena (Full Story Explained)",
+      "duration": "6:24",
+      "views": "9.4K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "_AL1QgR7JrY",
+        "title": "I Can't Survive 8 SECONDS Against THIS Xiang Tzu! || Shadow fight 4 arena",
+        "duration": "8:21",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "widow",
@@ -2713,7 +3107,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Seductive Shadow Demon from Shadow Fight 2 who returned to weave lethal silk illusions in the Arena.",
-    "whyPopular": "Beloved for sleek fan animations, corner-trap silk mechanics, and high burst damage that melts health bars."
+    "whyPopular": "Beloved for sleek fan animations, corner-trap silk mechanics, and high burst damage that melts health bars.",
+    "storyVideo": {
+      "id": "KJbv8WDW2_4",
+      "title": "Ranking ALL Demons Boss in Shadow Fight Lore",
+      "duration": "7:12",
+      "views": "4.1K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "monkey-king",
@@ -2857,7 +3274,32 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Mythic Immortal trickster legend of the Dynasty, wielding the magical Ruyi Jingu Bang.",
-    "whyPopular": "Endless mind games on the Ascension staff and iconic Journey to the West swagger."
+    "whyPopular": "Endless mind games on the Ascension staff and iconic Journey to the West swagger.",
+    "storyVideo": {
+      "id": "bdFBg8q9lU8",
+      "title": "Full Story Sun Wukong🐒 | Shadow fight lore",
+      "duration": "4:45",
+      "views": "3.2K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "Bx8zUi9i19o",
+        "title": "Spammer Monkey King 🐒🤣 #shadowfight4 #shadowfightarena #shorts",
+        "duration": "SHORT",
+        "views": "Top Short",
+        "tag": "Popular Short",
+        "isShort": true
+      },
+      {
+        "id": "i59AiZiqqzw",
+        "title": "Monkey King after life😆 #shadowfight4 #gaming #shadowfightarena",
+        "duration": "SHORT",
+        "views": "Top Short",
+        "tag": "Popular Short",
+        "isShort": true
+      }
+    ]
   },
   {
     "slug": "june",
@@ -3006,7 +3448,31 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Princess of the Dynasty, daughter of the Emperor, and iconic Shadow Fight 3 companion to Marcus and Itu.",
-    "whyPopular": "Unique Astral Chaos control mechanics and flashy floating knife combos set her apart from every traditional hero."
+    "whyPopular": "Unique Astral Chaos control mechanics and flashy floating knife combos set her apart from every traditional hero.",
+    "storyVideo": {
+      "id": "wylxHhYkv6g",
+      "title": "The Secret Family of Shadow Fight 4 Arena (You Missed This)",
+      "duration": "5:04",
+      "views": "14K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "-ls_qb1ARGg",
+        "title": "June Supremacy #shadowfight4",
+        "duration": "SHORT",
+        "views": "Short",
+        "tag": "Popular Short",
+        "isShort": true
+      },
+      {
+        "id": "2OPE7rLulBE",
+        "title": "FREE vs PAID Legendary Bundles Team 😱 | Who Win??",
+        "duration": "14:07",
+        "views": "34K views",
+        "tag": "Legendary PvP"
+      }
+    ]
   },
   {
     "slug": "azuma",
@@ -3150,7 +3616,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Elite Herald Feldsher trained specifically to contain shadow outbreaks and neutralize rogue shadow wielders.",
-    "whyPopular": "Satisfying shadow-bar neutralization shuts down spam-heavy opponents with crisp Naginata range."
+    "whyPopular": "Satisfying shadow-bar neutralization shuts down spam-heavy opponents with crisp Naginata range.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "6dQI6wksT7U",
+        "title": "The NEW Azuma is UNSTOPPABLE! 🤯 | No one can beat him💀",
+        "duration": "7:44",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "fireguard",
@@ -3299,7 +3781,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Common_card.png",
     "connections": "Experimental Herald combat automaton engineered for thermal and shadow-core warfare.",
-    "whyPopular": "Explosive flamethrower zoning and dramatic Countdown traps create unforgettable rounds."
+    "whyPopular": "Explosive flamethrower zoning and dramatic Countdown traps create unforgettable rounds.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "grbwf7DRONs",
+        "title": "I Can't Beat This Fireguard Player… He Made Me CRY 😭🔥|| Shadow Fight 4 Arena",
+        "duration": "13:34",
+        "views": "40K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "dw39aLH6Noc",
+        "title": "How to use Fireguard Like a Pro🔥 | Full Guide Shadow fight 4 arena",
+        "duration": "6:01",
+        "views": "5.9K views",
+        "tag": "Pro Guide"
+      }
+    ]
   },
   {
     "slug": "cobra",
@@ -3446,7 +3951,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Cunning Herald black-market chemist and weapons dealer supplying volatile Serpentoxin gear.",
-    "whyPopular": "Rewards tactical trap placement and devastating Serpentoxin charge hits."
+    "whyPopular": "Rewards tactical trap placement and devastating Serpentoxin charge hits.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "mqVNuo4ToTk",
+        "title": "META SURRENDER to the WEAKEST Hero! | Why COBRA is the BEST",
+        "duration": "7:11",
+        "views": "5.9K views",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "ling",
@@ -3590,7 +4111,31 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Easy_class.png",
     "rarityIcon": "assets/icons/Rare_card.png",
     "connections": "Master Herald blacksmith and swordsman in Shadow Fight 3; mentor to Kibo and lifelong connoisseur of fine tea and blades.",
-    "whyPopular": "Accessible, crisp Katana fundamentals and guaranteed Slashing Strike crits keep him evergreen for F2P and pros alike."
+    "whyPopular": "Accessible, crisp Katana fundamentals and guaranteed Slashing Strike crits keep him evergreen for F2P and pros alike.",
+    "storyVideo": {
+      "id": "O4tD1U3eImo",
+      "title": "Ling's Full Story Explained | Shadow Fight Lore",
+      "duration": "9:36",
+      "views": "6.7K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "hbMGaVcdE8I",
+        "title": "POWERFUL Ling Talent 🤣 #shadowfight4",
+        "duration": "SHORT",
+        "views": "Top Short",
+        "tag": "Popular Short",
+        "isShort": true
+      },
+      {
+        "id": "n0IvBdSLhUc",
+        "title": "WIN LEGENDARY LING WEAPON! 🔥 | Members-Only FREE Giveaway",
+        "duration": "1:12",
+        "views": "Members",
+        "tag": "Legendary Weapon"
+      }
+    ]
   },
   {
     "slug": "kibo",
@@ -3734,7 +4279,23 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Impatient, deadly disciple of Ling who mastered forbidden Shadow Onslaught techniques.",
-    "whyPopular": "Lightning-fast katana dashes and high-risk, high-reward Shadow Onslaught pressure."
+    "whyPopular": "Lightning-fast katana dashes and high-risk, high-reward Shadow Onslaught pressure.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "PuQ6s1UZf5g",
+        "title": "Kibo vs SFA's Best Player (Odyssey)! IMPOSSIBLE 1v3",
+        "duration": "9:01",
+        "views": "Best Fights",
+        "tag": "Popular Gameplay"
+      }
+    ]
   },
   {
     "slug": "lynx",
@@ -3883,7 +4444,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Leader of the Order of Assassins and the first Shadow Demon boss from Shadow Fight 2.",
-    "whyPopular": "Classic Shadow Fight 2 nostalgia combined with fast claw combos, invisibility, and explosive assassin finishes."
+    "whyPopular": "Classic Shadow Fight 2 nostalgia combined with fast claw combos, invisibility, and explosive assassin finishes.",
+    "storyVideo": {
+      "id": "7UmZ3TWWyEs",
+      "title": "The SECRET STORY of Lynx in Shadow fight",
+      "duration": "7:28",
+      "views": "8.6K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "-bJYDGJxyYI",
+        "title": "I Took Lynx to Rank #1! 🏆 | Master Lynx Like a PRO!",
+        "duration": "15:00",
+        "views": "17K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "xFbBRjQo29Y",
+        "title": "This is Why Lynx is the BEST NINJA in Shadow Fight 4 Arena!",
+        "duration": "8:27",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      }
+    ]
   },
   {
     "slug": "midnight",
@@ -4027,7 +4611,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Top covert operative (\"Executioner Herald\") reporting directly to Chancellor Itu during the Legion-Herald war.",
-    "whyPopular": "High skill-ceiling blink dodges reward sharp reads and fearless mix-ups."
+    "whyPopular": "High skill-ceiling blink dodges reward sharp reads and fearless mix-ups.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "raikichi",
@@ -4175,7 +4782,30 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Epic_card.png",
     "connections": "Champion of Duel Running who fused high-speed street sport with Herald electroplated combat.",
-    "whyPopular": "High-octane speed, lightning punches, and flashy Duel Runner mobility."
+    "whyPopular": "High-octane speed, lightning punches, and flashy Duel Runner mobility.",
+    "storyVideo": {
+      "id": "Pn3xnawWtTI",
+      "title": "The Untold Story of the Shadow Fight Universe",
+      "duration": "5:48",
+      "views": "15K views",
+      "exact": false
+    },
+    "gameplayVideos": [
+      {
+        "id": "8fPp9wXEcew",
+        "title": "Skill Beats Money! F2P vs MAX Legendary Opponent",
+        "duration": "9:04",
+        "views": "664K views",
+        "tag": "664K Viral PvP"
+      },
+      {
+        "id": "9f54wGRMEws",
+        "title": "The Most Skilled Player I’ve Ever Faced… 😳 | Shadow Fight Arena",
+        "duration": "12:58",
+        "views": "40K views",
+        "tag": "Top Skilled Duel"
+      }
+    ]
   },
   {
     "slug": "itu",
@@ -4319,7 +4949,37 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Hard_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Genius Chancellor of the Heralds, Ambassador of Infinity, and Shadow Fight 3 companion to June and Marcus.",
-    "whyPopular": "Tops popularity charts thanks to Time Manipulation combos, stylish Iaido swordplay, and insane clutch potential."
+    "whyPopular": "Tops popularity charts thanks to Time Manipulation combos, stylish Iaido swordplay, and insane clutch potential.",
+    "storyVideo": {
+      "id": "LjLZFxpX0cA",
+      "title": "The Real Story of ITU⌛ | The Truth About his True Identity in Shadow fight Lore",
+      "duration": "5:41",
+      "views": "11K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "Y8Pu0YUy19s",
+        "title": "This ITU Destroyed Me in ONE COMBO! 💀 | Shadow Fight 4: Arena",
+        "duration": "9:01",
+        "views": "19K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "k72lZ8kO0pc",
+        "title": "PERFECT ITU Clutch with Best EXO Player…🏆 || shadow fight 4",
+        "duration": "10:11",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      },
+      {
+        "id": "QPF1mnqSDoE",
+        "title": "How to use ITU Like a Pro🔥 | Full Guide Shadow Fight 4 Arena",
+        "duration": "2:38",
+        "views": "4.3K views",
+        "tag": "Pro Guide"
+      }
+    ]
   },
   {
     "slug": "shogun",
@@ -4454,6 +5114,36 @@ const SF4_HEROES = [
     "classIcon": "assets/icons/Normal_class.png",
     "rarityIcon": "assets/icons/Legendary_card.png",
     "connections": "Ruthless exiled Shadow Demon warlord from Shadow Fight 2 seeking to rebuild his Shadow Shogunate in the Arena.",
-    "whyPopular": "Massive Shadow Fight 2 fan-favorite nostalgia plus devastating demon servant attacks."
+    "whyPopular": "Massive Shadow Fight 2 fan-favorite nostalgia plus devastating demon servant attacks.",
+    "storyVideo": {
+      "id": "OmvaxlS7IXk",
+      "title": "FULL STORY of Shogun in Shadow fight",
+      "duration": "6:02",
+      "views": "10K views",
+      "exact": true
+    },
+    "gameplayVideos": [
+      {
+        "id": "4gbda_FYYV0",
+        "title": "The Strongest MAX SHOGUN Player? 🥶 I Ever Faced!",
+        "duration": "8:49",
+        "views": "20K views",
+        "tag": "Popular Gameplay"
+      },
+      {
+        "id": "PCt2TdW_Nig",
+        "title": "Underdog Shogun vs Max Heroes – Unexpected Results!",
+        "duration": "8:43",
+        "views": "Best Fights",
+        "tag": "Best Fights"
+      },
+      {
+        "id": "yHMHFeAZuB8",
+        "title": "How to Get SHOGUN for FREE!🔥| Do This NOW to Get Him Fast!",
+        "duration": "5:12",
+        "views": "18K views",
+        "tag": "Unlock Guide"
+      }
+    ]
   }
 ];

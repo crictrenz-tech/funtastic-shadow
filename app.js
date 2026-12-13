@@ -101,6 +101,9 @@
   }
 
   function findVideosForHero(hero) {
+    if (hero.gameplayVideos && hero.gameplayVideos.length) {
+      return hero.gameplayVideos;
+    }
     if (typeof CHANNEL_DATA === 'undefined' || !CHANNEL_DATA.videos) return [];
     const terms = [hero.name.toLowerCase()];
     if (hero.name === 'Jack Bulwark') terms.push('bulwark');
@@ -150,8 +153,9 @@
               `<img src="${a.icon}" alt="${a.name}" title="${a.name}" class="card-ability-icon" loading="lazy" />`
           )
           .join('');
+        const hasExactStory = hero.storyVideo && hero.storyVideo.exact;
         return `
-      <button type="button" class="hero-card ${hero.slug === selectedSlug ? 'is-selected' : ''}" data-slug="${hero.slug}" data-faction="${hero.faction}">
+      <div role="button" tabindex="0" class="hero-card ${hero.slug === selectedSlug ? 'is-selected' : ''}" data-slug="${hero.slug}" data-faction="${hero.faction}">
         <div class="hero-card-stage">
           <div class="hero-card-overlay-top">
             <span class="rarity-badge rarity-badge--${hero.rarity}">
@@ -168,7 +172,13 @@
               ${hero.factionIcon ? `<img src="${hero.factionIcon}" alt="" class="mini-fandom-icon" />` : ''}
               ${hero.faction} &bull; ${hero.heroClass}
             </span>
-            ${abilityIconsHtml ? `<div class="card-ability-icons">${abilityIconsHtml}</div>` : ''}
+            ${
+              hasExactStory
+                ? `<button type="button" class="card-story-chip" data-story-hero="${hero.slug}" title="Watch ${hero.name} Story Video">&#9654; Story</button>`
+                : abilityIconsHtml
+                  ? `<div class="card-ability-icons">${abilityIconsHtml}</div>`
+                  : ''
+            }
           </div>
           <h3 class="hero-card-name">${hero.name}</h3>
           <p class="hero-card-fact">${hero.funFact}</p>
@@ -182,7 +192,7 @@
             </div>
           </div>
         </div>
-      </button>
+      </div>
     `;
       })
       .join('');
@@ -191,6 +201,26 @@
       card.addEventListener('click', () => {
         const hero = HEROES.find((h) => h.slug === card.dataset.slug);
         if (hero) openHeroModal(hero);
+      });
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const hero = HEROES.find((h) => h.slug === card.dataset.slug);
+          if (hero) openHeroModal(hero);
+        }
+      });
+    });
+
+    heroesGrid.querySelectorAll('.card-story-chip').forEach((chip) => {
+      chip.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const hero = HEROES.find((h) => h.slug === chip.dataset.storyHero);
+        if (hero && hero.storyVideo) {
+          openVideoModal({
+            ...hero.storyVideo,
+            tag: `${hero.name} Story`,
+          });
+        }
       });
     });
   }
@@ -205,7 +235,7 @@
     const relatedVideos = findVideosForHero(hero);
     const videosHtml = relatedVideos.length
       ? `<div class="details-videos">
-          <h4>Related Arena Breakdowns (${hero.name})</h4>
+          <h4>Related Arena Breakdowns &amp; Popular Gameplay (${hero.name})</h4>
           <div class="hero-videos-grid">
             ${relatedVideos
               .map(
@@ -217,6 +247,7 @@
                 </div>
                 <div class="hero-video-mini-body">
                   <div class="hero-video-mini-title">${v.title}</div>
+                  <div class="hero-video-mini-meta">${v.tag || 'Gameplay'}${v.views ? ` &bull; ${v.views}` : ''}</div>
                 </div>
               </button>
             `
@@ -224,6 +255,21 @@
               .join('')}
           </div>
         </div>`
+      : '';
+
+    const storyVideoHtml = hero.storyVideo
+      ? `<button type="button" class="story-video-card" id="heroStoryVideoBtn">
+          <div class="story-video-thumb">
+            <img src="${thumbUrl(hero.storyVideo.id)}" alt="${hero.storyVideo.title}" loading="lazy" />
+            <span class="story-play-dot" aria-hidden="true">&#9654;</span>
+            <span class="duration-chip">${hero.storyVideo.duration}</span>
+          </div>
+          <div class="story-video-info">
+            <span class="story-video-kicker">${hero.storyVideo.exact ? `${hero.name} Official Channel Story` : 'Shadow Fight Lore Episode'}</span>
+            <span class="story-video-title">${hero.storyVideo.title}</span>
+            <span class="story-video-meta">${hero.storyVideo.views} &bull; @FunTasticShadow</span>
+          </div>
+        </button>`
       : '';
 
     heroModalName.textContent = hero.name;
@@ -307,7 +353,7 @@
 
     heroModalBody.innerHTML = `
       <div class="hero-modal-top-row">
-        <div class="details-portrait-box">
+        <div class="details-portrait-box" data-faction="${hero.faction}">
           <img src="${hero.image}" alt="${hero.name}" />
         </div>
 
@@ -343,6 +389,7 @@
             <h4>Story &amp; Origin</h4>
             ${hero.quote ? `<p class="detail-quote">&ldquo;${hero.quote}&rdquo;</p>` : ''}
             <p>${hero.bio}</p>
+            ${storyVideoHtml}
           </div>
         </div>
       </div>
@@ -400,13 +447,24 @@
 
     heroModalBody.querySelectorAll('.hero-video-mini').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const vid = CHANNEL_DATA.videos.find((v) => v.id === btn.dataset.videoId);
+        const vid = findVideosForHero(hero).find((v) => v.id === btn.dataset.videoId);
         if (vid) {
           closeHeroModal();
           openVideoModal(vid);
         }
       });
     });
+
+    const storyBtn = document.getElementById('heroStoryVideoBtn');
+    if (storyBtn && hero.storyVideo) {
+      storyBtn.addEventListener('click', () => {
+        closeHeroModal();
+        openVideoModal({
+          ...hero.storyVideo,
+          tag: `${hero.name} Story`,
+        });
+      });
+    }
 
     heroModalBody.scrollTop = 0;
     heroModal.hidden = false;

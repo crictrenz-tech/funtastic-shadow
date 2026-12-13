@@ -634,8 +634,16 @@ button {
   background: radial-gradient(circle at 50% 38%, rgba(239, 68, 68, 0.34), #13090d 78%);
 }
 
+.hero-card[data-faction="Dynasty"] {
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.08), var(--bg-card) 65%);
+}
+
+.hero-card[data-faction="Dynasty"]:hover {
+  border-color: rgba(16, 185, 129, 0.72);
+}
+
 .hero-card[data-faction="Dynasty"] .hero-card-stage {
-  background: radial-gradient(circle at 50% 38%, rgba(245, 158, 11, 0.32), #130e07 78%);
+  background: radial-gradient(circle at 50% 38%, rgba(16, 185, 129, 0.36), #07140e 78%);
 }
 
 .hero-card[data-faction="Heralds"] .hero-card-stage {
@@ -787,7 +795,7 @@ button {
   color: #fca5a5;
 }
 .hero-card[data-faction="Dynasty"] .hero-card-kicker {
-  color: var(--gold-bright);
+  color: #6ee7b7;
 }
 
 .hero-card-name {
@@ -842,6 +850,112 @@ button {
   height: 100%;
   border-radius: 999px;
   background: linear-gradient(90deg, var(--purple), var(--gold-bright));
+}
+
+.card-story-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(139, 92, 246, 0.22);
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  color: #e9d5ff;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.card-story-chip:hover {
+  background: var(--purple);
+  color: #fff;
+  transform: scale(1.04);
+}
+
+.story-video-card {
+  margin-top: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: var(--radius-sm);
+  background: rgba(7, 6, 11, 0.65);
+  border: 1px solid rgba(139, 92, 246, 0.38);
+  color: inherit;
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.18s ease;
+}
+
+.story-video-card:hover {
+  border-color: var(--gold-bright);
+  transform: translateY(-2px);
+}
+
+.story-video-thumb {
+  position: relative;
+  width: 132px;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #090810;
+  flex-shrink: 0;
+}
+
+.story-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-play-dot {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(139, 92, 246, 0.9);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+.story-video-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.story-video-kicker {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.story-video-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.story-video-meta {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.hero-video-mini-meta {
+  font-size: 0.72rem;
+  color: var(--gold-bright);
+  font-weight: 600;
+  margin-top: 0.25rem;
 }
 
 .empty-state {
@@ -964,14 +1078,29 @@ button {
 .details-portrait-box {
   border-radius: var(--radius-md);
   padding: 0;
-  background: radial-gradient(circle at 50% 42%, rgba(139, 92, 246, 0.3), rgba(7, 6, 11, 0.96) 82%);
-  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at 50% 38%, rgba(139, 92, 246, 0.36), #0b0917 78%);
+  border: 1px solid rgba(139, 92, 246, 0.35);
   display: flex;
   align-items: flex-end;
   justify-content: center;
   min-height: 340px;
   height: 100%;
   overflow: hidden;
+}
+
+.details-portrait-box[data-faction="Legion"] {
+  background: radial-gradient(circle at 50% 38%, rgba(239, 68, 68, 0.34), #13090d 78%);
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+.details-portrait-box[data-faction="Dynasty"] {
+  background: radial-gradient(circle at 50% 38%, rgba(16, 185, 129, 0.36), #07140e 78%);
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.details-portrait-box[data-faction="Heralds"] {
+  background: radial-gradient(circle at 50% 38%, rgba(139, 92, 246, 0.36), #0b0917 78%);
+  border-color: rgba(139, 92, 246, 0.35);
 }
 
 .details-portrait-box img {
@@ -1853,9 +1982,13 @@ button {
     min-width: 100%;
   }
   .result-hero-row,
-  .spin-stage {
+  .spin-stage,
+  .story-video-card {
     flex-direction: column;
     text-align: center;
+  }
+  .story-video-thumb {
+    width: 100%;
   }
   .result-badges {
     justify-content: center;
