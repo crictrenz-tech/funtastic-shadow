@@ -1,4 +1,4 @@
-// Shadow Fight 4: Arena — All 31 Playable Heroes (with Fandom Lore, Popular Skins & Weapons, Meta Talents & Channel Videos)
+// Auto-generated & enriched from Shadow Fight Fandom (SF4: Arena)
 const SF4_HEROES = [
   {
     "slug": "kate",
@@ -373,6 +373,153 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Liquidator_E_Obsidians.png",
         "popular": true
       }
+    ],
+    "age": "~26–30 yrs (Lore Est.)",
+    "familyNote": "Father, mother & spouse are unrevealed in canon; raised in a tragic past before joining the Legion Liquidators.",
+    "relationships": [
+      {
+        "name": "Shang",
+        "slug": "shang",
+        "relation": "Shadow Prey / Rival",
+        "icon": "sword",
+        "image": "assets/heroes/shang.webp"
+      },
+      {
+        "name": "Jack Bulwark",
+        "slug": "jack-bulwark",
+        "relation": "Legion Comrade",
+        "icon": "spark",
+        "image": "assets/heroes/jack-bulwark.webp"
+      }
+    ],
+    "power": {
+      "attack": 80,
+      "defense": 74,
+      "shadow": 82,
+      "maxUpgrade": "+67% Atk • +120% Def • +67% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"After so many years, still can't get used to the smell of blood.\"",
+            "audio": "assets/audio/Kate_smell.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Bring it on.\"",
+            "audio": "assets/audio/Kate_bring.ogg"
+          },
+          {
+            "text": "\"I have nothing else to lose.\"",
+            "audio": "assets/audio/Kate_lose.ogg"
+          },
+          {
+            "text": "\"Let's do this.\"",
+            "audio": "assets/audio/Kate_do.ogg"
+          },
+          {
+            "text": "\"Time for target practice.\"",
+            "audio": "assets/audio/Kate_target.ogg"
+          },
+          {
+            "text": "\"Violence is in my blood.\"",
+            "audio": "assets/audio/Kate_violence.ogg"
+          },
+          {
+            "text": "\"I gave my life to war. Don't regret it one bit.\"",
+            "audio": "assets/audio/Kate_war.ogg"
+          },
+          {
+            "text": "\"I followed orders, now I follow my gut.\"",
+            "audio": "assets/audio/Kate_orders.ogg"
+          },
+          {
+            "text": "\"I've been fighting so long, I forgot how to lose.\"",
+            "audio": "assets/audio/Kate_forgot.ogg"
+          },
+          {
+            "text": "\"Locate, secure, liquidate.\"",
+            "audio": "assets/audio/Kate_secure.ogg"
+          },
+          {
+            "text": "\"Ready, ready, ready.\"",
+            "audio": "assets/audio/Kate_ready.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"I will eat you alive.\"",
+            "audio": "assets/audio/Kate_eat.ogg"
+          },
+          {
+            "text": "\"You reek of scourge.\"",
+            "audio": "assets/audio/Kate_reek.ogg"
+          },
+          {
+            "text": "\"Ugh! You reek of scourge.\"",
+            "audio": "assets/audio/Kate_reek_2.ogg"
+          },
+          {
+            "text": "\"The time for pleasantries is over.\"",
+            "audio": "assets/audio/Kate_over.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Play stupid games - win stupid prizes!\"",
+            "audio": "assets/audio/Kate_games.ogg"
+          },
+          {
+            "text": "\"Play stupid games - heh, win stupid prizes!\"",
+            "audio": "assets/audio/Kate_games_2.ogg"
+          },
+          {
+            "text": "\"Mess with the best - die like the rest!\"",
+            "audio": "assets/audio/Kate_die.ogg"
+          },
+          {
+            "text": "\"I saw so many fallen bodies, I won't remember yours!\"",
+            "audio": "assets/audio/Kate_bodies.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Kate wins",
+        "lines": [
+          {
+            "text": "\"Another one liquidated!\"",
+            "audio": "assets/audio/Kate_liquidated.ogg"
+          },
+          {
+            "text": "\"Ha! Another one liquidated.\"",
+            "audio": "assets/audio/Kate_liquidated_3.ogg"
+          },
+          {
+            "text": "\"Where is your pride, soldier? Pick yourself up.\"",
+            "audio": "assets/audio/Kate_pride.ogg"
+          },
+          {
+            "text": "\"You're still breathing? Call it a good day.\"",
+            "audio": "assets/audio/Kate_good_2.ogg"
+          },
+          {
+            "text": "\"Huh, you're still breathing? Call it a good day.\"",
+            "audio": "assets/audio/Kate_good.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -564,7 +711,8 @@ const SF4_HEROES = [
         "name": "Bully in White",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Ironclad_E_Rust_Rec_Boss.png",
-        "popular": false
+        "popular": false,
+        "lore": "Fandom Trivia: The cryptic cipher text associated with Bully in White Ironclad is encoded with a Vigenere Cipher using \"Ironclad\" as the key."
       },
       {
         "name": "Sir-Milord de Ironclad",
@@ -612,7 +760,8 @@ const SF4_HEROES = [
         "name": "Ironclad, the Gold-blooded Beast",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Ironclad_L_Bull.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — Complete visual overhaul with golden beast animations, exclusive stances, and unique voice lines (\"Yeah! Here comes my favorite part!\"). Ironclad is the only Common hero in SF4 to receive a Legendary skin."
       }
     ],
     "weapons": [
@@ -786,6 +935,232 @@ const SF4_HEROES = [
         "includedSkin": "Ironclad, the Gold-blooded Beast",
         "image": "assets/weapons/Wpn_Ironclad_E_Minotaur.png",
         "popular": true
+      }
+    ],
+    "age": "~30–35 yrs (Lore Est.)",
+    "familyNote": "Parents & spouse unrevealed in canon; fights bare-handed as a wrongly convicted Legion outcast.",
+    "relationships": [
+      {
+        "name": "Sarge",
+        "slug": "sarge",
+        "relation": "Legion Rival",
+        "icon": "sword",
+        "image": "assets/heroes/sarge.webp"
+      },
+      {
+        "name": "Xiang Tzu",
+        "slug": "xiang-tzu",
+        "relation": "Brawler Rival",
+        "icon": "sword",
+        "image": "assets/heroes/xiang-tzu.webp"
+      }
+    ],
+    "power": {
+      "attack": 88,
+      "defense": 96,
+      "shadow": 74,
+      "maxUpgrade": "+67% Atk • +95% Def • +67% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"Pffft! Tournament-shmornament - I do this for fun!\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Ironclad_tournament.ogg"
+          },
+          {
+            "text": "\"BEATDOWN! BEATDOWN! BEATDOWN!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_beatdown.ogg"
+          },
+          {
+            "text": "\"Yeah! Here comes my favorite part!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_part_4.ogg"
+          },
+          {
+            "text": "\"Here comes my favorite part!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_part_3.ogg"
+          },
+          {
+            "text": "\"Does somebody need a good punch?\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_need_2.ogg"
+          },
+          {
+            "text": "\"Does someone need a good punch?\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_need_4.ogg"
+          },
+          {
+            "text": "\"Let me at 'em, boss!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_let_me_2.ogg"
+          },
+          {
+            "text": "\"Lemme at 'emmmmmmm!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_let_me.ogg"
+          },
+          {
+            "text": "\"My knuckles are itching. Let's GO!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_knuckles_3.ogg"
+          },
+          {
+            "text": "\"My knuckles are itching. Let's GOOOOOO!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_knuckles_2.ogg"
+          },
+          {
+            "text": "[yawns] \"What? Nuh, I'm not sleeping.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_sleeping_2.ogg"
+          },
+          {
+            "text": "[yawns] \"Huh, huh? Wha, what? I'm not sleeping, na na.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_sleeping_3.ogg"
+          },
+          {
+            "text": "[coughs] \"Huh? I'm not sleeping.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_sleeping.ogg"
+          },
+          {
+            "text": "\"Hell yea, mates!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_hell_yea_2.ogg"
+          },
+          {
+            "text": "\"Hell yea, mate!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Ironclad_hell_yea.ogg"
+          },
+          {
+            "text": "\"I'll need no weapon to kick your butt!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Ironclad_butt.ogg"
+          },
+          {
+            "text": "[chuckles] \"Count your teeth, mate!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Ironclad_teeth.ogg"
+          },
+          {
+            "text": "\"A new punching bag!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Ironclad_punching_bag.ogg"
+          },
+          {
+            "text": "\"And I'll do that again!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Ironclad_again_3.ogg"
+          },
+          {
+            "text": "\"And I'll do that again. Ha!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Ironclad_again_2.ogg"
+          },
+          {
+            "text": "\"I can do ANYTHIIIIING!!!\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Ironclad_anything.ogg"
+          },
+          {
+            "text": "\"You were beaten by the finest piece of the Legion's trash.\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Ironclad_trash.ogg"
+          },
+          {
+            "text": "\"Oi, if someone asks, you ain't seen me, aye?\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Ironclad_you_ain_27t.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Ironclad, the Gold-blooded Beast",
+        "lines": [
+          {
+            "text": "\"Yeah! Here comes my favorite part!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_part.ogg"
+          },
+          {
+            "text": "\"Does someone need a good punch?\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_need.ogg"
+          },
+          {
+            "text": "\"Let me at 'em, boss!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_let_me.ogg"
+          },
+          {
+            "text": "\"Lemme at 'emmmmmmm!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_let_me_2.ogg"
+          },
+          {
+            "text": "\"My knuckles are itching. Let's GOOOOOO!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_knuckles.ogg"
+          },
+          {
+            "text": "[yawns] \"What? Nuh, I'm not sleeping.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_sleeping.ogg"
+          },
+          {
+            "text": "\"HELL YEA, MATES!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Beast_hell_yea.ogg"
+          },
+          {
+            "text": "\"I'll need no weapon to kick your butt!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Beast_butt.ogg"
+          },
+          {
+            "text": "[chuckles] \"Count your teeth, mate!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Beast_teeth.ogg"
+          },
+          {
+            "text": "\"A new punching bag!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Beast_punching_bag.ogg"
+          },
+          {
+            "text": "\"And I'll do that, AGAIN!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Beast_again.ogg"
+          },
+          {
+            "text": "\"And I'll do that again. Ha!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Beast_again_2.ogg"
+          },
+          {
+            "text": "\"I can do ANYTHIIIIING!!!\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Beast_anything.ogg"
+          },
+          {
+            "text": "\"You were beaten by the finest piece of the Legion's trash.\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Beast_trash.ogg"
+          },
+          {
+            "text": "\"Oi, if someone asks, you ain't seen me, aye?\"",
+            "context": "If Ironclad wins",
+            "audio": "assets/audio/Beast_you_ain_27t.ogg"
+          }
+        ]
       }
     ]
   },
@@ -1015,7 +1390,8 @@ const SF4_HEROES = [
         "name": "Martyr of the Thicket",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Bulwark_E_Ivy.png",
-        "popular": false
+        "popular": false,
+        "lore": "Based on the \"Martyr of the Lost\" skin from the Steel Hound set in Shadow Fight 3."
       },
       {
         "name": "Mighty Protector",
@@ -1177,6 +1553,128 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Bulwark_E_Streak.png",
         "popular": true
+      }
+    ],
+    "age": "~34–40 yrs (Lore Est.)",
+    "familyNote": "Family & spouse unrevealed in canon; future Legion defender summoned to the past by the Shadow Mind.",
+    "relationships": [
+      {
+        "name": "Shadow Mind",
+        "slug": null,
+        "relation": "Pulled From Future",
+        "icon": "spark",
+        "image": "assets/shadow-mind.webp"
+      },
+      {
+        "name": "Marcus",
+        "slug": "marcus",
+        "relation": "Legion Vanguard",
+        "icon": "crown",
+        "image": "assets/heroes/marcus.webp"
+      }
+    ],
+    "power": {
+      "attack": 78,
+      "defense": 96,
+      "shadow": 82,
+      "maxUpgrade": "+70% Atk • +120% Def • +70% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I WILL STAAAND... UNTIL MY HEART... STOPS... BEATING!!!\"",
+            "audio": "assets/audio/Jack_stand.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Cheer up, folks! Good ol' Jack will save the day.\"",
+            "audio": "assets/audio/Jack_cheer_up.ogg"
+          },
+          {
+            "text": "\"BRIIIING IT OOOON!!!\"",
+            "audio": "assets/audio/Jack_bring_it_on.ogg"
+          },
+          {
+            "text": "\"Knock knock.\"",
+            "audio": "assets/audio/Jack_knock.ogg"
+          },
+          {
+            "text": "\"You ever noticed that the lack of sleep makes you a bit... wacky?\"",
+            "audio": "assets/audio/Jack_sleep.ogg"
+          },
+          {
+            "text": "\"A smile is a very versatile camouflage.\"",
+            "audio": "assets/audio/Jack_smile.ogg"
+          },
+          {
+            "text": "\"Don't you find it all just, uh... little funny?\"",
+            "audio": "assets/audio/Jack_funny.ogg"
+          },
+          {
+            "text": "\"I should clear my head.\"",
+            "audio": "assets/audio/Jack_head.ogg"
+          },
+          {
+            "text": "\"The last Bulwark of the Legion, THE IMMOVABLE WALL! - Ah, sorry. I just like how it all sounds.\"",
+            "audio": "assets/audio/Jack_last_bulwark.ogg"
+          },
+          {
+            "text": "\"Mhm, wassup? Wanna see me beat someone up for ya?\"",
+            "audio": "assets/audio/Jack_wassup.ogg"
+          },
+          {
+            "text": "\"Well... I've seen some pretty mind-blowing technology. But I still prefer good ol' blunt force.\"",
+            "audio": "assets/audio/Jack_technology.ogg"
+          },
+          {
+            "text": "\"I got my own ways of solving things.\"",
+            "audio": "assets/audio/Jack_solve.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"I hope you're getting plenty of calcium. Your bones are in great danger.\"",
+            "audio": "assets/audio/Jack_bones.ogg"
+          },
+          {
+            "text": "\"You seem to be in good shape. I wonder for how long?\"",
+            "audio": "assets/audio/Jack_shape.ogg"
+          },
+          {
+            "text": "\"Voice of reason??? [laughs] What's that?\"",
+            "audio": "assets/audio/Jack_voice.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Jack Bulwark wins",
+        "lines": [
+          {
+            "text": "\"Ah, please. I barely did anything. You're overreacting.\"",
+            "audio": "assets/audio/Jack_please.ogg"
+          },
+          {
+            "text": "\"Hah, please. I barely did anything! You're overreacting.\"",
+            "audio": "assets/audio/Jack_please_2.ogg"
+          },
+          {
+            "text": "\"Bang!\"",
+            "audio": "assets/audio/Jack_bang.ogg"
+          },
+          {
+            "text": "\"If you feel like telling your tragic life story... I'm not a good listener.\"",
+            "audio": "assets/audio/Jack_telling_your.ogg"
+          }
+        ]
       }
     ]
   },
@@ -1355,7 +1853,8 @@ const SF4_HEROES = [
         "name": "Abdicator",
         "rarity": "Common",
         "image": "assets/skins/Preview_art_Helga_base.png",
-        "popular": false
+        "popular": false,
+        "lore": "Represents Helga’s upbringing inside the isolated Tower of Light, where she was groomed from birth as an Abdicator."
       },
       {
         "name": "Tower's Novice",
@@ -1391,7 +1890,8 @@ const SF4_HEROES = [
         "name": "Amber Phoenix",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Helga_E_Phoenix.png",
-        "popular": true
+        "popular": true,
+        "lore": "Closely resembles the \"Light's Inquisitor\" skin from Shadow Fight 3, also worn by Abdicator set users—most notably Reinhard, Helga's father."
       },
       {
         "name": "Daybreak Angel",
@@ -1599,6 +2099,145 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Helga_E_Black_Star.png",
         "popular": true
       }
+    ],
+    "age": "~20–24 yrs (Lore Est.)",
+    "familyNote": "Born into the Legion royal family (Father: King of the Legion line; Mother: unrevealed). No canon husband/lover; escaped the Tower of Abdicators.",
+    "relationships": [
+      {
+        "name": "King of the Legion",
+        "slug": "king-of-the-legion",
+        "relation": "Royal Father Line",
+        "icon": "heart",
+        "image": "assets/heroes/king-of-the-legion.webp"
+      },
+      {
+        "name": "Grand Inquisitor",
+        "slug": "grand-inquisitor",
+        "relation": "Tower of Light Tie",
+        "icon": "sword",
+        "image": "assets/heroes/grand-inquisitor.png"
+      }
+    ],
+    "power": {
+      "attack": 76,
+      "defense": 80,
+      "shadow": 84,
+      "maxUpgrade": "+54% Atk • +95% Def • +54% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"For the Light!\"",
+            "audio": "assets/audio/Helga_for_the_light.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"I'm ready!\"",
+            "audio": "assets/audio/Helga_ready.ogg"
+          },
+          {
+            "text": "\"Bless my steel.\"",
+            "audio": "assets/audio/Helga_steel.ogg"
+          },
+          {
+            "text": "\"I will do what I must.\"",
+            "audio": "assets/audio/Helga_must.ogg"
+          },
+          {
+            "text": "\"Light guides my blade.\"",
+            "audio": "assets/audio/Helga_guide.ogg"
+          },
+          {
+            "text": "\"Light is inevitable!\"",
+            "audio": "assets/audio/Helga_inevitable.ogg"
+          },
+          {
+            "text": "\"Ugh... It is NOT a cult!\"",
+            "audio": "assets/audio/Helga_cult.ogg"
+          },
+          {
+            "text": "\"It shines on me!\"",
+            "audio": "assets/audio/Helga_shines_2.ogg"
+          },
+          {
+            "text": "\"YES! It shines upon me!\"",
+            "audio": "assets/audio/Helga_shines.ogg"
+          },
+          {
+            "text": "\"Light protects me!\"",
+            "audio": "assets/audio/Helga_protects.ogg"
+          },
+          {
+            "text": "\"I WILL NEVER FALL!\"",
+            "audio": "assets/audio/Helga_never_fall.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Praise the Light!\"",
+            "audio": "assets/audio/Helga_praise.ogg"
+          },
+          {
+            "text": "\"Light, have mercy on this poor soul!\"",
+            "audio": "assets/audio/Helga_mercy.ogg"
+          },
+          {
+            "text": "\"I won't go easy on you. I'm sorry.\"",
+            "audio": "assets/audio/Helga_sorry.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the unique ability",
+        "lines": [
+          {
+            "text": "\"Untouchable!\"",
+            "context": "Shield of Light ability",
+            "audio": "assets/audio/Helga_untouchable.ogg"
+          },
+          {
+            "text": "\"Witness the Light's power.\"",
+            "context": "Shield of Light ability",
+            "audio": "assets/audio/Helga_power.ogg"
+          },
+          {
+            "text": "\"Repent!\"",
+            "context": "Smite ability",
+            "audio": "assets/audio/Helga_repent.ogg"
+          },
+          {
+            "text": "\"By my hand!\"",
+            "context": "Smite ability",
+            "audio": "assets/audio/Helga_hand.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Helga wins",
+        "lines": [
+          {
+            "text": "\"Priests of the Tower fought better than you.\"",
+            "audio": "assets/audio/Helga_priest.ogg"
+          },
+          {
+            "text": "\"Light is always just.\"",
+            "audio": "assets/audio/Helga_just.ogg"
+          },
+          {
+            "text": "\"I'm blessed.\"",
+            "audio": "assets/audio/Helga_blessed.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1780,7 +2419,8 @@ const SF4_HEROES = [
         "name": "Capital Savior",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Sarge_E_Jailer_Rec_Boss.png",
-        "popular": true
+        "popular": true,
+        "lore": "Fandom Trivia: Features an easter-egg message encoded with a Vigenere Cipher using \"Sarge\" as the cipher key."
       },
       {
         "name": "Drevar of the Falcon's Gorge",
@@ -2015,6 +2655,189 @@ const SF4_HEROES = [
         "image": "",
         "popular": true
       }
+    ],
+    "age": "~42–48 yrs (Lore Est.)",
+    "familyNote": "Commander of the Legion. Mother: Nonna (confirmed in Nonna’s battle voice lines: \"Son, show me what Legion taught you\"). Father, spouse, or lover remain unrevealed.",
+    "relationships": [
+      {
+        "name": "Nonna",
+        "slug": "nonna",
+        "relation": "Mother",
+        "icon": "heart",
+        "image": "assets/heroes/nonna.webp"
+      },
+      {
+        "name": "Marcus",
+        "slug": "marcus",
+        "relation": "Legion General Ally",
+        "icon": "crown",
+        "image": "assets/heroes/marcus.webp"
+      },
+      {
+        "name": "Midnight",
+        "slug": "midnight",
+        "relation": "Sworn Enemy",
+        "icon": "sword",
+        "image": "assets/heroes/midnight.png"
+      }
+    ],
+    "power": {
+      "attack": 86,
+      "defense": 88,
+      "shadow": 85,
+      "maxUpgrade": "+52% Atk • +90% Def • +52% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Shadow Squad Leader Sergeant Otto Heim, reporting for duty!\"",
+            "audio": "assets/audio/Sarge_reporting.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Your wish is my command.\"",
+            "audio": "assets/audio/Sarge_command.ogg"
+          },
+          {
+            "text": "\"I wonder what they're serving in the canteen today.\"",
+            "audio": "assets/audio/Sarge_canteen.ogg"
+          },
+          {
+            "text": "\"I fight where I'm told, and I win where I fight.\"",
+            "audio": "assets/audio/Sarge_fight.ogg"
+          },
+          {
+            "text": "\"Better to be here than guard the scum of this world.\"",
+            "audio": "assets/audio/Sarge_scum.ogg"
+          },
+          {
+            "text": "\"Roger that.\"",
+            "audio": "assets/audio/Sarge_roger.ogg"
+          },
+          {
+            "text": "\"This is NOT a drill!\"",
+            "audio": "assets/audio/Sarge_drill.ogg"
+          },
+          {
+            "text": "\"What am I dealing with today?\"",
+            "audio": "assets/audio/Sarge_dealing.ogg"
+          },
+          {
+            "text": "\"Oh, I'll make good use of my experience.\"",
+            "audio": "assets/audio/Sarge_experience.ogg"
+          },
+          {
+            "text": "\"We forge ourselves in the heat of the battlefield.\"",
+            "audio": "assets/audio/Sarge_battlefield.ogg"
+          },
+          {
+            "text": "\"It's not a challenge. It's my duty.\"",
+            "audio": "assets/audio/Sarge_duty.ogg"
+          },
+          {
+            "text": "\"Time to teach them a lesson.\"",
+            "audio": "assets/audio/Sarge_lesson.ogg"
+          },
+          {
+            "text": "\"I'll keep my eyes open.\"",
+            "audio": "assets/audio/Sarge_open.ogg"
+          },
+          {
+            "text": "\"Sir, yes sir!\"",
+            "audio": "assets/audio/Sarge_sir.ogg"
+          },
+          {
+            "text": "\"Do not expect me to yield.\"",
+            "audio": "assets/audio/Sarge_yield.ogg"
+          },
+          {
+            "text": "\"You're the one who's babbling.\"",
+            "audio": "assets/audio/Sarge_babbling.ogg"
+          },
+          {
+            "text": "\"No surprises. I'm a simple man.\"",
+            "audio": "assets/audio/Sarge_no_surprises.ogg"
+          },
+          {
+            "text": "\"I see, I do.\"",
+            "audio": "assets/audio/Sarge_do.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Out of my way!\"",
+            "audio": "assets/audio/Sarge_way.ogg"
+          },
+          {
+            "text": "\"I'm a soldier, not a diplomat. Cut to the chase!\"",
+            "audio": "assets/audio/Sarge_soldier.ogg"
+          },
+          {
+            "text": "\"Don't try to surprise me. I've seen it all.\"",
+            "audio": "assets/audio/Sarge_surprise.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"Out of my way!\"",
+            "audio": "assets/audio/Sarge_way_2.ogg"
+          },
+          {
+            "text": "\"50 push-ups, now!\"",
+            "audio": "assets/audio/Sarge_push-ups.ogg"
+          },
+          {
+            "text": "\"I will show you how it's done.\"",
+            "audio": "assets/audio/Sarge_show.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When entering the shadow form",
+        "lines": [
+          {
+            "text": "\"All bark - no bite.\"",
+            "audio": "assets/audio/Sarge_bark.ogg"
+          },
+          {
+            "text": "\"Show me what you're capable of.\"",
+            "audio": "assets/audio/Sarge_capable.ogg"
+          },
+          {
+            "text": "\"Do not try to surprise me. I've seen it all.\"",
+            "audio": "assets/audio/Sarge_surprise_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Sarge wins",
+        "lines": [
+          {
+            "text": "\"You can't make an omelette without cracking some eggs.\"",
+            "audio": "assets/audio/Sarge_eggs.ogg"
+          },
+          {
+            "text": "\"Dismissed!\"",
+            "audio": "assets/audio/Sarge_dismissed.ogg"
+          },
+          {
+            "text": "\"Good initiative, bad judgement.\"",
+            "audio": "assets/audio/Sarge_judgement.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2186,7 +3009,8 @@ const SF4_HEROES = [
         "name": "Shadow Lord",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Marcus_E_Lord.png",
-        "popular": true
+        "popular": true,
+        "lore": "Reflects Marcus’s \"Shadow Lord\" persona—channeling shadow energy for invincibility rather than being consumed by the Legion war."
       },
       {
         "name": "Master of the Hunt",
@@ -2210,7 +3034,8 @@ const SF4_HEROES = [
         "name": "Magmarcus",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Marcus_E_Magma.png",
-        "popular": true
+        "popular": true,
+        "lore": "Imported into Shadow Fight 3 as the \"Hand of Magmarion\" set, paired directly with Marcus’s epic blade Magmarion."
       },
       {
         "name": "Eternal War General",
@@ -2439,6 +3264,199 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Marcus_E_Knight.png",
         "popular": true
       }
+    ],
+    "age": "~36–42 yrs (Lore Est.)",
+    "familyNote": "Family & spouse unrevealed in canon; shares a deep bond of loyalty with SF3 companions June and Itu.",
+    "relationships": [
+      {
+        "name": "June",
+        "slug": "june",
+        "relation": "Close Companion",
+        "icon": "heart",
+        "image": "assets/heroes/june.webp"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Trusted Ally",
+        "icon": "spark",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 90,
+      "defense": 86,
+      "shadow": 82,
+      "maxUpgrade": "+42% Atk • +70% Def • +42% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Looking at us, those worlds are probably not that different.\"",
+            "audio": "assets/audio/Marcus_those_worlds.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"This place looks rather odd. How did I get here?\"",
+            "audio": "assets/audio/Marcus_odd.ogg"
+          },
+          {
+            "text": "\"T-t-this place looks rather odd. H-h-how did I get here?\"",
+            "audio": "assets/audio/Marcus_odd_2.ogg"
+          },
+          {
+            "text": "\"I hear their voices. I must hurry back!\"",
+            "audio": "assets/audio/Marcus_voices.ogg"
+          },
+          {
+            "text": "\"I h-h-hear their voices. I must h-h-hurry back!\"",
+            "audio": "assets/audio/Marcus_voices_2.ogg"
+          },
+          {
+            "text": "\"I must keep fighting. I have no other choice.\"",
+            "audio": "assets/audio/Marcus_choice.ogg"
+          },
+          {
+            "text": "\"I m-m-must keep fighting. I have n-n-no other choice.\"",
+            "audio": "assets/audio/Marcus_choice_2.ogg"
+          },
+          {
+            "text": "\"Legion grants me the strength!\"",
+            "audio": "assets/audio/Marcus_strength.ogg"
+          },
+          {
+            "text": "\"L-l-legion g-g-grants me the strength!\"",
+            "audio": "assets/audio/Marcus_strength_2.ogg"
+          },
+          {
+            "text": "\"As the Commander of the Legion, I shall accept this battle.\"",
+            "audio": "assets/audio/Marcus_accept.ogg"
+          },
+          {
+            "text": "\"As the Commander of the L-legion, I shall acc-c-ept this battle.\"",
+            "audio": "assets/audio/Marcus_accept_2.ogg"
+          },
+          {
+            "text": "\"Did I see this happening before?\"",
+            "audio": "assets/audio/Marcus_before.ogg"
+          },
+          {
+            "text": "\"D-d-did I see this happening before?\"",
+            "audio": "assets/audio/Marcus_before_2.ogg"
+          },
+          {
+            "text": "\"This just got more confusing than it already was!\"",
+            "audio": "assets/audio/Marcus_confusing.ogg"
+          },
+          {
+            "text": "\"Have faith, my brothers, and we shall be victorious!\"",
+            "audio": "assets/audio/Marcus_faith.ogg"
+          },
+          {
+            "text": "\"There is no time for me to slack off when my brothers are fighting a vicious battle.\"",
+            "audio": "assets/audio/Marcus_slack_off.ogg"
+          },
+          {
+            "text": "\"There is no t-t-time for me to slack off when my brothers are f-f-fighting a vicious battle.\"",
+            "audio": "assets/audio/Marcus_slack_off_2.ogg"
+          },
+          {
+            "text": "\"W-w-wait! W-w-where am I?\"",
+            "audio": "assets/audio/Marcus_where_am_I.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Fascinating... It is as if we are from completely different worlds!\"",
+            "audio": "assets/audio/Marcus_different_worlds.ogg"
+          },
+          {
+            "text": "\"F-f-fascinating... It is as if we are from completely different w-w-worlds!\"",
+            "audio": "assets/audio/Marcus_different_worlds_2.ogg"
+          },
+          {
+            "text": "\"W-w-wait, who're you? Where am I-I-I? I wasn't h-h-here a moment ago!\"",
+            "audio": "assets/audio/Marcus_wait.ogg"
+          },
+          {
+            "text": "\"Greetings, my friend. Always happy to see a new face on a battlefield.\"",
+            "audio": "assets/audio/Marcus_greetings.ogg"
+          },
+          {
+            "text": "\"G-g-greetings, my friend. Always h-h-happy to see a new face on a b-b-battlefield.\"",
+            "audio": "assets/audio/Marcus_greetings_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"My people are counting on me.\"",
+            "context": "Normal",
+            "audio": "assets/audio/Marcus_counting.ogg"
+          },
+          {
+            "text": "\"I must d-d-do this for the Legion.\"",
+            "context": "In Glitch state",
+            "audio": "assets/audio/Marcus_for_legion.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Accept your defeat with honor.\"",
+            "context": "Normal",
+            "audio": "assets/audio/Marcus_defeat.ogg"
+          },
+          {
+            "text": "\"I would g-g-gladly fight with a-a-all my might.\"",
+            "context": "In Glitch state",
+            "audio": "assets/audio/Marcus_might.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Marcus wins",
+        "lines": [
+          {
+            "text": "\"With all due respect, you were fighting a General. What were the chances?\"",
+            "context": "Normal",
+            "audio": "assets/audio/Marcus_chances.ogg"
+          },
+          {
+            "text": "\"You could have been a great soldier in my army.\"",
+            "context": "Normal",
+            "audio": "assets/audio/Marcus_my_army.ogg"
+          },
+          {
+            "text": "\"With a-a-all due respect, you w-w-were fighting a General. What were the c-c-chances?\"",
+            "context": "In Glitch state",
+            "audio": "assets/audio/Marcus_chances_2.ogg"
+          },
+          {
+            "text": "\"As the Commander of the Legion, I-I... uh... w-w-wait... What was I g-g-going to say?\"",
+            "context": "In Glitch state",
+            "audio": "assets/audio/Marcus_say.ogg"
+          },
+          {
+            "text": "\"Y-y-you could have been a g-g-great soldier in my army.\"",
+            "context": "In Glitch state",
+            "audio": "assets/audio/Marcus_my_army_2.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2629,7 +3647,8 @@ const SF4_HEROES = [
         "name": "Carnivorous Socialite",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Gideon_E_Mask.png",
-        "popular": true
+        "popular": true,
+        "lore": "First debuted in SF4 before returning in Shadow Fight 3 as its own featured set built around Gideon’s Soul Scorcher (\"Final Elegy\") ability."
       },
       {
         "name": "Aristocrat of the Prairies",
@@ -2764,6 +3783,173 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Gideon_E_Hunter.png",
         "popular": true
+      }
+    ],
+    "age": "~34–40 yrs (Lore Est.)",
+    "familyNote": "Aristocratic Legion hunter whose parents and romance ties remain secretive; collects souls for contracts.",
+    "relationships": [
+      {
+        "name": "Butcher",
+        "slug": "butcher",
+        "relation": "Underworld Rival",
+        "icon": "sword",
+        "image": "assets/heroes/butcher.webp"
+      },
+      {
+        "name": "King of the Legion",
+        "slug": "king-of-the-legion",
+        "relation": "Legion Sovereign",
+        "icon": "crown",
+        "image": "assets/heroes/king-of-the-legion.webp"
+      }
+    ],
+    "power": {
+      "attack": 85,
+      "defense": 74,
+      "shadow": 82,
+      "maxUpgrade": "+42% Atk • +75% Def • +42% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Lord Gideon of House Sinister. I would bow, but uh, frankly, I don't respect you.\"",
+            "audio": "assets/audio/Gideon_respect.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Lord Gideon of House Sinister. I would bow, but frankly, I don't respect you.\"",
+            "audio": "assets/audio/Gideon_respect_2.ogg"
+          },
+          {
+            "text": "\"When's the next masquerade? Last one was... Okay.\"",
+            "audio": "assets/audio/Gideon_ok.ogg"
+          },
+          {
+            "text": "\"I don't plan on having regrets when it all goes dark.\"",
+            "audio": "assets/audio/Gideon_dark.ogg"
+          },
+          {
+            "text": "\"When you are as good as me, you don't need luck.\"",
+            "audio": "assets/audio/Gideon_luck.ogg"
+          },
+          {
+            "text": "\"Steel and gunpowder. A formula of death.\"",
+            "audio": "assets/audio/Gideon_formula.ogg"
+          },
+          {
+            "text": "\"Pray that I won't find a better client.\"",
+            "audio": "assets/audio/Gideon_client.ogg"
+          },
+          {
+            "text": "\"Swift death is my second name.\"",
+            "audio": "assets/audio/Gideon_second.ogg"
+          },
+          {
+            "text": "\"Oh yes! What a nice vintage!\"",
+            "audio": "assets/audio/Gideon_yes.ogg"
+          },
+          {
+            "text": "\"I don't come cheap, you know.\"",
+            "audio": "assets/audio/Gideon_cheap.ogg"
+          },
+          {
+            "text": "\"I'll send your bill later.\"",
+            "audio": "assets/audio/Gideon_bill.ogg"
+          },
+          {
+            "text": "\"Don't worry, I'll handle it.\"",
+            "audio": "assets/audio/Gideon_handle.ogg"
+          },
+          {
+            "text": "\"Let's get to work.\"",
+            "audio": "assets/audio/Gideon_work.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Don't mistake me for a devil, I'm something much worse.\"",
+            "audio": "assets/audio/Gideon_devil.ogg"
+          },
+          {
+            "text": "\"Oh.. Don't mistake me for a devil, I'm something much worse.",
+            "audio": "assets/audio/Gideon_devil_2.ogg"
+          },
+          {
+            "text": "\"What a fierce soul! Too bad it won't do you any good.\"",
+            "audio": "assets/audio/Gideon_soul.ogg"
+          },
+          {
+            "text": "\"Your life has a price, and I'm here to collect.\"",
+            "audio": "assets/audio/Gideon_collect.ogg"
+          },
+          {
+            "text": "\"Hm, your life has a price, and I'm here to collect.\"",
+            "audio": "assets/audio/Gideon_collect_2.ogg"
+          },
+          {
+            "text": "\"Heh, your life has a price, and I'm here to collect.\"",
+            "audio": "assets/audio/Gideon_collect_3.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Stay dead and don't bother none.\"",
+            "audio": "assets/audio/Gideon_none.ogg"
+          },
+          {
+            "text": "\"You've chosen such a lovely day to die.\"",
+            "audio": "assets/audio/Gideon_lovely.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Gideon wins",
+        "lines": [
+          {
+            "text": "\"Careless mistakes lead to an early grave.\"",
+            "audio": "assets/audio/Gideon_grave.ogg"
+          },
+          {
+            "text": "\"Hm.. Careless mistakes lead to an early grave.\"",
+            "audio": "assets/audio/Gideon_grave_3.ogg"
+          },
+          {
+            "text": "\"Ha.. Careless mistakes lead to an early grave.\"",
+            "audio": "assets/audio/Gideon_grave_2.ogg"
+          },
+          {
+            "text": "\"We weep for things, we took for granted.\"",
+            "audio": "assets/audio/Gideon_took.ogg"
+          },
+          {
+            "text": "\"Ha.. We weep for things, we took for granted.\"",
+            "audio": "assets/audio/Gideon_took_2.ogg"
+          },
+          {
+            "text": "\"Another easy payday.\"",
+            "audio": "assets/audio/Gideon_pay.ogg"
+          },
+          {
+            "text": "\"Another e-easy payday.\"",
+            "audio": "assets/audio/Gideon_pay_2.ogg"
+          },
+          {
+            "text": "\"Hm, another easy payday.\"",
+            "audio": "assets/audio/Gideon_pay_3.ogg"
+          }
+        ]
       }
     ]
   },
@@ -2977,6 +4163,287 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_inquisitor_r_base_rec_faint.png",
         "popular": true
       }
+    ],
+    "age": "~45–54 yrs (Lore Est.)",
+    "familyNote": "Devoted celibate zealot of the Tower of Light; parents & spouse unrevealed, obsessed with purging Shadow Energy.",
+    "relationships": [
+      {
+        "name": "Helga",
+        "slug": "helga",
+        "relation": "Escaped Abdicator",
+        "icon": "sword",
+        "image": "assets/heroes/helga.webp"
+      },
+      {
+        "name": "Shang",
+        "slug": "shang",
+        "relation": "Shadow Heretic",
+        "icon": "sword",
+        "image": "assets/heroes/shang.webp"
+      }
+    ],
+    "power": {
+      "attack": 86,
+      "defense": 78,
+      "shadow": 88,
+      "maxUpgrade": "+47% Atk • +60% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I bring doom for the blasphemous and salvation for the righteous.\"",
+            "audio": "assets/audio/Inquisitor_doom.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"The blind shall see, the lost shall be found.\"",
+            "audio": "assets/audio/Inquisitor_found.ogg"
+          },
+          {
+            "text": "\"Grant me the strength to burn what corrupts.\"",
+            "audio": "assets/audio/Inquisitor_burn.ogg"
+          },
+          {
+            "text": "\"Grant me the mercy to spare what may still kneel.\"",
+            "audio": "assets/audio/Inquisitor_spare.ogg"
+          },
+          {
+            "text": "\"Oh Light, we bow our heads awaiting your salvation.\"",
+            "audio": "assets/audio/Inquisitor_salvation.ogg"
+          },
+          {
+            "text": "\"Oh Light, we kneel before the radiance of your sanctity.\"",
+            "audio": "assets/audio/Inquisitor_radiance.ogg"
+          },
+          {
+            "text": "\"There is no soul so lost that it cannot be reclaimed by the Tower of Light.\"",
+            "audio": "assets/audio/Inquisitor_soul.ogg"
+          },
+          {
+            "text": "\"Bless us with a thousand blessings and curse us with a thousand curses.​\"",
+            "audio": "assets/audio/Inquisitor_thousand.ogg"
+          },
+          {
+            "text": "\"I punish the mortal flesh, for its finitude tarnishes the grace it dares to hold.\"",
+            "audio": "assets/audio/Inquisitor_punish.ogg"
+          },
+          {
+            "text": "\"Only when I am stripped of name, of wanting, of fear, only then is there room for the Light's will.\"",
+            "audio": "assets/audio/Inquisitor_only.ogg"
+          },
+          {
+            "text": "\"The Light must enter me pure and empty, for no longer am I a man, but an immaculate vessel through which its justice shall be carried out.\"",
+            "audio": "assets/audio/Inquisitor_vessel.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"The hour of your reckoning draws near.\"",
+            "audio": "assets/audio/Inquisitor_hour.ogg"
+          },
+          {
+            "text": "\"I feel the light most clearly where I bleed.\"",
+            "audio": "assets/audio/Inquisitor_bleed.ogg"
+          },
+          {
+            "text": "\"Serve me, the Light may yet call you worthy.\"",
+            "audio": "assets/audio/Inquisitor_worthy.ogg"
+          },
+          {
+            "text": "\"The doubtful heathen shall drop to their knees in prayer.\"",
+            "audio": "assets/audio/Inquisitor_doubtful.ogg"
+          },
+          {
+            "text": "Shang"
+          },
+          {
+            "text": "\"Blasphemous worm, your place is at the boot of your master.\"",
+            "audio": "assets/audio/Inquisitor_boots.ogg"
+          },
+          {
+            "text": "Helga"
+          },
+          {
+            "text": "\"Your ambition shines bright as ever, I see.\"",
+            "audio": "assets/audio/Inquisitor_shines.ogg"
+          },
+          {
+            "text": "King of the Legion and Nonna"
+          },
+          {
+            "text": "​\"It is all your fault.\"",
+            "audio": "assets/audio/Inquisitor_fault.ogg"
+          },
+          {
+            "text": "\"Behold, the tragic memory of the past.\"",
+            "audio": "assets/audio/Inquisitor_memory.ogg"
+          },
+          {
+            "text": "Shadow Power users"
+          },
+          {
+            "text": "\"There you are. I was beginning to worry you'd lost your nerve.\"",
+            "audio": "assets/audio/Inquisitor_nerve.ogg"
+          },
+          {
+            "text": "\"Devoid of Light's grace, you are but a hollow husk of mortality.\"",
+            "audio": "assets/audio/Inquisitor_husk.ogg"
+          },
+          {
+            "text": "\"The putrid venom of the Shadow Mind blackens every soul it touches.\"",
+            "audio": "assets/audio/Inquisitor_shadow_mind.ogg"
+          },
+          {
+            "text": "\"How is it that souls poisoned by shadow blight are suffered to stand among our ranks?\" (Legion heroes only)",
+            "audio": "assets/audio/Inquisitor_ranks.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"This is mercy.\"",
+            "audio": "assets/audio/Inquisitor_mercy.ogg"
+          },
+          {
+            "text": "\"Away with you!\"",
+            "audio": "assets/audio/Inquisitor_away.ogg"
+          },
+          {
+            "text": "\"Enough..Enough!\"",
+            "audio": "assets/audio/Inquisitor_enough.ogg"
+          },
+          {
+            "text": "\"Choke on your sins.\"",
+            "audio": "assets/audio/Inquisitor_choke.ogg"
+          },
+          {
+            "text": "\"Suffer and be cleansed.\"",
+            "audio": "assets/audio/Inquisitor_suffer.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"Kneel!\"",
+            "audio": "assets/audio/Inquisitor_kneel.ogg"
+          },
+          {
+            "text": "\"Repent!\"",
+            "audio": "assets/audio/Inquisitor_repent.ogg"
+          },
+          {
+            "text": "\"Blessed be!\"",
+            "audio": "assets/audio/Inquisitor_be.ogg"
+          },
+          {
+            "text": "\"Witness truth!\"",
+            "audio": "assets/audio/Inquisitor_witness.ogg"
+          },
+          {
+            "text": "\"Feel the embrace!\"",
+            "audio": "assets/audio/Inquisitor_feel.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When entering the Form of Light",
+        "lines": [
+          {
+            "text": "\"PERISH IN GRATITUDE!\"",
+            "audio": "assets/audio/Inquisitor_gratitude.ogg"
+          },
+          {
+            "text": "\"BEHOLD, THE LIGHT EVERLASTING!\"",
+            "audio": "assets/audio/Inquisitor_behold.ogg"
+          },
+          {
+            "text": "\"BOW YOUR HEAD BEFORE SALVATION ITSELF!\"",
+            "audio": "assets/audio/Inquisitor_bow.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Grand Inquisitor wins",
+        "lines": [
+          {
+            "text": "\"Repent and perish grateful.\"",
+            "audio": "assets/audio/Inquisitor_grateful.ogg"
+          },
+          {
+            "text": "​\"I admire your conviction. It's rare in one so simple.\"",
+            "audio": "assets/audio/Inquisitor_rare.ogg"
+          },
+          {
+            "text": "​\"It is through suffering that perseverance is forged.\"",
+            "audio": "assets/audio/Inquisitor_forged.ogg"
+          },
+          {
+            "text": "\"You have served your purpose. Now beg the Light for mercy.\"",
+            "audio": "assets/audio/Inquisitor_purpose.ogg"
+          },
+          {
+            "text": "\"For someone who started with so little to offer, you've done remarkably well.\"",
+            "audio": "assets/audio/Inquisitor_offer.ogg"
+          },
+          {
+            "text": "Helga"
+          },
+          {
+            "text": "\"Kneel with me sister, and let the Light judge us both.\"",
+            "audio": "assets/audio/Inquisitor_sister.ogg"
+          },
+          {
+            "text": "Marcus"
+          },
+          {
+            "text": "\"Rest now, a relic of days long past.\"",
+            "audio": "assets/audio/Inquisitor_rest.ogg"
+          },
+          {
+            "text": "King of the Legion and Nonna"
+          },
+          {
+            "text": "\"It is upon you that the Legion has succumbed to the shadow blight.\"",
+            "audio": "assets/audio/Inquisitor_legion.ogg"
+          },
+          {
+            "text": "Shadow Power users"
+          },
+          {
+            "text": "\"Wallow in the blood and filth of your sins.\"",
+            "audio": "assets/audio/Inquisitor_sins.ogg"
+          },
+          {
+            "text": "\"Filth returns to filth. Rot in the pits that spawned you.\"",
+            "audio": "assets/audio/Inquisitor_spawned.ogg"
+          },
+          {
+            "text": "\"Disfigured creature, life itself has punished you enough.\"",
+            "audio": "assets/audio/Inquisitor_creature.ogg"
+          },
+          {
+            "text": "\"No longer shall your sickness drag us ever further from the Light.\" (Legion heroes only)",
+            "audio": "assets/audio/Inquisitor_sickness.ogg"
+          },
+          {
+            "text": "\"Your very existence is an insult to the purity and sanctity of the Light.\"",
+            "audio": "assets/audio/Inquisitor_insult.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -3161,7 +4628,8 @@ const SF4_HEROES = [
         "name": "Overlord",
         "rarity": "Common",
         "image": "assets/skins/Preview_art_King_base.png",
-        "popular": false
+        "popular": false,
+        "lore": "His canonical Dreadmoon sovereign armor—binding the souls of fallen Shadow Legion soldiers to rise again at his command."
       },
       {
         "name": "Regal Purple",
@@ -3203,7 +4671,8 @@ const SF4_HEROES = [
         "name": "King of the Legion, the Founder",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Legion_King_L_Castle.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — Reimagines the King riding a spectral warhorse (\"Founder\" stance & animations) with exclusive sovereign voice lines (\"Kneel before your King!\")."
       }
     ],
     "weapons": [
@@ -3341,6 +4810,272 @@ const SF4_HEROES = [
         "includedSkin": "King of the Legion, the Founder",
         "image": "assets/weapons/Wpn_Legion_King_E_Castle.png",
         "popular": true
+      }
+    ],
+    "age": "Ancient / Undead Monarch",
+    "familyNote": "Father of Princesses Iolanda & Moira (Legion royal line linked to Helga); Queen/Mother passed in history.",
+    "relationships": [
+      {
+        "name": "Helga",
+        "slug": "helga",
+        "relation": "Royal Bloodline",
+        "icon": "heart",
+        "image": "assets/heroes/helga.webp"
+      },
+      {
+        "name": "Nonna",
+        "slug": "nonna",
+        "relation": "Ancient Slayer",
+        "icon": "sword",
+        "image": "assets/heroes/nonna.png"
+      }
+    ],
+    "power": {
+      "attack": 92,
+      "defense": 90,
+      "shadow": 88,
+      "maxUpgrade": "+35% Atk • +55% Def • +35% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"I've spent my eons in eternal damnation.. And mind you, I am not going back.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/King_spend.ogg"
+          },
+          {
+            "text": "\"The Shadow Legion is at your command.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_legion.ogg"
+          },
+          {
+            "text": "\"The future is thrilling, and truly fascinating.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_future.ogg"
+          },
+          {
+            "text": "\"This future is thrilling, and truly fascinating.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_future_2.ogg"
+          },
+          {
+            "text": "\"The past is a burden, and the present is.. a torment.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_past.ogg"
+          },
+          {
+            "text": "\"I am loyal to my destiny.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_loyal.ogg"
+          },
+          {
+            "text": "\"Perhaps there is a way to redeem my vile self.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_redeem.ogg"
+          },
+          {
+            "text": "\"The living plague me, with forgotten emotions.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_forgotten.ogg"
+          },
+          {
+            "text": "\"If only my withered self was capable of such emotions.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_emotions_2.ogg"
+          },
+          {
+            "text": "\"What else is left to do for my irredeemable self?\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_self.ogg"
+          },
+          {
+            "text": "\"Their voices will never be silenced.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_voices.ogg"
+          },
+          {
+            "text": "\"Cease the excruciating cacophony.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_cease.ogg"
+          },
+          {
+            "text": "\"We.. are the Shadow Legion.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_we.ogg"
+          },
+          {
+            "text": "\"Heavy are the hands that carry the cursed sword.\"",
+            "context": "When selected",
+            "audio": "assets/audio/King_sword.ogg"
+          },
+          {
+            "text": "\"I feel the dread coalescing in the pit of your stomach.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/King_stomach.ogg"
+          },
+          {
+            "text": "\"You may start your prayers.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/King_prayers.ogg"
+          },
+          {
+            "text": "\"Heavy is the head that wears the crown.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/King_head.ogg"
+          },
+          {
+            "text": "\"May you rest in blissful oblivion.\"",
+            "context": "If King wins",
+            "audio": "assets/audio/King_rest.ogg"
+          },
+          {
+            "text": "\"Rabid dogs shall be relieved of their misery.\"",
+            "context": "If King wins",
+            "audio": "assets/audio/King_dogs.ogg"
+          },
+          {
+            "text": "\"Freedom is wasted on the likes of you.\"",
+            "context": "If King wins",
+            "audio": "assets/audio/King_freedom.ogg"
+          }
+        ]
+      },
+      {
+        "category": "King of the Legion, the Founder",
+        "lines": [
+          {
+            "text": "\"The Shadow Legion is at your command.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_legion.ogg"
+          },
+          {
+            "text": "\"The future is thrilling, and truly fascinating.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_future.ogg"
+          },
+          {
+            "text": "\"This future is thrilling, and truly fascinating.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_future_2.ogg"
+          },
+          {
+            "text": "\"The past is a burden, and the present is.. a torment.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_past.ogg"
+          },
+          {
+            "text": "\"I am loyal to my destiny.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_loyal.ogg"
+          },
+          {
+            "text": "\"Perhaps there is a way to redeem my vile self.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_redeem.ogg"
+          },
+          {
+            "text": "\"The living plague me, with forgotten emotions.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_forgotten.ogg"
+          },
+          {
+            "text": "\"What else is left to do for my irredeemable self?\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_self.ogg"
+          },
+          {
+            "text": "\"Their voices will never be silenced.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_voices.ogg"
+          },
+          {
+            "text": "\"Cease the excruciating cacophony.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_cease.ogg"
+          },
+          {
+            "text": "\"We.. are the Shadow Legion.\"",
+            "context": "Normal • When selected",
+            "audio": "assets/audio/Founder_we.ogg"
+          },
+          {
+            "text": "\"I feel the dread coalescing in the pit of your stomach.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_stomach.ogg"
+          },
+          {
+            "text": "\"You may start your prayers.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_prayers.ogg"
+          },
+          {
+            "text": "\"Heavy is the head that wears the crown.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_head.ogg"
+          },
+          {
+            "text": "\"I anticipate what is coming, no matter the outcome.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_outcome.ogg"
+          },
+          {
+            "text": "\"I carry a burden unduly terrible for your finite comprehension.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_carry.ogg"
+          },
+          {
+            "text": "\"Regrets are futile, they only eat your soul away.\"",
+            "context": "Normal • When the fight starts",
+            "audio": "assets/audio/Founder_regrets.ogg"
+          },
+          {
+            "text": "\"Your defiance is rather.. amusing me.\"",
+            "context": "Normal • When using the shadow ability",
+            "audio": "assets/audio/Founder_amusing.ogg"
+          },
+          {
+            "text": "\"I presume I have no choice.\"",
+            "context": "Normal • When using the shadow ability",
+            "audio": "assets/audio/Founder_no_choice.ogg"
+          },
+          {
+            "text": "\"May you rest in blissful oblivion.\"",
+            "context": "Normal • If King wins",
+            "audio": "assets/audio/Founder_rest.ogg"
+          },
+          {
+            "text": "\"Rabid dogs shall be relieved of their misery.\"",
+            "context": "Normal • If King wins",
+            "audio": "assets/audio/Founder_dogs.ogg"
+          },
+          {
+            "text": "\"Freedom is wasted on the likes of you.\"",
+            "context": "Normal • If King wins",
+            "audio": "assets/audio/Founder_freedom.ogg"
+          },
+          {
+            "text": "\"Be not afraid, for your end is foreboding your new beginning.\"",
+            "context": "Normal • If King wins",
+            "audio": "assets/audio/Founder_afraid.ogg"
+          },
+          {
+            "text": "\"The truth was never yours to learn.\"",
+            "context": "Normal • If King wins",
+            "audio": "assets/audio/Founder_learn.ogg"
+          },
+          {
+            "text": "\"Savor this moment, whilst you are given a chance to.\"",
+            "context": "In Dark Incarnation • When using the unique ability",
+            "audio": "assets/audio/Founder_moment.ogg"
+          },
+          {
+            "text": "\"My patience is unmatched, yet your disrespect challenges its infinity.\"",
+            "context": "In Dark Incarnation • When using the unique ability",
+            "audio": "assets/audio/Founder_infinity.ogg"
+          }
+        ]
       }
     ]
   },
@@ -3629,6 +5364,282 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Nonna_E_Owl_1.png",
         "popular": true
       }
+    ],
+    "age": "Ancient / Immortal",
+    "familyNote": "Northern Legion Chieftain & Ancient of Fire. Mother of Sarge (\"Son, show me what Legion taught you\") and former lover of King of the Legion (\"my love\") before slaying him.",
+    "relationships": [
+      {
+        "name": "Sarge",
+        "slug": "sarge",
+        "relation": "Son",
+        "icon": "heart",
+        "image": "assets/heroes/sarge.webp"
+      },
+      {
+        "name": "King of the Legion",
+        "slug": "king-of-the-legion",
+        "relation": "Lover & Slain King",
+        "icon": "heart",
+        "image": "assets/heroes/king-of-the-legion.webp"
+      },
+      {
+        "name": "Helga",
+        "slug": "helga",
+        "relation": "Light Lineage",
+        "icon": "spark",
+        "image": "assets/heroes/helga.webp"
+      }
+    ],
+    "power": {
+      "attack": 91,
+      "defense": 84,
+      "shadow": 89,
+      "maxUpgrade": "+40% Atk • +45% Def • +40% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I am Nonna, the Chieftain of the Northern Legion, and you don't want to be my enemy.\"",
+            "audio": "assets/audio/Nonna_I_am.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Ignite the flames.\"",
+            "audio": "assets/audio/Nonna_Ignite.ogg"
+          },
+          {
+            "text": "\"Ready to rumble?\"",
+            "audio": "assets/audio/Nonna_ready.ogg"
+          },
+          {
+            "text": "\"Flames wait for no one.\"",
+            "audio": "assets/audio/Nonna_wait.ogg"
+          },
+          {
+            "text": "\"Let me sharpen my axe.\"",
+            "audio": "assets/audio/Nonna_sharpen.ogg"
+          },
+          {
+            "text": "\"Who are we hunting today?\"",
+            "audio": "assets/audio/Nonna_today.ogg"
+          },
+          {
+            "text": "\"There’s no smoke without fire.\"",
+            "audio": "assets/audio/Nonna_smoke.ogg"
+          },
+          {
+            "text": "\"Oh.. Finally! I was getting bored.\"",
+            "audio": "assets/audio/Nonna_bored.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Son, show me what Legion taught you.\"",
+            "context": "Sarge",
+            "audio": "assets/audio/Nonna_son.ogg"
+          },
+          {
+            "text": "\"You look worse than the last time I killed you my love.\"",
+            "context": "King of the Legion",
+            "audio": "assets/audio/Nonna_love.ogg"
+          },
+          {
+            "text": "\"My axe thirsts!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_thirsts.ogg"
+          },
+          {
+            "text": "\"A single spark - A wildfire.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_wildfire.ogg"
+          },
+          {
+            "text": "\"I will let the ravens feast!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_feast.ogg"
+          },
+          {
+            "text": "\"I smell fear on your breath.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_smell.ogg"
+          },
+          {
+            "text": "\"Today is your last. Make it count!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_last.ogg"
+          },
+          {
+            "text": "\"You're here to fight. I'm here to hunt.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_fight.ogg"
+          },
+          {
+            "text": "\"I do not fear death. What about you?\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_death.ogg"
+          },
+          {
+            "text": "\"I am the one they told you to beware.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_beware.ogg"
+          },
+          {
+            "text": "\"I accept your challenge, arrogant pup!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_challenge.ogg"
+          },
+          {
+            "text": "\"You're confident, huh? Well, not for long.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_confident.ogg"
+          },
+          {
+            "text": "\"The flames demand a sacrifice. You'll do.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_sacrifice.ogg"
+          },
+          {
+            "text": "\"Ohhh... You don't want to make me angry.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_angry.ogg"
+          },
+          {
+            "text": "\"Oh.. Don't joke with me, pup! I am from the North.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_joke.ogg"
+          },
+          {
+            "text": "\"You're brave. I give you that. Too bad it won't help you.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_brave.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"Time to die.\"",
+            "audio": "assets/audio/Nonna_die.ogg"
+          },
+          {
+            "text": "\"Break, Coward!\"",
+            "audio": "assets/audio/Nonna_coward.ogg"
+          },
+          {
+            "text": "\"I smell your fear.\"",
+            "audio": "assets/audio/Nonna_smell_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"Ugla!\"",
+            "audio": "assets/audio/Nonna_ugla.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Nonna wins",
+        "lines": [
+          {
+            "text": "\"Don't let fire, take control, Xiang Tzu! You're still young. You'll learn.\"",
+            "context": "Xiang Tzu",
+            "audio": "assets/audio/Nonna_Xiangtzu.ogg"
+          },
+          {
+            "text": "\"And stay dead this time.\"",
+            "context": "King of the Legion",
+            "audio": "assets/audio/Nonna_stay.ogg"
+          },
+          {
+            "text": "\"Stayy.. humble!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_stay_humble.ogg"
+          },
+          {
+            "text": "\"You are a child. GROW UP!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_child.ogg"
+          },
+          {
+            "text": "\"Can’t even beat an old woman.\" [Laughs]",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_old.ogg"
+          },
+          {
+            "text": "\"That wasn't good enough, pup.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_good.ogg"
+          },
+          {
+            "text": "\"With time not even ash remains.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_ash.ogg"
+          },
+          {
+            "text": "\"That was a victory worthy of a saga.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_victory.ogg"
+          },
+          {
+            "text": "\"Your first mistake was challenging me.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_mistake.ogg"
+          },
+          {
+            "text": "\"Use this anger to sharpen your resolve.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_anger.ogg"
+          },
+          {
+            "text": "\"When the gods are lacking evil will prosper.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_gods.ogg"
+          },
+          {
+            "text": "\"Don't stare at the sun expecting it to blink first.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_sun.ogg"
+          },
+          {
+            "text": "\"Worship something mortal, get surprised when it decays.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_decays.ogg"
+          },
+          {
+            "text": "\"Fight for freedom or fade into obscurity. The choice is yours.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_freedom.ogg"
+          },
+          {
+            "text": "\"Couple hundred years of experience stand between us, pup!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_years.ogg"
+          },
+          {
+            "text": "\"You have all the answers. You're just too stupid to put them together.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_answers.ogg"
+          },
+          {
+            "text": "\"Every time you underestimate their cruelty, they maximize your suffering.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Nonna_underestimate.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -3827,7 +5838,8 @@ const SF4_HEROES = [
         "name": "Path of Redemption",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Monk_E_White.png",
-        "popular": true
+        "popular": true,
+        "lore": "Depicts Shang as a visibly aged, weathered monk compared to his standard Arena appearance."
       },
       {
         "name": "Guide of Treacherous Bloods",
@@ -3845,7 +5857,8 @@ const SF4_HEROES = [
         "name": "Soul of the Thicket",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Monk_E_Cursed.png",
-        "popular": false
+        "popular": false,
+        "lore": "Depicts Shang much older in age alongside Path of Redemption, dressed in ascetic spirit-woods robes."
       },
       {
         "name": "Rebirth of the Sky Tyrant",
@@ -4043,6 +6056,137 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Monk_E_Druid.png",
         "popular": true
+      }
+    ],
+    "age": "~28–34 yrs (Lore Est.)",
+    "familyNote": "Orphaned/ascetic monk with no canon wife or parents; his sole devotion belongs to the Shadow Mind.",
+    "relationships": [
+      {
+        "name": "Shadow Mind",
+        "slug": null,
+        "relation": "Devoted Worshipper",
+        "icon": "heart",
+        "image": "assets/shadow-mind.webp"
+      },
+      {
+        "name": "Kate",
+        "slug": "kate",
+        "relation": "Liquidator Threat",
+        "icon": "sword",
+        "image": "assets/heroes/kate.png"
+      }
+    ],
+    "power": {
+      "attack": 75,
+      "defense": 66,
+      "shadow": 96,
+      "maxUpgrade": "+67% Atk • +80% Def • +62% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Loyal to the Master of everything!\"",
+            "audio": "assets/audio/Shang_loyal.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Mind of steel - sharp and cold.\"",
+            "audio": "assets/audio/Shang_sharp_n_cold.ogg"
+          },
+          {
+            "text": "\"The Shadow Mind will prevail!\"",
+            "audio": "assets/audio/Shang_prevail.ogg"
+          },
+          {
+            "text": "\"Loyal to the Master of everything!\"",
+            "audio": "assets/audio/Shang_loyal.ogg"
+          },
+          {
+            "text": "\"Will you follow, if the Master commands you to?\"",
+            "audio": "assets/audio/Shang_command.ogg"
+          },
+          {
+            "text": "\"All-consuming power!\"",
+            "audio": "assets/audio/Shang_power.ogg"
+          },
+          {
+            "text": "\"Surrender to shadows!\"",
+            "audio": "assets/audio/Shang_surrender.ogg"
+          },
+          {
+            "text": "\"My body is unbreakable!\"",
+            "audio": "assets/audio/Shang_body.ogg"
+          },
+          {
+            "text": "\"Dynasty is burning, as it should be.\"",
+            "audio": "assets/audio/Shang_burning.ogg"
+          },
+          {
+            "text": "\"Shadows will burn away all flaws.\"",
+            "audio": "assets/audio/Shang_burn.ogg"
+          },
+          {
+            "text": "\"My service is unending.\"",
+            "audio": "assets/audio/Shang_unending.ogg"
+          },
+          {
+            "text": "\"Master sees everything.\"",
+            "audio": "assets/audio/Shang_everything.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"I can feel your weakness.\"",
+            "audio": "assets/audio/Shang_feel.ogg"
+          },
+          {
+            "text": "\"In the name of Shadow Mind.\"",
+            "audio": "assets/audio/Shang_name.ogg"
+          },
+          {
+            "text": "\"Servant of shadows greets you.\"",
+            "audio": "assets/audio/Shang_servant.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"It is too late for you.\"",
+            "audio": "assets/audio/Shang_too_late.ogg"
+          },
+          {
+            "text": "\"Give your soul to me!\"",
+            "audio": "assets/audio/Shang_soul.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Shang wins",
+        "lines": [
+          {
+            "text": "\"Praise the Shadow Mind!\"",
+            "audio": "assets/audio/Shang_praise.ogg"
+          },
+          {
+            "text": "\"Let the shadows enter your mind.\"",
+            "audio": "assets/audio/Shang_enter.ogg"
+          },
+          {
+            "text": "\"Everything ends, except for the Master.\"",
+            "audio": "assets/audio/Shang_ends.ogg"
+          }
+        ]
       }
     ]
   },
@@ -4413,6 +6557,116 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_HongJoo_E_FireShow.png",
         "popular": true
       }
+    ],
+    "age": "~32–38 yrs (Lore Est.)",
+    "familyNote": "Family & romance unrevealed in canon; proud Dynastian acrobat and arena showman.",
+    "relationships": [
+      {
+        "name": "Monkey King",
+        "slug": "monkey-king",
+        "relation": "Showman Rival",
+        "icon": "spark",
+        "image": "assets/heroes/monkey-king.webp"
+      },
+      {
+        "name": "Xiang Tzu",
+        "slug": "xiang-tzu",
+        "relation": "Arena Challenger",
+        "icon": "sword",
+        "image": "assets/heroes/xiang-tzu.webp"
+      }
+    ],
+    "power": {
+      "attack": 84,
+      "defense": 80,
+      "shadow": 78,
+      "maxUpgrade": "+52% Atk • +75% Def • +52% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I'm Hong-Joo! Ready for a performance of a lifetime!\"",
+            "audio": "assets/audio/Hongjoo_life_time.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Time for my entrance!\"",
+            "audio": "assets/audio/Hongjoo_entrance.ogg"
+          },
+          {
+            "text": "\"Alright, I've done my stretches.\"",
+            "audio": "assets/audio/Hongjoo_stretches.ogg"
+          },
+          {
+            "text": "\"Let's get this show on the road!\"",
+            "audio": "assets/audio/Hongjoo_road.ogg"
+          },
+          {
+            "text": "\"Ready to fight!\"",
+            "audio": "assets/audio/Hongjoo_ready.ogg"
+          },
+          {
+            "text": "\"What are my lines again? Haha, just kidding.\"",
+            "audio": "assets/audio/Hongjoo_lines_2.ogg"
+          },
+          {
+            "text": "\"What are my lines again? Hahahaha, just kidding.\"",
+            "audio": "assets/audio/Hongjoo_lines_3.ogg"
+          },
+          {
+            "text": "\"What are my lines again? Hahahahaha, just kidding.\"",
+            "audio": "assets/audio/Hongjoo_lines.ogg"
+          },
+          {
+            "text": "[yawns] \"I was having such a nice nap.\"",
+            "audio": "assets/audio/Hongjoo_nap.ogg"
+          },
+          {
+            "text": "\"Time to shake things up!\"",
+            "audio": "assets/audio/Hongjoo_shake.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Another fan, huh? I'll try to go easy on you!\"",
+            "audio": "assets/audio/Hongjoo_fan.ogg"
+          },
+          {
+            "text": "\"Don't be nervous! Stage fright is perfectly normal!\"",
+            "audio": "assets/audio/Hongjoo_nervous.ogg"
+          },
+          {
+            "text": "\"My schedule is: win this fight, have a snack later.\"",
+            "audio": "assets/audio/Hongjoo_snack.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Hong-Joo wins",
+        "lines": [
+          {
+            "text": "\"Do you want an autograph?\"",
+            "audio": "assets/audio/Hongjoo_autograph.ogg"
+          },
+          {
+            "text": "\"Don't hold a grudge, alright?\"",
+            "audio": "assets/audio/Hongjoo_alright.ogg"
+          },
+          {
+            "text": "\"That was fun! Let's do it again some time!\"",
+            "audio": "assets/audio/Hongjoo_fun.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4593,7 +6847,8 @@ const SF4_HEROES = [
         "name": "Dawn of the Dynasty",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Jet_E_RedMask.png",
-        "popular": true
+        "popular": true,
+        "lore": "Features a recolored variant of the Imperial Pearls Epic composite glaive from Shadow Fight 3 in place of her usual Fireflies model."
       },
       {
         "name": "Blooming Creek",
@@ -4801,6 +7056,141 @@ const SF4_HEROES = [
         "image": "assets/weapons/wpn_Jet_E_Prism.png",
         "popular": true
       }
+    ],
+    "age": "~24–28 yrs (Lore Est.)",
+    "familyNote": "Wasteland nomad with no known parents or lover in canon; hardened survivor outside royal courts.",
+    "relationships": [
+      {
+        "name": "Yukka",
+        "slug": "yukka",
+        "relation": "Dynasty Rebel Tie",
+        "icon": "spark",
+        "image": "assets/heroes/yukka.webp"
+      },
+      {
+        "name": "June",
+        "slug": "june",
+        "relation": "Dynasty Contrast",
+        "icon": "crown",
+        "image": "assets/heroes/june.webp"
+      }
+    ],
+    "power": {
+      "attack": 84,
+      "defense": 70,
+      "shadow": 81,
+      "maxUpgrade": "+57% Atk • +90% Def • +57% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"The children of the Wasteland don't need a warmup.\"",
+            "audio": "assets/audio/Jet_warm_up.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"My charm is proportional to the emptiness of their pockets.\"",
+            "audio": "assets/audio/Jet_charm.ogg"
+          },
+          {
+            "text": "\"They will find themselves in a mouth of a dune digger.\"",
+            "audio": "assets/audio/Jet_themselves.ogg"
+          },
+          {
+            "text": "\"Any whim for your gold and rubies.\"",
+            "audio": "assets/audio/Jet_gold.ogg"
+          },
+          {
+            "text": "\"I expect my reward to be bountiful.\"",
+            "audio": "assets/audio/Jet_reward.ogg"
+          },
+          {
+            "text": "\"Can I have their stuff if I win? Pretty please?\"",
+            "audio": "assets/audio/Jet_please.ogg"
+          },
+          {
+            "text": "\"Did someone say gold?\"",
+            "audio": "assets/audio/Jet_someone.ogg"
+          },
+          {
+            "text": "\"I'll show them the ways of the Wasteland.\"",
+            "audio": "assets/audio/Jet_ways.ogg"
+          },
+          {
+            "text": "\"No cheating? I don't want to give empty promises.\"",
+            "audio": "assets/audio/Jet_cheating.ogg"
+          },
+          {
+            "text": "\"Are there any quicksands around? Just curious.\"",
+            "audio": "assets/audio/Jet_curious.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"You'd better get lost now, cave crawler.\"",
+            "audio": "assets/audio/Jet_crawler.ogg"
+          },
+          {
+            "text": "\"You wouldn't hurt a pretty lady like me, would you?\"",
+            "audio": "assets/audio/Jet_pretty.ogg"
+          },
+          {
+            "text": "\"Empty your pockets. You don't want to get on my bad side.\"",
+            "audio": "assets/audio/Jet_bad.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Oi, what's that?... Ha-ha, got you!\"",
+            "context": "Bold Manuever ability",
+            "audio": "assets/audio/Jet_got.ogg"
+          },
+          {
+            "text": "\"Oi, what's that?... He-he, got you!\"",
+            "context": "Bold Manuever ability",
+            "audio": "assets/audio/Jet_got_2.ogg"
+          },
+          {
+            "text": "\"Ha-ha, not as tough now, are you?\"",
+            "context": "Space Distortion ability",
+            "audio": "assets/audio/Jet_not.ogg"
+          },
+          {
+            "text": "\"He-he, not as tough now, are you?\"",
+            "context": "Space Distortion ability",
+            "audio": "assets/audio/Jet_not_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Jet wins",
+        "lines": [
+          {
+            "text": "\"Crawl back to whatever cave you came from.\"",
+            "audio": "assets/audio/Jet_too_bad.ogg"
+          },
+          {
+            "text": "\"You wouldn't survive a day in the Wasteland.\"",
+            "audio": "assets/audio/Jet_survived.ogg"
+          },
+          {
+            "text": "\"Want to see a trick, called \"Where is my pouch?\"",
+            "audio": "assets/audio/Jet_pouch.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -5001,7 +7391,8 @@ const SF4_HEROES = [
         "name": "Insusceptible",
         "rarity": "Rare",
         "image": "assets/skins/Preview_art_Yukka_R_Red.png",
-        "popular": false
+        "popular": false,
+        "lore": "Embodies Yukka’s ruthless Insusceptible faction past—vowing merciless vengeance after Legion forces destroyed her homeland villages."
       },
       {
         "name": "Caravanner of Storm Valley",
@@ -5187,6 +7578,158 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Yukka_E_Wind.png",
         "popular": true
+      }
+    ],
+    "age": "~24–29 yrs (Lore Est.)",
+    "familyNote": "Parents & romantic ties unrevealed; inseparable bond with her loyal lynx companion Shade.",
+    "relationships": [
+      {
+        "name": "Lynx",
+        "slug": "lynx",
+        "relation": "Assassin Contrast",
+        "icon": "spark",
+        "image": "assets/heroes/lynx.webp"
+      },
+      {
+        "name": "Jet",
+        "slug": "jet",
+        "relation": "Borderland Ally",
+        "icon": "heart",
+        "image": "assets/heroes/jet.png"
+      }
+    ],
+    "power": {
+      "attack": 81,
+      "defense": 72,
+      "shadow": 80,
+      "maxUpgrade": "+44% Atk • +82% Def • +44% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"We will destroy the injustice of this world. By our hands... and claws!\"",
+            "audio": "assets/audio/Yukka_claws.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Sharp your claws, Shade! We're in for a good fight.\"",
+            "audio": "assets/audio/Yukka_sharp.ogg"
+          },
+          {
+            "text": "\"Sharp your claws, Shade! We are in for a good fight!\"",
+            "audio": "assets/audio/Yukka_sharp_3.ogg"
+          },
+          {
+            "text": "\"There's nothing to stop me from reaching my goal.\"",
+            "audio": "assets/audio/Yukka_goal.ogg"
+          },
+          {
+            "text": "\"Dynasty! Legion! Heralds! All of you are bounded by your past. Free yourselves!\"",
+            "audio": "assets/audio/Yukka_free.ogg"
+          },
+          {
+            "text": "\"A game, of cat and mouse.\"",
+            "audio": "assets/audio/Yukka_game.ogg"
+          },
+          {
+            "text": "\"Just the two of us.\"",
+            "audio": "assets/audio/Yukka_us_2.ogg"
+          },
+          {
+            "text": "\"We strive, and we strike. For the greater future!\"",
+            "audio": "assets/audio/Yukka_future.ogg"
+          },
+          {
+            "text": "\"We could use a good warmup!\"",
+            "audio": "assets/audio/Yukka_warm_up.ogg"
+          },
+          {
+            "text": "\"Believe, we can!\"",
+            "audio": "assets/audio/Yukka_can.ogg"
+          },
+          {
+            "text": "\"Worry not, my friends. The victory awaits us.\"",
+            "audio": "assets/audio/Yukka_victory.ogg"
+          },
+          {
+            "text": "\"Maybe we should get to know each other better.\"",
+            "audio": "assets/audio/Yukka_maybe.ogg"
+          },
+          {
+            "text": "\"Doing my best is only natural.\"",
+            "audio": "assets/audio/Yukka_natural.ogg"
+          },
+          {
+            "text": "\"I know what this little rascal is capable of.\"",
+            "audio": "assets/audio/Yukka_rascal.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Shade doesn't like you. Neither do I.\"",
+            "audio": "assets/audio/Yukka_shade.ogg"
+          },
+          {
+            "text": "\"Prove your worth, and I will treat you with respect!\"",
+            "audio": "assets/audio/Yukka_respect.ogg"
+          },
+          {
+            "text": "\"Don't worry, he doesn't bite. Or do you, Shade?\"",
+            "audio": "assets/audio/Yukka_bite.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"You are not strong enough.\"",
+            "audio": "assets/audio/Yukka_strong.ogg"
+          },
+          {
+            "text": "\"Brace yourself.\"",
+            "audio": "assets/audio/Yukka_raise.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Meet shade, isn't he a sweet little one?\"",
+            "audio": "assets/audio/Yukka_sweet.ogg"
+          },
+          {
+            "text": "\"Shade will leave nothing of you but scraps!\"",
+            "audio": "assets/audio/Yukka_scraps.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Yukka wins",
+        "lines": [
+          {
+            "text": "\"What now? Cat got your tongue?\"",
+            "audio": "assets/audio/Yukka_what.ogg"
+          },
+          {
+            "text": "\"Did I prove my point?\"",
+            "audio": "assets/audio/Yukka_prove.ogg"
+          },
+          {
+            "text": "\"What are we going to do about this, Shade?\"",
+            "audio": "assets/audio/Yukka_do_about_this.ogg"
+          }
+        ]
       }
     ]
   },
@@ -5420,7 +7963,8 @@ const SF4_HEROES = [
         "name": "Yunlin, Chang'e's Reflection",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Yunlin_L_Moon.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — Draws from the Moon Goddess Chang'e mythos with lunar reflection poses, fire/glade animations, and exclusive voice lines (\"All things come in threes. The good, the bad and everything in between.\"). First skin to introduce a Legendary victory pose (Moonlit Reverie)."
       }
     ],
     "weapons": [
@@ -5585,6 +8129,287 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Yunlin_E_Moon.png",
         "popular": true
+      }
+    ],
+    "age": "~19–24 yrs (Lore Est.)",
+    "familyNote": "Tragic Dynastian mystic tied to lunar spirits; romantic/family ties remain veiled in folklore.",
+    "relationships": [
+      {
+        "name": "June",
+        "slug": "june",
+        "relation": "Dynasty Kinship",
+        "icon": "heart",
+        "image": "assets/heroes/june.webp"
+      },
+      {
+        "name": "Monkey King",
+        "slug": "monkey-king",
+        "relation": "Mythic Folklore",
+        "icon": "spark",
+        "image": "assets/heroes/monkey-king.webp"
+      }
+    ],
+    "power": {
+      "attack": 74,
+      "defense": 73,
+      "shadow": 90,
+      "maxUpgrade": "+52% Atk • +95% Def • +52% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"The creatures of the forest are not what they seem.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Yunlin_forest.ogg"
+          },
+          {
+            "text": "\"All things come in threes. The good, the bad and everything in between.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_three.ogg"
+          },
+          {
+            "text": "\"Sometimes I wonder whether I'm still human.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_human.ogg"
+          },
+          {
+            "text": "\"Misery is always breathing down my neck.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_neck.ogg"
+          },
+          {
+            "text": "\"The moon is merciful, but also cruel.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_cruel.ogg"
+          },
+          {
+            "text": "\"Something wicked hangs in the air.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_air.ogg"
+          },
+          {
+            "text": "\"I may have forgotten how to sleep.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_sleep.ogg"
+          },
+          {
+            "text": "\"A crafty rabbit has three burrows.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_crafty.ogg"
+          },
+          {
+            "text": "\"Fear is necessary. I welcome it.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_welcome.ogg"
+          },
+          {
+            "text": "\"Tall grass always has eyes.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_grass.ogg"
+          },
+          {
+            "text": "\"This presence is haunting.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_hunting.ogg"
+          },
+          {
+            "text": "\"The trees are listening.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_trees.ogg"
+          },
+          {
+            "text": "\"The moon rises.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_rises.ogg"
+          },
+          {
+            "text": "[Hums] \"Twinkle, twinkle, little star. How I wonder what you are!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Yunlin_song.ogg"
+          },
+          {
+            "text": "\"Even a rabbit bites back when cornered.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Yunlin_cornered.ogg"
+          },
+          {
+            "text": "\"The hunter becomes prey.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Yunlin_prey.ogg"
+          },
+          {
+            "text": "\"Dance to my tune.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Yunlin_dance.ogg"
+          },
+          {
+            "text": "\"Appearances can be deceiving.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Yunlin_appearance.ogg"
+          },
+          {
+            "text": "\"Twinkle, twinkle, little star.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Yunlin_star.ogg"
+          },
+          {
+            "text": "\"Wither away.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Yunlin_away.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Yunlin, Chang'e's Reflection",
+        "lines": [
+          {
+            "text": "\"All things come in threes. The good, the bad and everything in between.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_three.ogg"
+          },
+          {
+            "text": "\"Sometimes I wonder whether I'm still human.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_human.ogg"
+          },
+          {
+            "text": "\"Misery is always breathing down my neck.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_neck.ogg"
+          },
+          {
+            "text": "\"The moon is merciful, but also cruel.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_cruel.ogg"
+          },
+          {
+            "text": "\"Something wicked hangs in the air.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_air.ogg"
+          },
+          {
+            "text": "\"I may have forgotten how to sleep.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_sleep.ogg"
+          },
+          {
+            "text": "\"A crafty rabbit has three burrows.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_crafty.ogg"
+          },
+          {
+            "text": "\"Fear is necessary. I welcome it.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_welcome.ogg"
+          },
+          {
+            "text": "\"Tall grass always has eyes.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_grass.ogg"
+          },
+          {
+            "text": "\"This presence is haunting.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_hunting.ogg"
+          },
+          {
+            "text": "\"The trees are listening.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_trees.ogg"
+          },
+          {
+            "text": "\"The moon rises.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_rises.ogg"
+          },
+          {
+            "text": "[Hums] \"Twinkle, twinkle, little star. How I wonder what you are!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Reflection_song.ogg"
+          },
+          {
+            "text": "\"Even a rabbit bites back when cornered.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_cornered.ogg"
+          },
+          {
+            "text": "\"The hunter becomes prey.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_prey.ogg"
+          },
+          {
+            "text": "\"Dance to my tune.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_dance.ogg"
+          },
+          {
+            "text": "​ \"I can see right through you.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_see.ogg"
+          },
+          {
+            "text": "\"The moon is always watching.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_watching.ogg"
+          },
+          {
+            "text": "\"Rabbit's foot won't bring you luck when I'm around.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_foot.ogg"
+          },
+          {
+            "text": "\"Cherish every moment, each one could be your last.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_last.ogg"
+          },
+          {
+            "text": "\"Jade and people, both are sharpened by bitter tools.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Reflection_tools.ogg"
+          },
+          {
+            "text": "\"Appearances can be deceiving.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_appearance.ogg"
+          },
+          {
+            "text": "\"Twinkle, twinkle, little star.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_star.ogg"
+          },
+          {
+            "text": "\"Wither away.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_away.ogg"
+          },
+          {
+            "text": "​ \"I am full of surprises.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_surprises.ogg"
+          },
+          {
+            "text": "​ \"I could be quite elusive.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_elusive.ogg"
+          },
+          {
+            "text": "\"You reap what you sow.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_sow.ogg"
+          },
+          {
+            "text": "​ \"A fall in a ditch is a gain in wit.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_fall.ogg"
+          },
+          {
+            "text": "​ \"I too can be both cruel and merciful.\"",
+            "context": "If Yunlin wins",
+            "audio": "assets/audio/Reflection_both.ogg"
+          }
+        ]
       }
     ]
   },
@@ -5776,7 +8601,8 @@ const SF4_HEROES = [
         "name": "Fearmonger Demon",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Butcher_E_Mogwai.png",
-        "popular": true
+        "popular": true,
+        "lore": "Imported into Shadow Fight 3 as the Dynasty \"Demon of Wrath\" set (with full coat and tusked mask), and referenced in Xiang Tzu’s adventure \"Feeding Demons\" where Butcher insists his blades are \"Slicers\", not cleavers."
       },
       {
         "name": "Khan of the Ashen Shores",
@@ -5956,6 +8782,178 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/wpn_Butcher_L_Gore_3.png",
         "popular": false
+      }
+    ],
+    "age": "Ageless Shadow Demon",
+    "familyNote": "Ancient Shadow Demon from Titan’s realm; no known family or lover, bound by cruelty with fellow Demons.",
+    "relationships": [
+      {
+        "name": "Widow",
+        "slug": "widow",
+        "relation": "Fellow Demon",
+        "icon": "spark",
+        "image": "assets/heroes/widow.webp"
+      },
+      {
+        "name": "Shogun",
+        "slug": "shogun",
+        "relation": "Demon Cohort",
+        "icon": "sword",
+        "image": "assets/heroes/shogun.png"
+      }
+    ],
+    "power": {
+      "attack": 91,
+      "defense": 85,
+      "shadow": 86,
+      "maxUpgrade": "+47% Atk • +65% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "[sinisterly laughs] \"What awaits you is slaughter.\"",
+            "audio": "assets/audio/Butcher_awaits.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Don't look at me!\"",
+            "audio": "assets/audio/Butcher_look_2.ogg"
+          },
+          {
+            "text": "\"Yeah, yeah.\"",
+            "audio": "assets/audio/Butcher_yea.ogg"
+          },
+          {
+            "text": "\"You asked for this.\"",
+            "audio": "assets/audio/Butcher_asked.ogg"
+          },
+          {
+            "text": "\"Uh huh.\"",
+            "audio": "assets/audio/Butcher_ha.ogg"
+          },
+          {
+            "text": "\"Disgusting!\"",
+            "audio": "assets/audio/Butcher_disgusting.ogg"
+          },
+          {
+            "text": "\"I am here to rid the world of human trash!\"",
+            "audio": "assets/audio/Butcher_trash_2.ogg"
+          },
+          {
+            "text": "\"Urgh... I'm here to rid the world of human trash.\"",
+            "audio": "assets/audio/Butcher_trash.ogg"
+          },
+          {
+            "text": "\"I'm here to rid the world of human trash.\"",
+            "audio": "assets/audio/Butcher_trash_3.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"I will break every single bone in your worthless body!\"",
+            "audio": "assets/audio/Butcher_bones.ogg"
+          },
+          {
+            "text": "\"Another lamb comes to the slaughter.\"",
+            "audio": "assets/audio/Butcher_slaughter_2.ogg"
+          },
+          {
+            "text": "\"Hahahaha! Another lamb comes to the slaughter!\"",
+            "audio": "assets/audio/Butcher_slaughter.ogg"
+          },
+          {
+            "text": "\"Ah! Another lamb comes to the slaughter.\"",
+            "audio": "assets/audio/Butcher_slaughter_3.ogg"
+          },
+          {
+            "text": "\"Mmmm... Another lamb comes to the slaughter.\"",
+            "audio": "assets/audio/Butcher_slaughter_4.ogg"
+          },
+          {
+            "text": "\"Times like these is when I feel most alive.\"",
+            "audio": "assets/audio/Butcher_alive.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"You should have ran!\"",
+            "audio": "assets/audio/Butcher_ran.ogg"
+          },
+          {
+            "text": "\"Ah, you should've ran!\"",
+            "audio": "assets/audio/Butcher_ran_2.ogg"
+          },
+          {
+            "text": "\"You deserve no forgiveness.\"",
+            "audio": "assets/audio/Butcher_forgiveness.ogg"
+          },
+          {
+            "text": "\"Ah, you deserve no forgiveness.\"",
+            "audio": "assets/audio/Butcher_forgiveness_2.ogg"
+          },
+          {
+            "text": "\"Weak!\"",
+            "audio": "assets/audio/Butcher_weak_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When entering the shadow form",
+        "lines": [
+          {
+            "text": "\"There is no escape for you!\"",
+            "audio": "assets/audio/Butcher_escape.ogg"
+          },
+          {
+            "text": "\"Any last words?\"",
+            "audio": "assets/audio/Butcher_words_2.ogg"
+          },
+          {
+            "text": "\"Are you afraid of pain?\"",
+            "audio": "assets/audio/Butcher_pain.ogg"
+          },
+          {
+            "text": "\"Was this your wish?\"",
+            "audio": "assets/audio/Butcher_wish_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Butcher wins",
+        "lines": [
+          {
+            "text": "\"You can almost taste the misery!\"",
+            "audio": "assets/audio/Butcher_misery.ogg"
+          },
+          {
+            "text": "[laughs] \"Hahaha. You can almost taste the misery.\"",
+            "audio": "assets/audio/Butcher_misery_3.ogg"
+          },
+          {
+            "text": "\"No one will remember you.\"",
+            "audio": "assets/audio/Butcher_remember.ogg"
+          },
+          {
+            "text": "\"And no one will remember you.\"",
+            "audio": "assets/audio/Butcher_remember_3.ogg"
+          },
+          {
+            "text": "\"Want more?\"",
+            "audio": "assets/audio/Butcher_more.ogg"
+          }
+        ]
       }
     ]
   },
@@ -6326,6 +9324,177 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Emperor_E_Stone_Gloves.png",
         "popular": true
       }
+    ],
+    "age": "~46–52 yrs (Lore Est.)",
+    "familyNote": "Father of Princess June; former wife (Empress) lost in the tragic Night of the Scourge. Cursed with the Shadow Beast.",
+    "relationships": [
+      {
+        "name": "June",
+        "slug": "june",
+        "relation": "Beloved Daughter",
+        "icon": "heart",
+        "image": "assets/heroes/june.webp"
+      },
+      {
+        "name": "Shadow Mind",
+        "slug": null,
+        "relation": "Shadow Curse",
+        "icon": "sword",
+        "image": "assets/shadow-mind.webp"
+      }
+    ],
+    "power": {
+      "attack": 86,
+      "defense": 82,
+      "shadow": 90,
+      "maxUpgrade": "+42% Atk • +70% Def • +42% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Emperor",
+        "lines": [
+          {
+            "text": "\"I have a terrible secret. You will see soon enough.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Emperor_secret.ogg"
+          },
+          {
+            "text": "\"For the Dynasty!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_dynasty.ogg"
+          },
+          {
+            "text": "\"I might have no empire, but I'm still the Emperor.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_empire.ogg"
+          },
+          {
+            "text": "\"I've failed so many people, I will fail no one today!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_fail.ogg"
+          },
+          {
+            "text": "\"Hope the Beast won't wake up today.\" [Laughs]",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_hope.ogg"
+          },
+          {
+            "text": "\"Any fight can be won, if your strategy is well thought out.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_strategy.ogg"
+          },
+          {
+            "text": "\"In spite of everything, I will always fight for the Dynasty.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_everything.ogg"
+          },
+          {
+            "text": "\"My curse can be a strong weapon when needed.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_curse.ogg"
+          },
+          {
+            "text": "\"It is time to EAT.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_time.ogg"
+          },
+          {
+            "text": "\"My experience and skills are unrivalled.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Emperor_experience.ogg"
+          },
+          {
+            "text": "\"I have two sides. Let us pray that you only see one of them.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_two_side.ogg"
+          },
+          {
+            "text": "\"Run away! You don't want..to face..MEE!..\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_face_me.ogg"
+          },
+          {
+            "text": "\"I have lost everything. You will know how it feels soon enough.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_lost_everything.ogg"
+          },
+          {
+            "text": "\"You cannot defeat the Emperor. Naïve fool.\"",
+            "context": "If Emperor wins",
+            "audio": "assets/audio/Emperor_defeat.ogg"
+          },
+          {
+            "text": "[chuckles] \"Expected to face a weak old man, didn't you?\" [Laughs]",
+            "context": "If Emperor wins",
+            "audio": "assets/audio/Emperor_old_man.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Shadow Beast",
+        "lines": [
+          {
+            "text": "\"The Emperor was just a warm up.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_warm_up.ogg"
+          },
+          {
+            "text": "\"My name cannot be uttered in tongues of men.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_my_name.ogg"
+          },
+          {
+            "text": "\"I will eat you alive.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_alive.ogg"
+          },
+          {
+            "text": "\"I know you picked me, not this old useless fool.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Emperor_useless.ogg"
+          },
+          {
+            "text": "\"Time.. to.. FEAST!\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Emperor_time_to_feast.ogg"
+          },
+          {
+            "text": "\"You.. are.. DOOMED!\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Emperor_doomed.ogg"
+          },
+          {
+            "text": "\"My teeth await your flesh.\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Emperor_flesh.ogg"
+          },
+          {
+            "text": "\"'''I'll wipe out all your petty kind.'''\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Emperor_kind.ogg"
+          },
+          {
+            "text": "\"Succumb to darkness, little fool!\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Emperor_little.ogg"
+          },
+          {
+            "text": "\"Shadow feast for the Shadow Beast.\"",
+            "context": "If Shadow Beast wins",
+            "audio": "assets/audio/Emperor_feast.ogg"
+          },
+          {
+            "text": "\"Kneel before the true Emperor.\"",
+            "context": "If Shadow Beast wins",
+            "audio": "assets/audio/Emperor_kneel.ogg"
+          },
+          {
+            "text": "\"Observe my excellence, worthless critter.\"",
+            "context": "If Shadow Beast wins",
+            "audio": "assets/audio/Emperor_excellence.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -6502,7 +9671,8 @@ const SF4_HEROES = [
         "name": "Three Styles Master",
         "rarity": "Common",
         "image": "assets/skins/Preview_art_Xiang_Tzu_base.png",
-        "popular": false
+        "popular": false,
+        "lore": "Represents Xiang Tzu’s iconic form from Shadow Fight 3’s \"Triple Style Fighter\" quest—fusing Legion, Dynasty, and Heralds mastery into one combatant."
       },
       {
         "name": "Emerald Brawler",
@@ -6691,6 +9861,145 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Xiang_Tzu_E_Stolen.png",
         "popular": true
+      }
+    ],
+    "age": "~22–26 yrs (Lore Est.)",
+    "familyNote": "Former dojo student in SF3; parents & spouse unrevealed, fueled by hot-headed rivalry.",
+    "relationships": [
+      {
+        "name": "Ironclad",
+        "slug": "ironclad",
+        "relation": "Pit Rival",
+        "icon": "sword",
+        "image": "assets/heroes/ironclad.webp"
+      },
+      {
+        "name": "Ling",
+        "slug": "ling",
+        "relation": "Dojo History",
+        "icon": "spark",
+        "image": "assets/heroes/ling.png"
+      }
+    ],
+    "power": {
+      "attack": 89,
+      "defense": 78,
+      "shadow": 84,
+      "maxUpgrade": "+47% Atk • +65% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Xiang Tzu, a.k.a Mad Master, a.k.a The Immortal, e-uhhhhh.. Yeah!\"",
+            "audio": "assets/audio/Xiang_aka.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Let's do this!\"",
+            "audio": "assets/audio/Xiang_do_this.ogg"
+          },
+          {
+            "text": "\"They will know my name!\"",
+            "audio": "assets/audio/Xiang_name.ogg"
+          },
+          {
+            "text": "\"Who's next?\"",
+            "audio": "assets/audio/Xiang_next.ogg"
+          },
+          {
+            "text": "\"I never lose.\"",
+            "audio": "assets/audio/Xiang_lose.ogg"
+          },
+          {
+            "text": "\"What did you say to me?!\"",
+            "audio": "assets/audio/Xiang_say.ogg"
+          },
+          {
+            "text": "\"Okay, I'm ready!\"",
+            "audio": "assets/audio/Xiang_ready.ogg"
+          },
+          {
+            "text": "\"Master of the three styles is here!\"",
+            "audio": "assets/audio/Xiang_master.ogg"
+          },
+          {
+            "text": "\"They can't stop me!\"",
+            "audio": "assets/audio/Xiang_stop.ogg"
+          },
+          {
+            "text": "\"Time to flex those muscles!\"",
+            "audio": "assets/audio/Xiang_flex.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Time for my secret technique. Well, techniques!\"",
+            "audio": "assets/audio/Xiang_secret.ogg"
+          },
+          {
+            "text": "\"I've got more skills, more weapons, more muscles, let's go!\"",
+            "audio": "assets/audio/Xiang_skills.ogg"
+          },
+          {
+            "text": "\"I've sacrificed more than you've ever earned.\"",
+            "audio": "assets/audio/Xiang_sacrificed.ogg"
+          },
+          {
+            "text": "\"I'm not dumb, just.. motivated.\"",
+            "audio": "assets/audio/Xiang_motivated.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When entering the Rampage",
+        "lines": [
+          {
+            "text": "\"I.. AM.. A.. GOD!\"",
+            "audio": "assets/audio/Xiang_god.ogg"
+          },
+          {
+            "text": "\"Peak physical form.\"",
+            "audio": "assets/audio/Xiang_peak.ogg"
+          },
+          {
+            "text": "\"Who will beat your ass? - Me.\"",
+            "audio": "assets/audio/Xiang_me.ogg"
+          },
+          {
+            "text": "\"Who will beat your ass? [chuckles] - Me.\"",
+            "audio": "assets/audio/Xiang_me_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Xiang Tzu wins",
+        "lines": [
+          {
+            "text": "\"And that's why I'm the crowd's favorite.\"",
+            "audio": "assets/audio/Xiang_favorite.ogg"
+          },
+          {
+            "text": "\"I never lose. Matter of principle.\"",
+            "audio": "assets/audio/Xiang_principle.ogg"
+          },
+          {
+            "text": "\"My workouts are harder than this!\"",
+            "audio": "assets/audio/Xiang_harder.ogg"
+          },
+          {
+            "text": "\"Xiang Tzu: 1. Losers: 0.\"",
+            "audio": "assets/audio/Xiang_losers.ogg"
+          }
+        ]
       }
     ]
   },
@@ -6882,7 +10191,8 @@ const SF4_HEROES = [
         "name": "Witch of Grievous Tears",
         "rarity": "Rare",
         "image": "assets/skins/Preview_art_Widow_R_Seer.png",
-        "popular": false
+        "popular": false,
+        "lore": "References Widow’s Shadow Fight 3 identity as the revered leader of the Sanguine Cult, known among her followers as the \"Nameless One\"."
       },
       {
         "name": "Bonewinged Banshee",
@@ -6999,6 +10309,170 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Widow_E_Bonemoth.png",
         "popular": true
+      }
+    ],
+    "age": "Ageless Shadow Demon",
+    "familyNote": "Demon of Temptation; manipulates suitors & targets (such as the Prince of Ivory City in SF2) with forbidden romance and silk illusions.",
+    "relationships": [
+      {
+        "name": "Lynx",
+        "slug": "lynx",
+        "relation": "Shadow Demon Ally",
+        "icon": "heart",
+        "image": "assets/heroes/lynx.webp"
+      },
+      {
+        "name": "Shogun",
+        "slug": "shogun",
+        "relation": "Ivory City Scheme",
+        "icon": "spark",
+        "image": "assets/heroes/shogun.png"
+      }
+    ],
+    "power": {
+      "attack": 88,
+      "defense": 72,
+      "shadow": 92,
+      "maxUpgrade": "+42% Atk • +65% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I will grace this world with unparalleled beauty.\"",
+            "audio": "assets/audio/Widow_grace.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Back so soon? Oh, darling, you can't spend a minute without my attention.\"",
+            "audio": "assets/audio/Widow_soon.ogg"
+          },
+          {
+            "text": "\"I tell no lies.\" [Laughs]",
+            "audio": "assets/audio/Widow_lies.ogg"
+          },
+          {
+            "text": "\"Forever is only as long as it takes for us to tire of it.\"",
+            "audio": "assets/audio/Widow_forever.ogg"
+          },
+          {
+            "text": "\"Ah..So needy.\"",
+            "audio": "assets/audio/Widow_needy.ogg"
+          },
+          {
+            "text": "\"So needy.\" [Laughs]",
+            "audio": "assets/audio/Widow_needy_2.ogg"
+          },
+          {
+            "text": "\"How have you been, sweetheart?\"",
+            "audio": "assets/audio/Widow_sweet_heart.ogg"
+          },
+          {
+            "text": "\"I am yet to find someone able to resist me.\"",
+            "audio": "assets/audio/Widow_resist.ogg"
+          },
+          {
+            "text": "\"You will be pleasantly surprised.\"",
+            "audio": "assets/audio/Widow_surprised.ogg"
+          },
+          {
+            "text": "\"Let's spin together in a decadent dance.\"",
+            "audio": "assets/audio/Widow_dance.ogg"
+          },
+          {
+            "text": "\"Agony is such a small price to pay for gift of Eternity.\"",
+            "audio": "assets/audio/Widow_eternity.ogg"
+          },
+          {
+            "text": "\"I can introduce you to a unique way of expressing love.\"",
+            "audio": "assets/audio/Widow_unique.ogg"
+          },
+          {
+            "text": "\"Demons? Don't be silly, they only exist in fairy tales.\"",
+            "audio": "assets/audio/Widow_demons.ogg"
+          },
+          {
+            "text": "\"Who cares about righteousness if you have to betray your nature?\"",
+            "audio": "assets/audio/Widow_betray.ogg"
+          },
+          {
+            "text": "\"Be careful of what you wish for.\"",
+            "audio": "assets/audio/Widow_wish.ogg"
+          },
+          {
+            "text": "\"Those intoxicated with desire and ambition are most susceptible to my charms.\"",
+            "audio": "assets/audio/Widow_charms.ogg"
+          },
+          {
+            "text": "\"Let's dream until we fade away.\"",
+            "audio": "assets/audio/Widow_fade.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "[laughs] \"I prey on desperate and ambitious.\"",
+            "audio": "assets/audio/Widow_prey.ogg"
+          },
+          {
+            "text": "\"Humor me.\"",
+            "audio": "assets/audio/Widow_humor.ogg"
+          },
+          {
+            "text": "\"You can trust me with your secrets.\"",
+            "audio": "assets/audio/Widow_secrets.ogg"
+          },
+          {
+            "text": "\"You can trust me with your secrets.\" [Laughs]",
+            "audio": "assets/audio/Widow_secrets_2.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"You will be swearing your love to me.\"",
+            "audio": "assets/audio/Widow_love.ogg"
+          },
+          {
+            "text": "\"I am only one of Death's many messengers.\"",
+            "audio": "assets/audio/Widow_messenger.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Show me the shade of your blood.\"",
+            "audio": "assets/audio/Widow_blood.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Widow wins",
+        "lines": [
+          {
+            "text": "\"Good dogs should lay down when told to.\"",
+            "audio": "assets/audio/Widow_dogs.ogg"
+          },
+          {
+            "text": "\"I deserve no less, but... so much more than this.\"",
+            "audio": "assets/audio/Widow_more.ogg"
+          },
+          {
+            "text": "[Laughs] \"I admire the effort\"",
+            "audio": "assets/audio/Widow_effort.ogg"
+          }
+        ]
       }
     ]
   },
@@ -7181,25 +10655,29 @@ const SF4_HEROES = [
         "name": "Sun Wukong",
         "rarity": "Common",
         "image": "assets/skins/Preview_art_Monkey_King_base.png",
-        "popular": false
+        "popular": false,
+        "lore": "Based directly on the mythological Monkey King, Sun Wukong, from the Chinese classic Journey to the West."
       },
       {
         "name": "Sanzang's Disciple",
         "rarity": "Rare",
         "image": "assets/skins/Preview_art_Monkey_King_R_base_Rec_Blaze.png",
-        "popular": false
+        "popular": false,
+        "lore": "References Tang Sanzang (Tripitaka), the Buddhist monk whom the Monkey King swore to protect on the pilgrimage to fetch sacred scriptures."
       },
       {
         "name": "The Great Sage",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Monkey_King_E_Stranger.png",
-        "popular": true
+        "popular": true,
+        "lore": "References Wukong’s rebellious self-proclaimed title \"Great Sage, Heaven's Equal\" after defying the Celestial Court's lowly Keeper of Horses post."
       },
       {
         "name": "Singing Grove Keeper",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Monkey_King_E_Sylvan.png",
-        "popular": false
+        "popular": false,
+        "lore": "References when the Jade Emperor appointed the Monkey King to guard the Heavenly Peach Garden to keep him occupied and out of trouble."
       },
       {
         "name": "Master of Transformation",
@@ -7235,7 +10713,8 @@ const SF4_HEROES = [
         "name": "Monkey King, the Crystal's Voice",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Monkey_King_L_Crystal.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — Transforms Wukong into a crystalline celestial sage with crystal-clone animations and exclusive voice lines (\"Remember. If I lose, it is only because I wanted to.\")."
       }
     ],
     "weapons": [
@@ -7400,6 +10879,282 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Monkey_King_E_Crystal.png",
         "popular": true
+      }
+    ],
+    "age": "Immortal Mythic Legend",
+    "familyNote": "Immortal sage Sun Wukong; no mortal parents or spouse, treats the tournament as divine sport.",
+    "relationships": [
+      {
+        "name": "Emperor",
+        "slug": "emperor",
+        "relation": "Dynasty Legend",
+        "icon": "crown",
+        "image": "assets/heroes/emperor.webp"
+      },
+      {
+        "name": "Yunlin",
+        "slug": "yunlin",
+        "relation": "Mythic Foil",
+        "icon": "spark",
+        "image": "assets/heroes/yunlin.webp"
+      }
+    ],
+    "power": {
+      "attack": 85,
+      "defense": 80,
+      "shadow": 87,
+      "maxUpgrade": "+35% Atk • +60% Def • +35% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"Nice to meet you, king. I'm King!\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Wukong_I_27m_king.ogg"
+          },
+          {
+            "text": "\"Remember. If I lose, it is only because I wanted to.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_lose.ogg"
+          },
+          {
+            "text": "\"Booooring.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_boring.ogg"
+          },
+          {
+            "text": "\"Now watch and learn how Great Me does it!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_great_me.ogg"
+          },
+          {
+            "text": "\"I possess a power so great all they could do is stare in awe.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_power.ogg"
+          },
+          {
+            "text": "[giggles] \"Everyone has to pay the price for their mistakes. I sure did pay for mine.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_price.ogg"
+          },
+          {
+            "text": "\"I hope this has nothing to do with mountains and the mantras.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_mountains.ogg"
+          },
+          {
+            "text": "\"On the third day of them fighting me, I can give them the hint - I can't be defeated!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_hint.ogg"
+          },
+          {
+            "text": "\"Hopefully, this place can relieve my millennia-long boredom.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_relief.ogg"
+          },
+          {
+            "text": "\"I'm simply the best!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_best.ogg"
+          },
+          {
+            "text": "\"Sure! Anything to make this day a little more exciting?\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_exciting.ogg"
+          },
+          {
+            "text": "\"Don't worry, I am very persistent!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_Don_27t_worry.ogg"
+          },
+          {
+            "text": "\"Oh, please! You've spent centuries under a rock!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_rag.ogg"
+          },
+          {
+            "text": "\"Hey, be grateful! You're lucky I'm in a good mood.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_mood.ogg"
+          },
+          {
+            "text": "[sighs] \"It feels good to be me.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Wukong_feels.ogg"
+          },
+          {
+            "text": "\"I doubt a devoted lifetime of painstaking training would be enough to beat me.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Wukong_doubt.ogg"
+          },
+          {
+            "text": "\"I've lived through millennia. Do you really think you could surprise me?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Wukong_surprise.ogg"
+          },
+          {
+            "text": "\"They call me a thousand names, but you can simply call me... King.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Wukong_thousand.ogg"
+          },
+          {
+            "text": "\"There is no shame in being defeated by the King himself.\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Wukong_shame.ogg"
+          },
+          {
+            "text": "\"Bow... before the King. That's fine if you don't, I must have broken some of your bones anyway.\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Wukong_bones.ogg"
+          },
+          {
+            "text": "\"Hahahaha! You didn't stand a chance!\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Wukong_chance.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Monkey King, the Crystal's Voice",
+        "lines": [
+          {
+            "text": "\"Remember. If I lose, it is only because I wanted to.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_lose.ogg"
+          },
+          {
+            "text": "\"Booooring.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_boring.ogg"
+          },
+          {
+            "text": "\"Now watch and learn how Great Me does it!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_great_me.ogg"
+          },
+          {
+            "text": "\"I possess a power so great all they could do is stare in awe.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_power.ogg"
+          },
+          {
+            "text": "[giggles] \"Everyone has to pay the price for their mistakes. I sure did pay for mine.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_price.ogg"
+          },
+          {
+            "text": "\"I hope this has nothing to do with mountains and the mantras.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_mountains.ogg"
+          },
+          {
+            "text": "\"On the third day of them fighting me, I can give them the hint - I can't be defeated!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_hint.ogg"
+          },
+          {
+            "text": "\"Hopefully, this place can relieve my millennia-long boredom.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_relief.ogg"
+          },
+          {
+            "text": "\"I'm simply the best!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_best.ogg"
+          },
+          {
+            "text": "\"Sure! Anything to make this day a little more exciting?\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_exciting.ogg"
+          },
+          {
+            "text": "\"Hey, be grateful! You're lucky I'm in a good mood.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_mood.ogg"
+          },
+          {
+            "text": "[sighs] \"It feels good to be me.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Crystal_feels.ogg"
+          },
+          {
+            "text": "\"I doubt a devoted lifetime of painstaking training would be enough to beat me.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_doubt.ogg"
+          },
+          {
+            "text": "\"I've lived through millennia. Do you really think you could surprise me?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_surprise.ogg"
+          },
+          {
+            "text": "\"They call me a thousand names, but you can simply call me... King.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_thousand.ogg"
+          },
+          {
+            "text": "\"The Great Me deigned to condescend to you. You feel reverent, right?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_right.ogg"
+          },
+          {
+            "text": "\"Look at you. All tough and intimidating. But is it enough against the Great Me?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_against.ogg"
+          },
+          {
+            "text": "\"An immortal creature, for example ME, cannot be bothered by someone like YOU.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Crystal_immortal.ogg"
+          },
+          {
+            "text": "\"What a scary foe!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Crystal_scary.ogg"
+          },
+          {
+            "text": "\"Oh, I'm trembling.\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Crystal_trembling.ogg"
+          },
+          {
+            "text": "\"Hmph, Look at you!\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Crystal_look.ogg"
+          },
+          {
+            "text": "\"It feels good to be me.\"",
+            "context": "When using the jingu technique",
+            "audio": "assets/audio/Crystal_feels_2.ogg"
+          },
+          {
+            "text": "\"Wanna try to hold my staff?\"",
+            "context": "When using the jingu technique",
+            "audio": "assets/audio/Crystal_staff.ogg"
+          },
+          {
+            "text": "\"There is no shame in being defeated by the King himself.\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Crystal_shame.ogg"
+          },
+          {
+            "text": "\"Bow... before the King. That's fine if you don't, I must have broken some of your bones anyway.\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Crystal_bones.ogg"
+          },
+          {
+            "text": "\"Hahahaha! You didn't stand a chance!\"",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Crystal_chance.ogg"
+          },
+          {
+            "text": "Have you learned your lesson?",
+            "context": "If Monkey King wins",
+            "audio": "assets/audio/Crystal_lesson.ogg"
+          }
+        ]
       }
     ]
   },
@@ -7635,6 +11390,152 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_June_E_Default.png",
         "popular": true
       }
+    ],
+    "age": "~20–23 yrs (Lore Est.)",
+    "familyNote": "Crown Princess of the Dynasty. Father: Emperor; Mother: Late Empress (Night of the Scourge). Deep companionship with Marcus & Itu.",
+    "relationships": [
+      {
+        "name": "Emperor",
+        "slug": "emperor",
+        "relation": "Father",
+        "icon": "heart",
+        "image": "assets/heroes/emperor.webp"
+      },
+      {
+        "name": "Marcus",
+        "slug": "marcus",
+        "relation": "SF3 Companion",
+        "icon": "heart",
+        "image": "assets/heroes/marcus.webp"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "SF3 Companion",
+        "icon": "spark",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 86,
+      "defense": 74,
+      "shadow": 91,
+      "maxUpgrade": "+35% Atk • +55% Def • +35% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"We will rebuild this broken world, whatever it takes, no matter the cost!\"",
+            "audio": "assets/audio/June_world.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Pale stars are whispering again!\"",
+            "audio": "assets/audio/June_star.ogg"
+          },
+          {
+            "text": "[groans] \"I hate paperwork.\"",
+            "audio": "assets/audio/June_paper.ogg"
+          },
+          {
+            "text": "\"I miss the old Marcus. He would know what to do.\"",
+            "audio": "assets/audio/June_marcus.ogg"
+          },
+          {
+            "text": "\"Knowing the nature of balance is essential.\"",
+            "audio": "assets/audio/June_nature.ogg"
+          },
+          {
+            "text": "\"I'd rather read a book... But here we are!\"",
+            "audio": "assets/audio/June_book.ogg"
+          },
+          {
+            "text": "\"I wonder what Itu has been up to.\"",
+            "audio": "assets/audio/June_itu.ogg"
+          },
+          {
+            "text": "\"The purpose of the blade is to cut.\"",
+            "audio": "assets/audio/June_purpose.ogg"
+          },
+          {
+            "text": "[sighs] \"What I would give for a soft bed and a hot bath?\"",
+            "audio": "assets/audio/June_bath.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"This power may look like a blessing, it's a curse, believe me.\"",
+            "audio": "assets/audio/June_curse.ogg"
+          },
+          {
+            "text": "[sighs] \"This power may look like a blessing, it's a curse, believe me.\"",
+            "audio": "assets/audio/June_curse_3.ogg"
+          },
+          {
+            "text": "\"This power may look like a blessing, but it's a curse, believe me.\"",
+            "audio": "assets/audio/June_curse_2.ogg"
+          },
+          {
+            "text": "\"We have to fight, but that doesn't make you my enemy.\"",
+            "audio": "assets/audio/June_enemy.ogg"
+          },
+          {
+            "text": "\"I might be a princess, but don't expect royal treatment.\"",
+            "audio": "assets/audio/June_princess.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the unique ability",
+        "lines": [
+          {
+            "text": "\"I've seen what is beyond the Veil. You never will!\"",
+            "audio": "assets/audio/June_seen.ogg"
+          },
+          {
+            "text": "\"I know the absolute darkness. I've seen it myself.\"",
+            "audio": "assets/audio/June_myself.ogg"
+          },
+          {
+            "text": "\"Is your soul strong enough to withstand this power?\"",
+            "audio": "assets/audio/June_power.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If June wins",
+        "lines": [
+          {
+            "text": "\"I'm sorry friend...\"",
+            "context": "Control form",
+            "audio": "assets/audio/June_sorry.ogg"
+          },
+          {
+            "text": "\"I've learned from the best teachers and the worst situations.\"",
+            "context": "Control form",
+            "audio": "assets/audio/June_learned.ogg"
+          },
+          {
+            "text": "[chuckles] \"I've learned from the best teachers and the worst situations.\"",
+            "context": "Control form",
+            "audio": "assets/audio/June_learned_3.ogg"
+          },
+          {
+            "text": "\"Don't worry. Your sacrifice won't be in vain.\"",
+            "context": "Control form",
+            "audio": "assets/audio/June_worry.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -7813,13 +11714,15 @@ const SF4_HEROES = [
         "name": "Field Specialist",
         "rarity": "Rare",
         "image": "assets/skins/Preview_art_Feldsher_R_Rusty.png",
-        "popular": false
+        "popular": false,
+        "lore": "Equipped with a recolored Shadow Piercer naginata model mirroring his Field Specialist appearance in Shadow Fight 3."
       },
       {
         "name": "Guide of the Darklands",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Feldsher_E_Plague_Rec_Vampire.png",
-        "popular": false
+        "popular": false,
+        "lore": "Features a beaked helm inspired by 17th-century European plague doctor masks."
       },
       {
         "name": "Restrainer of Depths",
@@ -7837,7 +11740,8 @@ const SF4_HEROES = [
         "name": "Harbinger of Grief",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Feldsher_E_Plague.png",
-        "popular": true
+        "popular": true,
+        "lore": "Shares the eerie beaked plague-doctor helm motif alongside Guide of the Darklands."
       },
       {
         "name": "Magma Driller",
@@ -8002,6 +11906,117 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Feldsher_E_Diver.png",
         "popular": true
+      }
+    ],
+    "age": "~30–36 yrs (Lore Est.)",
+    "familyNote": "Dedicated Herald Feldsher; family & lover unrevealed in canon, sworn to contain shadow anomalies.",
+    "relationships": [
+      {
+        "name": "Shang",
+        "slug": "shang",
+        "relation": "Anti-Shadow Target",
+        "icon": "sword",
+        "image": "assets/heroes/shang.webp"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Herald Chancellor",
+        "icon": "crown",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 80,
+      "defense": 79,
+      "shadow": 85,
+      "maxUpgrade": "+67% Atk • +110% Def • +67% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Greetings, and, good luck.\"",
+            "audio": "assets/audio/Azuma_goodluck.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"I love my job!\"",
+            "audio": "assets/audio/Azuma_job.ogg"
+          },
+          {
+            "text": "\"I need a vacation...\"",
+            "audio": "assets/audio/Azuma_vacation.ogg"
+          },
+          {
+            "text": "\"You are getting crazy buddy.\"",
+            "audio": "assets/audio/Azuma_Crazy.ogg"
+          },
+          {
+            "text": "\"Efficiency is my second name!\"",
+            "audio": "assets/audio/Azuma_efficiency.ogg"
+          },
+          {
+            "text": "\"Well, somebody has to do this.\"",
+            "audio": "assets/audio/Azuma_somebody.ogg"
+          },
+          {
+            "text": "\"I must do this!\"",
+            "audio": "assets/audio/Azuma_must.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Precision and efficiency - the Heralds way!\"",
+            "audio": "assets/audio/Azuma_heralds.ogg"
+          },
+          {
+            "text": "\"Senior Feldsher Azuma, at your service.\"",
+            "audio": "assets/audio/Azuma_service.ogg"
+          },
+          {
+            "text": "\"You must be contained.\"",
+            "audio": "assets/audio/Azuma_content.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the unique ability",
+        "lines": [
+          {
+            "text": "\"Gotchu!\"",
+            "audio": "assets/audio/Azuma_got.ogg"
+          },
+          {
+            "text": "\"Time out buddy!\"",
+            "audio": "assets/audio/Azuma_time.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Azuma wins",
+        "lines": [
+          {
+            "text": "\"All according to protocol.\"",
+            "audio": "assets/audio/Azuma_protocol.ogg"
+          },
+          {
+            "text": "\"It shouldn't have come to this...\"",
+            "audio": "assets/audio/Azuma_come.ogg"
+          },
+          {
+            "text": "\"The task is done.\"",
+            "audio": "assets/audio/Azuma_task.ogg"
+          }
+        ]
       }
     ]
   },
@@ -8407,6 +12422,161 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Fireguard_E_Bones.png",
         "popular": true
       }
+    ],
+    "age": "Ageless Automaton",
+    "familyNote": "Engineered Shadow Bot with no biological parents or spouse; built by Herald scientists.",
+    "relationships": [
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Herald Leadership",
+        "icon": "crown",
+        "image": "assets/heroes/itu.webp"
+      },
+      {
+        "name": "Azuma",
+        "slug": "azuma",
+        "relation": "Herald Unit",
+        "icon": "spark",
+        "image": "assets/heroes/azuma.png"
+      }
+    ],
+    "power": {
+      "attack": 83,
+      "defense": 76,
+      "shadow": 89,
+      "maxUpgrade": "+62% Atk • +100% Def • +62% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Giving me consciousness... What a great mistake!\"",
+            "audio": "assets/audio/Fireguard_mistake.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Peace is brought only by flames of chaos.\"",
+            "audio": "assets/audio/Fireguard_peace.ogg"
+          },
+          {
+            "text": "\"Chaos is inherent in all compounded things.\"",
+            "audio": "assets/audio/Fireguard_chaos.ogg"
+          },
+          {
+            "text": "\"The darkness is always whispering grim things to us.\"",
+            "audio": "assets/audio/Fireguard_darkness.ogg"
+          },
+          {
+            "text": "\"The flame I bring... is not even close to the heat of inferno inside of me.\"",
+            "audio": "assets/audio/Fireguard_inferno.ogg"
+          },
+          {
+            "text": "\"To install terror into them... Oh Okada, I can do that without trying.\"",
+            "audio": "assets/audio/Fireguard_I_can_do.ogg"
+          },
+          {
+            "text": "\"Thoughts are the shadows of our feelings. Always darker, emptier and simpler.\"",
+            "audio": "assets/audio/Fireguard_simpler.ogg"
+          },
+          {
+            "text": "\"I just want to set the world on fire.\"",
+            "audio": "assets/audio/Fireguard_on_fire.ogg"
+          },
+          {
+            "text": "[sings] \"I... just want to set the woooorld... on fire... ta, ta ta, ta ta.\"",
+            "audio": "assets/audio/Fireguard_fire.ogg"
+          },
+          {
+            "text": "\"Fire walks with me.\"",
+            "audio": "assets/audio/Fireguard_walks.ogg"
+          },
+          {
+            "text": "\"Ashes to ashes.\"",
+            "audio": "assets/audio/Fireguard_ashes.ogg"
+          },
+          {
+            "text": "\"Is this what you wanted, Okada?\"",
+            "audio": "assets/audio/Fireguard_okada.ogg"
+          },
+          {
+            "text": "\"Nightmare is a concept unknown to me.\"",
+            "audio": "assets/audio/Fireguard_nightmare.ogg"
+          },
+          {
+            "text": "\"Perhaps, even infinity can be finite.\"",
+            "audio": "assets/audio/Fireguard_infinity.ogg"
+          },
+          {
+            "text": "\"You cannot lose what you do not have.\"",
+            "audio": "assets/audio/Fireguard_you_can_not.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"I am the embodiment of your worst nightmares.\"",
+            "audio": "assets/audio/Fireguard_nightmares.ogg"
+          },
+          {
+            "text": "\"Do not cling to your life, and you will have nothing to lose.\"",
+            "audio": "assets/audio/Fireguard_lose.ogg"
+          },
+          {
+            "text": "\"Your life expectancy significantly dropped just now.\"",
+            "audio": "assets/audio/Fireguard_dropped.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"You had so many choices, and you chose to be my enemy.\"",
+            "audio": "assets/audio/Fireguard_my_enemy.ogg"
+          },
+          {
+            "text": "\"Your weakened form evokes something inside of me.\"",
+            "audio": "assets/audio/Fireguard_weak.ogg"
+          },
+          {
+            "text": "\"Your pain is of unknown beauty to me.\"",
+            "audio": "assets/audio/Fireguard_beauty.ogg"
+          },
+          {
+            "text": "\"Be at peace.\"",
+            "audio": "assets/audio/Fireguard_be_at_peace.ogg"
+          },
+          {
+            "text": "\"BURN!\"",
+            "audio": "assets/audio/Fireguard_burn.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Fireguard wins",
+        "lines": [
+          {
+            "text": "\"And now, you are just a burning memory.\"",
+            "audio": "assets/audio/Fireguard_memory.ogg"
+          },
+          {
+            "text": "\"It is not cruelty. It is a methodical calculation.\"",
+            "audio": "assets/audio/Fireguard_calculation.ogg"
+          },
+          {
+            "text": "\"So frail, so easy, to destroy.\"",
+            "audio": "assets/audio/Fireguard_destroy.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -8763,6 +12933,191 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Viper_E_Chargeboom.png",
         "popular": true
       }
+    ],
+    "age": "~28–34 yrs (Lore Est.)",
+    "familyNote": "Black-market Herald weapons dealer; family & romance hidden behind secret deals.",
+    "relationships": [
+      {
+        "name": "Lord Gideon",
+        "slug": "lord-gideon",
+        "relation": "Underworld Trade",
+        "icon": "spark",
+        "image": "assets/heroes/lord-gideon.png"
+      },
+      {
+        "name": "Ling",
+        "slug": "ling",
+        "relation": "Weapons Contrast",
+        "icon": "sword",
+        "image": "assets/heroes/ling.png"
+      }
+    ],
+    "power": {
+      "attack": 82,
+      "defense": 75,
+      "shadow": 84,
+      "maxUpgrade": "+52% Atk • +90% Def • +52% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Your equipment needs some upgrades. Luckily, I know just the place!\"",
+            "audio": "assets/audio/Cobra_equipment.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"I'd rather die than live broke.\"",
+            "audio": "assets/audio/Cobra_die.ogg"
+          },
+          {
+            "text": "\"And so my business campaign begins.\"",
+            "audio": "assets/audio/Cobra_campaign.ogg"
+          },
+          {
+            "text": "\"Cobra on the line.\"",
+            "audio": "assets/audio/Cobra_line.ogg"
+          },
+          {
+            "text": "\"Ugh! I don't get paid enough for this!\"",
+            "audio": "assets/audio/Cobra_paid.ogg"
+          },
+          {
+            "text": "\"Time is money.\"",
+            "audio": "assets/audio/Cobra_time.ogg"
+          },
+          {
+            "text": "\"And you look just like me.\"",
+            "audio": "assets/audio/Cobra_just_like_me.ogg"
+          },
+          {
+            "text": "\"Ah! Don't worry. I am immune.\"",
+            "audio": "assets/audio/Cobra_don_27t_worry.ogg"
+          },
+          {
+            "text": "\"OKAY! Just let me finish my coffee.\"",
+            "audio": "assets/audio/Cobra_coffee.ogg"
+          },
+          {
+            "text": "\"Time to test my latest design!\"",
+            "audio": "assets/audio/Cobra_latest.ogg"
+          },
+          {
+            "text": "\"Queen Cobra is open for business.\"",
+            "audio": "assets/audio/Cobra_queen.ogg"
+          },
+          {
+            "text": "\"I do bite. But my prices? Never.\"",
+            "audio": "assets/audio/Cobra_bite.ogg"
+          },
+          {
+            "text": "\"My stuff is the best... not very legal, though.\"",
+            "audio": "assets/audio/Cobra_legal.ogg"
+          },
+          {
+            "text": "\"Check out my store! I'll give you a special discount.\"",
+            "audio": "assets/audio/Cobra_discount.ogg"
+          },
+          {
+            "text": "\"If you're money, nice to meet you.\"",
+            "audio": "assets/audio/Cobra_nice.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"You look like a potential customer!\"",
+            "audio": "assets/audio/Cobra_customer.ogg"
+          },
+          {
+            "text": "\"You'd better hold your breath! It's about to become a lot more toxic!\"",
+            "audio": "assets/audio/Cobra_toxic.ogg"
+          },
+          {
+            "text": "\"It's a mistake to poke a snake.\"",
+            "audio": "assets/audio/Cobra_mistake.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"That's awkward.\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_awkward.ogg"
+          },
+          {
+            "text": "\"That was hilarious!\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_hilarious.ogg"
+          },
+          {
+            "text": "\"Ooooh, that was nasty!\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_nasty.ogg"
+          },
+          {
+            "text": "\"Hopefully, you have insurance.\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_insurance.ogg"
+          },
+          {
+            "text": "\"Alright, let's spice this up.\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_spice.ogg"
+          },
+          {
+            "text": "\"Sorry, pumpkin. Did that hurt?\"",
+            "context": "Bomb Throw ability",
+            "audio": "assets/audio/Cobra_pumpkin.ogg"
+          },
+          {
+            "text": "\"Let's dance.\"",
+            "context": "Bomb Plant ability",
+            "audio": "assets/audio/Cobra_dance.ogg"
+          },
+          {
+            "text": "\"Lovely!\"",
+            "context": "Bomb Plant ability",
+            "audio": "assets/audio/Cobra_lovely.ogg"
+          },
+          {
+            "text": "\"Wanna play?\"",
+            "context": "Bomb Plant ability",
+            "audio": "assets/audio/Cobra_play.ogg"
+          },
+          {
+            "text": "\"Let's go!\"",
+            "context": "Bomb Plant ability",
+            "audio": "assets/audio/Cobra_lets_go.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Cobra wins",
+        "lines": [
+          {
+            "text": "\"Now this is what I call hands-on marketing!\"",
+            "audio": "assets/audio/Cobra_marketing.ogg"
+          },
+          {
+            "text": "\"Pleasure having business with you.\"",
+            "audio": "assets/audio/Cobra_pleasure.ogg"
+          },
+          {
+            "text": "\"Can you fill out a survey? From 1 to 10, what's the amount of pain you are in right now?\"",
+            "audio": "assets/audio/Cobra_survey.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -8949,7 +13304,8 @@ const SF4_HEROES = [
         "name": "Lucky Samurai",
         "rarity": "Rare",
         "image": "assets/skins/Preview_art_Ling_R_Red.png",
-        "popular": false
+        "popular": false,
+        "lore": "Reunited Ling with the War Token katana variant, which was unavailable separately until Lucky Samurai released."
       },
       {
         "name": "Silver Dragon",
@@ -9190,6 +13546,125 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Ling_L_Spirit_3.png",
         "popular": false
       }
+    ],
+    "age": "~58–65 yrs (Lore Est.)",
+    "familyNote": "Master blacksmith & father-figure mentor to Kibo; biological spouse/children unrevealed in canon.",
+    "relationships": [
+      {
+        "name": "Kibo",
+        "slug": "kibo",
+        "relation": "Mentor to Student",
+        "icon": "heart",
+        "image": "assets/heroes/kibo.webp"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Herald Ally",
+        "icon": "spark",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 84,
+      "defense": 83,
+      "shadow": 82,
+      "maxUpgrade": "+62% Atk • +105% Def • +62% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Ahhh. What a nice day!\"",
+            "audio": "assets/audio/Ling_day.ogg"
+          },
+          {
+            "text": "\"Let me warm up a bit.\"",
+            "audio": "assets/audio/Ling_warm_up.ogg"
+          },
+          {
+            "text": "\"Patience.\"",
+            "audio": "assets/audio/Ling_patience.ogg"
+          },
+          {
+            "text": "\"I'm not old, I'm experienced!\"",
+            "audio": "assets/audio/Ling_experienced.ogg"
+          },
+          {
+            "text": "\"You are trying too hard!\"",
+            "audio": "assets/audio/Ling_too_hard.ogg"
+          },
+          {
+            "text": "\"I was in the middle of my meditation.\"",
+            "audio": "assets/audio/Ling_meditation.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Precision and wisdom make the warrior.\"",
+            "audio": "assets/audio/Ling_warrior.ogg"
+          },
+          {
+            "text": "\"Pay attention!\"",
+            "audio": "assets/audio/Ling_attention.ogg"
+          },
+          {
+            "text": "\"If you had seen the things I have seen...\"",
+            "audio": "assets/audio/Ling_seen.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the ranged attack",
+        "lines": [
+          {
+            "text": "\"Refreshing!\"",
+            "audio": "assets/audio/Ling_refreshing.ogg"
+          },
+          {
+            "text": "\"Great Brew!\"",
+            "audio": "assets/audio/Ling_brew.ogg"
+          },
+          {
+            "text": "\"Nice aftertaste.\"",
+            "audio": "assets/audio/Ling_nice.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "Expect the unexpected!\"",
+            "audio": "assets/audio/Ling_unexpected.ogg"
+          },
+          {
+            "text": "\"Sharp and percise!\"",
+            "audio": "assets/audio/Ling_sharp.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Ling wins",
+        "lines": [
+          {
+            "text": "\"Take this as an opportunity to learn.\"",
+            "audio": "assets/audio/Ling_opportunity.ogg"
+          },
+          {
+            "text": "\"If you are smart, you will learn from this.\"",
+            "audio": "assets/audio/Ling_smart.ogg"
+          },
+          {
+            "text": "\"I had a student, just like you. It didn't end too well.\"",
+            "audio": "assets/audio/Ling_student.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -9416,7 +13891,8 @@ const SF4_HEROES = [
         "name": "Kibo, the Final Eclipse",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Kibo_L_Eclipse.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — The first female hero Legendary skin in SF4, infusing Shadow Onslaught with eclipse effects and prophetic voice lines (\"The miracle of the eclipse will soon be unveiled.\")."
       }
     ],
     "weapons": [
@@ -9563,6 +14039,272 @@ const SF4_HEROES = [
         "includedSkin": "Kibo, the Final Eclipse",
         "image": "assets/weapons/Wpn_Kibo_E_Eclipse.png",
         "popular": true
+      }
+    ],
+    "age": "~22–26 yrs (Lore Est.)",
+    "familyNote": "Orphaned/hardened disciple trained by Master Ling; no canon husband/lover, driven by ambition.",
+    "relationships": [
+      {
+        "name": "Ling",
+        "slug": "ling",
+        "relation": "Sensei / Father Figure",
+        "icon": "heart",
+        "image": "assets/heroes/ling.png"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Herald Order",
+        "icon": "crown",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 89,
+      "defense": 68,
+      "shadow": 90,
+      "maxUpgrade": "+45% Atk • +75% Def • +45% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"I will be the one to destroy Him.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Kibo_destroy.ogg"
+          },
+          {
+            "text": "\"This place reeks of his presence.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_presence.ogg"
+          },
+          {
+            "text": "\"Focus.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_focus.ogg"
+          },
+          {
+            "text": "\"My success is nigh.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_success.ogg"
+          },
+          {
+            "text": "\"So it begins.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_begins.ogg"
+          },
+          {
+            "text": "\"I could use some distraction.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_distraction.ogg"
+          },
+          {
+            "text": "\"These people, so clueless about his doings.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_clueless.ogg"
+          },
+          {
+            "text": "\"What a nuisance.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_nuisance.ogg"
+          },
+          {
+            "text": "\"Ugh.. What a nuisance.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_nuisance_3.ogg"
+          },
+          {
+            "text": "\"The shadow filth will never conquer my mind.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Kibo_mind.ogg"
+          },
+          {
+            "text": "\"Another plaything of his?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Kibo_plaything.ogg"
+          },
+          {
+            "text": "\"The eye? A curse. And a price for my mistake.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Kibo_curse.ogg"
+          },
+          {
+            "text": "\"Leave your words for someone who would listen.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Kibo_words.ogg"
+          },
+          {
+            "text": "\"Spread the word. My blade will end it all.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Kibo_blade.ogg"
+          },
+          {
+            "text": "\"Watch, shadow filth, watch. You will be next.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Kibo_watch.ogg"
+          },
+          {
+            "text": "\"You are not worthy of this blade.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Kibo_worthy.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Kibo, the Final Eclipse",
+        "lines": [
+          {
+            "text": "\"The miracle of the eclipse will soon be unveiled.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_miracle.ogg"
+          },
+          {
+            "text": "\"The eye? A blessing. And wisdom from beyond.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_blessing.ogg"
+          },
+          {
+            "text": "\"The echoes of the eclipse shall guide us.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_echos.ogg"
+          },
+          {
+            "text": "\"All things drift back into the hymn.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_into.ogg"
+          },
+          {
+            "text": "\"Heed the beckoning of the stars.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_beckoning.ogg"
+          },
+          {
+            "text": "\"What waits will enter.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Eclipse_enter.ogg"
+          },
+          {
+            "text": "\"You cannot comprehend what you face. But you will feel it.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_feel.ogg"
+          },
+          {
+            "text": "\"The stars bow willingly when their time comes. Will you?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_stars.ogg"
+          },
+          {
+            "text": "\"Your ambition is loud. How mortal of you.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_loud.ogg"
+          },
+          {
+            "text": "\"The eye has seen what comes next.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_eye.ogg"
+          },
+          {
+            "text": "\"The universe sings. Can you hear it?\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_universe.ogg"
+          },
+          {
+            "text": "\"A terrible fate is upon you.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_fate.ogg"
+          },
+          {
+            "text": "\"Open your eyes.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Eclipse_open.ogg"
+          },
+          {
+            "text": "\"The prophecy takes form.\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Eclipse_form.ogg"
+          },
+          {
+            "text": "\"Once more we become...\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Eclipse_become.ogg"
+          },
+          {
+            "text": "\"The cycle begins anew.\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Eclipse_cycle.ogg"
+          },
+          {
+            "text": "\"The vision unfolds.\"",
+            "context": "When using the unique ability",
+            "audio": "assets/audio/Eclipse_vision.ogg"
+          },
+          {
+            "text": "\"Each cut a kindness... to soften your passage into the infinite.\"",
+            "context": "When using the shadow ability • Thousand Cuts ability",
+            "audio": "assets/audio/Eclipse_infinite.ogg"
+          },
+          {
+            "text": "\"The blade does not destroy. It releases.\"",
+            "context": "When using the shadow ability • Thousand Cuts ability",
+            "audio": "assets/audio/Eclipse_destroy.ogg"
+          },
+          {
+            "text": "\"The eclipse writes the final verse.\"",
+            "context": "When using the shadow ability • Thousand Cuts ability",
+            "audio": "assets/audio/Eclipse_verse.ogg"
+          },
+          {
+            "text": "\"Scattered! You will find peace.\"",
+            "context": "When using the shadow ability • Thousand Cuts ability",
+            "audio": "assets/audio/Eclipse_peace.ogg"
+          },
+          {
+            "text": "\"You stretch time, and it's still run out.\"",
+            "context": "When using the shadow ability • Mentor's Trick ability",
+            "audio": "assets/audio/Eclipse_time.ogg"
+          },
+          {
+            "text": "\"Your shadow does not belong to you.\"",
+            "context": "When using the shadow ability • Mentor's Trick ability",
+            "audio": "assets/audio/Eclipse_shadow.ogg"
+          },
+          {
+            "text": "\"The veil pass and fate arrives.\"",
+            "context": "When using the shadow ability • Mentor's Trick ability",
+            "audio": "assets/audio/Eclipse_veil.ogg"
+          },
+          {
+            "text": "\"Too late to look back.\"",
+            "context": "When using the shadow ability • Mentor's Trick ability",
+            "audio": "assets/audio/Eclipse_late.ogg"
+          },
+          {
+            "text": "\"This is not a sacrifice. We simply claim what was already ours.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Eclipse_sacrifice.ogg"
+          },
+          {
+            "text": "\"Another spark lost... Yet the cosmos remains unshaken.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Eclipse_cosmos.ogg"
+          },
+          {
+            "text": "\"Return to where it all began.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Eclipse_return.ogg"
+          },
+          {
+            "text": "\"What intoxicating naïvety!\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Eclipse_intoxicating.ogg"
+          },
+          {
+            "text": "\"From dust to dust.\"",
+            "context": "If Kibo wins",
+            "audio": "assets/audio/Eclipse_dust.ogg"
+          }
+        ]
       }
     ]
   },
@@ -9760,7 +14502,8 @@ const SF4_HEROES = [
         "name": "Head of the Order",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Lynx_E_Original.png",
-        "popular": true
+        "popular": true,
+        "lore": "Homage to Lynx’s classic dark ninja boss attire as leader of the Order of Assassins in Shadow Fight 2."
       },
       {
         "name": "Venturer",
@@ -9790,7 +14533,8 @@ const SF4_HEROES = [
         "name": "Lynx, the Namestealer",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Lynx_L_Hood.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — The first Legendary skin released in Shadow Fight 4: Arena, overhauling Lynx with demonic Namestealer claws, animations, and voice lines (\"Welcome to the age of Lynx.\")."
       }
     ],
     "weapons": [
@@ -9937,6 +14681,237 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Lynx_E_Legacy.png",
         "popular": true
+      }
+    ],
+    "age": "Ageless Shadow Demon",
+    "familyNote": "Head of the Order of Assassins & Shadow Fight 2 Demon; shares demonic ties with Widow, Butcher, and Shogun.",
+    "relationships": [
+      {
+        "name": "Widow",
+        "slug": "widow",
+        "relation": "Demon Ally",
+        "icon": "heart",
+        "image": "assets/heroes/widow.webp"
+      },
+      {
+        "name": "Shogun",
+        "slug": "shogun",
+        "relation": "Fellow Demon",
+        "icon": "sword",
+        "image": "assets/heroes/shogun.png"
+      }
+    ],
+    "power": {
+      "attack": 91,
+      "defense": 69,
+      "shadow": 92,
+      "maxUpgrade": "+47% Atk • +60% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"You're nothing compared to a real Demon.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Lynx_real_demon.ogg"
+          },
+          {
+            "text": "\"Welcome to the age of Lynx.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_age.ogg"
+          },
+          {
+            "text": "\"Welcome, to the age of Lynx.\" [Laughs]",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_age_3.ogg"
+          },
+          {
+            "text": "\"Shadow Energy's coursing through my veins!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_veins.ogg"
+          },
+          {
+            "text": "\"I AM SHADOW ENERGY!!!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_energy.ogg"
+          },
+          {
+            "text": "\"Tell your friends about me.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_friends.ogg"
+          },
+          {
+            "text": "\"Slash and swipe.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_swipe.ogg"
+          },
+          {
+            "text": "\"For the Order.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_order.ogg"
+          },
+          {
+            "text": "\"Widow's gonna love this.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_widow.ogg"
+          },
+          {
+            "text": "\"I am a star, baby!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_star.ogg"
+          },
+          {
+            "text": "\"I'm a star, baby!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Lynx_star_2.ogg"
+          },
+          {
+            "text": "\"Witness the power of the Shadow Demon!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Lynx_demon.ogg"
+          },
+          {
+            "text": "\"I can feel your fear.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Lynx_fear.ogg"
+          },
+          {
+            "text": "\"Let's have some fun!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Lynx_fun.ogg"
+          },
+          {
+            "text": "\"Shadows cover me.\"",
+            "context": "When using the ranged attack",
+            "audio": "assets/audio/Lynx_cover.ogg"
+          },
+          {
+            "text": "\"Get ready to suffer!\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Lynx_suffer.ogg"
+          },
+          {
+            "text": "\"Time for pain, worm.\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Lynx_time.ogg"
+          },
+          {
+            "text": "\"You're done, worm!\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Lynx_worm.ogg"
+          },
+          {
+            "text": "\"Remember my name - Lynx!\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Lynx_remember.ogg"
+          },
+          {
+            "text": "\"You're weak, just as I expected.\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Lynx_weak.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Lynx, the Namestealer",
+        "lines": [
+          {
+            "text": "\"Welcome to the age of Lynx.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_age.ogg"
+          },
+          {
+            "text": "\"Welcome, to the age of Lynx.\" [Laughs]",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_age_3.ogg"
+          },
+          {
+            "text": "\"Shadow Energy's coursing through my veins!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_veins.ogg"
+          },
+          {
+            "text": "\"I AM SHADOW ENERGY!!!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_energy.ogg"
+          },
+          {
+            "text": "\"Tell your friends about me.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_friends.ogg"
+          },
+          {
+            "text": "\"Slash and swipe.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_swipe.ogg"
+          },
+          {
+            "text": "\"For the Order.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_order.ogg"
+          },
+          {
+            "text": "\"Widow's gonna love this.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_widow.ogg"
+          },
+          {
+            "text": "\"I am a star, baby!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_star.ogg"
+          },
+          {
+            "text": "\"I'm a star, baby!\"",
+            "context": "When selected",
+            "audio": "assets/audio/Namestealer_star_2.ogg"
+          },
+          {
+            "text": "\"Witness the power of the Shadow Demon!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Namestealer_demon.ogg"
+          },
+          {
+            "text": "\"I can feel your fear.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Namestealer_fear.ogg"
+          },
+          {
+            "text": "\"Let's have some fun!\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Namestealer_fun.ogg"
+          },
+          {
+            "text": "\"Shadows cover me.\"",
+            "context": "When using the ranged attack",
+            "audio": "assets/audio/Namestealer_cover.ogg"
+          },
+          {
+            "text": "\"Get ready to suffer!\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Namestealer_suffer.ogg"
+          },
+          {
+            "text": "\"Time for pain, worm.\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Namestealer_time.ogg"
+          },
+          {
+            "text": "\"You're done, worm!\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Namestealer_worm.ogg"
+          },
+          {
+            "text": "\"Remember my name - Lynx!\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Namestealer_remember.ogg"
+          },
+          {
+            "text": "\"You're weak, just as I expected.\"",
+            "context": "If Lynx wins",
+            "audio": "assets/audio/Namestealer_weak.ogg"
+          }
+        ]
       }
     ]
   },
@@ -10346,6 +15321,149 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Midnight_E_Feather.png",
         "popular": true
       }
+    ],
+    "age": "~26–32 yrs (Lore Est.)",
+    "familyNote": "Covert Herald assassin whose biological family is classified; answers directly to Chancellor Itu.",
+    "relationships": [
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Chancellor / Handler",
+        "icon": "crown",
+        "image": "assets/heroes/itu.webp"
+      },
+      {
+        "name": "Sarge",
+        "slug": "sarge",
+        "relation": "War Nemesis",
+        "icon": "sword",
+        "image": "assets/heroes/sarge.webp"
+      }
+    ],
+    "power": {
+      "attack": 87,
+      "defense": 66,
+      "shadow": 88,
+      "maxUpgrade": "+42% Atk • +70% Def • +42% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"Let's hope your name is NOT on my list.\"",
+            "audio": "assets/audio/Midnight_list.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"Kill time.\"",
+            "audio": "assets/audio/Midnight_kill_time.ogg"
+          },
+          {
+            "text": "\"Now is the chance to prove my loyalty.\"",
+            "audio": "assets/audio/Midnight_loyalty.ogg"
+          },
+          {
+            "text": "\"If the fight is unavoidable, always strike first.\"",
+            "audio": "assets/audio/Midnight_strike_first.ogg"
+          },
+          {
+            "text": "\"If you expect me to hesitate, you will be disappointed.\"",
+            "audio": "assets/audio/Midnight_disappointed.ogg"
+          },
+          {
+            "text": "\"Time for the professional to do her job.\"",
+            "audio": "assets/audio/Midnight_job.ogg"
+          },
+          {
+            "text": "\"Moving unnoticed, like a silent shadow.\"",
+            "audio": "assets/audio/Midnight_moving.ogg"
+          },
+          {
+            "text": "\"Expect nothing but success.\"",
+            "audio": "assets/audio/Midnight_success.ogg"
+          },
+          {
+            "text": "\"Leave this to me.\"",
+            "audio": "assets/audio/Midnight_leave.ogg"
+          },
+          {
+            "text": "\"Target acquired.\"",
+            "audio": "assets/audio/Midnight_target.ogg"
+          },
+          {
+            "text": "\"Is this really worth my time?\"",
+            "audio": "assets/audio/Midnight_time.ogg"
+          },
+          {
+            "text": "\"Midnight is coming!\"",
+            "audio": "assets/audio/Midnight_is_coming.ogg"
+          },
+          {
+            "text": "\"If only from excitement, will it make any difference?\"",
+            "audio": "assets/audio/Midnight_excitement.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"Are you trembling yet?\"",
+            "audio": "assets/audio/Midnight_yet.ogg"
+          },
+          {
+            "text": "\"Do not think you are special. You are just another target.\"",
+            "audio": "assets/audio/Midnight_another.ogg"
+          },
+          {
+            "text": "\"It is you or me.\"",
+            "audio": "assets/audio/Midnight_or_me.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"Vanished.\"",
+            "audio": "assets/audio/Midnight_vanished.ogg"
+          },
+          {
+            "text": "\"Behind you.\"",
+            "audio": "assets/audio/Midnight_behind.ogg"
+          },
+          {
+            "text": "\"I am watching your every move.\"",
+            "audio": "assets/audio/Midnight_watching.ogg"
+          },
+          {
+            "text": "\"I read you like an open book.\"",
+            "audio": "assets/audio/Midnight_book.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Midnight wins",
+        "lines": [
+          {
+            "text": "\"Status report: Mission completed.\"",
+            "audio": "assets/audio/Midnight_status.ogg"
+          },
+          {
+            "text": "\"Good night.\"",
+            "audio": "assets/audio/Midnight_goodnight.ogg"
+          },
+          {
+            "text": "\"Mess with the best, taste this chill like the rest.\"",
+            "audio": "assets/audio/Midnight_chill.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -10638,6 +15756,161 @@ const SF4_HEROES = [
         "image": "assets/weapons/Wpn_Raikichi_E_Burned.png",
         "popular": true
       }
+    ],
+    "age": "~20–25 yrs (Lore Est.)",
+    "familyNote": "Young Duel Running prodigy; parents & romantic ties unrevealed, lives purely for speed.",
+    "relationships": [
+      {
+        "name": "Kibo",
+        "slug": "kibo",
+        "relation": "Speed Rival",
+        "icon": "sword",
+        "image": "assets/heroes/kibo.webp"
+      },
+      {
+        "name": "Itu",
+        "slug": "itu",
+        "relation": "Herald Chancellor",
+        "icon": "crown",
+        "image": "assets/heroes/itu.webp"
+      }
+    ],
+    "power": {
+      "attack": 86,
+      "defense": 72,
+      "shadow": 87,
+      "maxUpgrade": "+42% Atk • +65% Def • +47% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"I am the greatest of all time and if you think otherwise - you're just not that smart, okay?",
+            "audio": "assets/audio/Raikichi_greatest.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"To work? Again?!\"",
+            "audio": "assets/audio/Raikichi_again.ogg"
+          },
+          {
+            "text": "\"That's it! Let's go.\"",
+            "audio": "assets/audio/Raikichi_thats_it.ogg"
+          },
+          {
+            "text": "\"Time for a workout.\"",
+            "audio": "assets/audio/Raikichi_workout.ogg"
+          },
+          {
+            "text": "\"Think fast - win faster.\"",
+            "audio": "assets/audio/Raikichi_think.ogg"
+          },
+          {
+            "text": "\"Speeding up to victory!\"",
+            "audio": "assets/audio/Raikichi_victory.ogg"
+          },
+          {
+            "text": "\"Ha-ha... I'm still number 1.\"",
+            "audio": "assets/audio/Raikichi_no1.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"God, I love the weather up here.\"",
+            "context": "Eye of the Storm",
+            "audio": "assets/audio/Raikichi_love.ogg"
+          },
+          {
+            "text": "\"If you impress me, I'll sign your shirt.\"",
+            "context": "Other locations",
+            "audio": "assets/audio/Raikichi_shirt.ogg"
+          },
+          {
+            "text": "\"We could be...uh... Friends, maybe?...No, probably not.\"",
+            "context": "Other locations",
+            "audio": "assets/audio/Raikichi_friends.ogg"
+          },
+          {
+            "text": "\"You train hard, I train smart... And also hard... Harder than you!\"",
+            "context": "Other locations",
+            "audio": "assets/audio/Raikichi_harder.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"MOVE!\"",
+            "context": "Basic attack",
+            "audio": "assets/audio/Raikichi_move.ogg"
+          },
+          {
+            "text": "\"Try to keep up!\"",
+            "context": "Basic attack",
+            "audio": "assets/audio/Raikichi_keep_up.ogg"
+          },
+          {
+            "text": "\"KNOW YOUR PLACE!\"",
+            "context": "Heavy kick",
+            "audio": "assets/audio/Raikichi_place.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the unique ability",
+        "lines": [
+          {
+            "text": "\"This is soo easy!\"",
+            "audio": "assets/audio/Raikichi_easy.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When in Overload state",
+        "lines": [
+          {
+            "text": "\"LET'S GO!!\"",
+            "context": "Basic attack",
+            "audio": "assets/audio/Raikichi_go.ogg"
+          },
+          {
+            "text": "\"Thunder, I command you!\"",
+            "context": "Amplified Dash",
+            "audio": "assets/audio/Raikichi_command.ogg"
+          },
+          {
+            "text": "\"I AM THE GOD OF LIGHTNING\"",
+            "context": "Amplified Dash",
+            "audio": "assets/audio/Raikichi_god.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Raikichi wins",
+        "lines": [
+          {
+            "text": "\"Winners win.\"",
+            "audio": "assets/audio/Raikichi_win.ogg"
+          },
+          {
+            "text": "\"I was so good that you forgot how to fight. Admit it.\"",
+            "audio": "assets/audio/Raikichi_forgot.ogg"
+          },
+          {
+            "text": "\"You should get a medal - The Slowest Fighter of Shadow Tournament.\"",
+            "audio": "assets/audio/Raikichi_tournament.ogg"
+          }
+        ]
+      }
     ]
   },
   {
@@ -10848,7 +16121,8 @@ const SF4_HEROES = [
         "name": "The Destroyer of Epochs",
         "rarity": "Epic",
         "image": "assets/skins/Preview_art_Itu_E_Demon.png",
-        "popular": true
+        "popular": true,
+        "lore": "Imported into Shadow Fight 3 as the iconic \"Destroyer of the Epochs\" set (with a modified mask swap replacing his ponytail with flowing hair)."
       },
       {
         "name": "Seasoned Chancellor",
@@ -10866,7 +16140,8 @@ const SF4_HEROES = [
         "name": "Itu, the Void's Dream",
         "rarity": "Legendary",
         "image": "assets/skins/Preview_art_Itu_L_Cosmic.png",
-        "popular": true
+        "popular": true,
+        "lore": "Legendary Skin — Channels Void Energy with cosmic portal victory poses, blade fractures, and exclusive voice lines (\"Only my own self can be my best friend. And the most horrible enemy.\")."
       }
     ],
     "weapons": [
@@ -11004,6 +16279,259 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_Itu_E_Cosmic.png",
         "popular": true
+      }
+    ],
+    "age": "~27–32 yrs (Timeless)",
+    "familyNote": "Chancellor of the Heralds & Ambassador of Infinity; family unrevealed, shares deep SF3 bonds with June & Marcus.",
+    "relationships": [
+      {
+        "name": "June",
+        "slug": "june",
+        "relation": "SF3 Companion",
+        "icon": "heart",
+        "image": "assets/heroes/june.webp"
+      },
+      {
+        "name": "Marcus",
+        "slug": "marcus",
+        "relation": "SF3 Companion",
+        "icon": "spark",
+        "image": "assets/heroes/marcus.webp"
+      },
+      {
+        "name": "Midnight",
+        "slug": "midnight",
+        "relation": "Top Operative",
+        "icon": "crown",
+        "image": "assets/heroes/midnight.png"
+      }
+    ],
+    "power": {
+      "attack": 92,
+      "defense": 72,
+      "shadow": 96,
+      "maxUpgrade": "+35% Atk • +60% Def • +35% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "Original",
+        "lines": [
+          {
+            "text": "\"Forget the past, behold the future.\"",
+            "context": "When unlocked",
+            "audio": "assets/audio/Itu_past.ogg"
+          },
+          {
+            "text": "\"Only my own self can be my best friend. And the most horrible enemy.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_friend.ogg"
+          },
+          {
+            "text": "\"I could see the ending, but I don't want to spoil it.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_spoil.ogg"
+          },
+          {
+            "text": "\"Sometimes I feel nostalgic, and I'm beginning to forget why.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_forget.ogg"
+          },
+          {
+            "text": "\"It's only natural for Heralds to be so curious about things.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_heralds.ogg"
+          },
+          {
+            "text": "\"The more I know, the more I realize I know nothing.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_nothing.ogg"
+          },
+          {
+            "text": "\"Perfection feels within my reach. But somehow, I can never get anywhere near enough.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_near.ogg"
+          },
+          {
+            "text": "\"The void wails.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_void.ogg"
+          },
+          {
+            "text": "\"I see my path clearly.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_path.ogg"
+          },
+          {
+            "text": "\"Knowledge is a burden, like no other.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_knowledge.ogg"
+          },
+          {
+            "text": "[sighs] \"If you want something done well, do it yourself.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_yourself.ogg"
+          },
+          {
+            "text": "\"Solitude allows me to be human.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Itu_human.ogg"
+          },
+          {
+            "text": "\"I've learned to be patient.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Itu_patient.ogg"
+          },
+          {
+            "text": "\"I must have met you before. Perhaps in, different... circumstances.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Itu_circumstances.ogg"
+          },
+          {
+            "text": "\"Try to think outside of the box.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Itu_box.ogg"
+          },
+          {
+            "text": "\"Bark a little more! It's the only thing you were good at.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Itu_bark.ogg"
+          },
+          {
+            "text": "\"This is not your lucky timeline.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Itu_timeline.ogg"
+          },
+          {
+            "text": "\"Stay in the comfort of your ignorance.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Itu_ignorance.ogg"
+          }
+        ]
+      },
+      {
+        "category": "Itu, the Void's Dream",
+        "lines": [
+          {
+            "text": "\"Only my own self can be my best friend. And the most horrible enemy.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_friend.ogg"
+          },
+          {
+            "text": "\"I could see the ending, but I don't want to spoil it.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_spoil.ogg"
+          },
+          {
+            "text": "\"Sometimes I feel nostalgic, and I'm beginning to forget why.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_forget.ogg"
+          },
+          {
+            "text": "\"It's only natural for Heralds to be so curious about things.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_heralds.ogg"
+          },
+          {
+            "text": "\"The more I know, the more I realize I know nothing.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_nothing.ogg"
+          },
+          {
+            "text": "\"Perfection feels within my reach. But somehow, I can never get anywhere near enough.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_near.ogg"
+          },
+          {
+            "text": "\"The void wails.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_void.ogg"
+          },
+          {
+            "text": "\"I see my path clearly.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_path.ogg"
+          },
+          {
+            "text": "\"Knowledge is a burden, like no other.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_knowledge.ogg"
+          },
+          {
+            "text": "[sighs] \"If you want something done well, do it yourself.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_yourself.ogg"
+          },
+          {
+            "text": "\"Solitude allows me to be human.\"",
+            "context": "When selected",
+            "audio": "assets/audio/Void_human.ogg"
+          },
+          {
+            "text": "\"I've learned to be patient.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_patient.ogg"
+          },
+          {
+            "text": "\"I must have met you before. Perhaps in, different... circumstances.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_circumstances.ogg"
+          },
+          {
+            "text": "\"Try to think outside of the box.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_box.ogg"
+          },
+          {
+            "text": "\"All events have consequences.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_events.ogg"
+          },
+          {
+            "text": "\"Let us fulfill our purpose.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_purpose.ogg"
+          },
+          {
+            "text": "\"You're just another variable in my equation.\"",
+            "context": "When the fight starts",
+            "audio": "assets/audio/Void_variable.ogg"
+          },
+          {
+            "text": "\"You shouldn't have interfered.\"",
+            "context": "When using the shadow ability",
+            "audio": "assets/audio/Void_interfered.ogg"
+          },
+          {
+            "text": "\"Bark a little more! It's the only thing you were good at.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_bark.ogg"
+          },
+          {
+            "text": "\"This is not your lucky timeline.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_timeline.ogg"
+          },
+          {
+            "text": "\"Stay in the comfort of your ignorance.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_ignorance.ogg"
+          },
+          {
+            "text": "\"It's impossible to catch up with Infinity.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_infinity.ogg"
+          },
+          {
+            "text": "\"This reality is far more merciful than it could have been.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_merciful.ogg"
+          },
+          {
+            "text": "\"Rage against the dying of the light.\"",
+            "context": "If Itu wins",
+            "audio": "assets/audio/Void_rage.ogg"
+          }
+        ]
       }
     ]
   },
@@ -11241,6 +16769,396 @@ const SF4_HEROES = [
         "includedSkin": "",
         "image": "assets/weapons/Wpn_shogun_e_lycoris.png",
         "popular": true
+      }
+    ],
+    "age": "Ageless Shadow Demon",
+    "familyNote": "Exiled Demon warlord betrayed by fellow Shadow Demons; no mortal wife or children, rules through fear.",
+    "relationships": [
+      {
+        "name": "Widow",
+        "slug": "widow",
+        "relation": "Demon Betrayal",
+        "icon": "sword",
+        "image": "assets/heroes/widow.webp"
+      },
+      {
+        "name": "Lynx",
+        "slug": "lynx",
+        "relation": "Fellow Demon",
+        "icon": "sword",
+        "image": "assets/heroes/lynx.webp"
+      }
+    ],
+    "power": {
+      "attack": 92,
+      "defense": 81,
+      "shadow": 91,
+      "maxUpgrade": "+35% Atk • +55% Def • +35% Special"
+    },
+    "voiceLines": [
+      {
+        "category": "When unlocked",
+        "lines": [
+          {
+            "text": "\"BURNING LANDS and SCREAMING PEOPLE. This is what I leave behind, this is what I see ahead...\" [Dog sobs]",
+            "audio": "assets/audio/Shogun_burning.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When selected",
+        "lines": [
+          {
+            "text": "\"I want more power and I want it NOW.\"",
+            "audio": "assets/audio/Shogun_power.ogg"
+          },
+          {
+            "text": "\"For the future of Shadow Shogunate.\"",
+            "audio": "assets/audio/Shogun_future.ogg"
+          },
+          {
+            "text": "\"We are going to make them suffer. Me and you.\"",
+            "audio": "assets/audio/Shogun_you.ogg"
+          },
+          {
+            "text": "\"All their cities are mine. They just don't know it yet.\"",
+            "audio": "assets/audio/Shogun_cities.ogg"
+          },
+          {
+            "text": "\"Let the march of destruction and oppression begin.\"",
+            "audio": "assets/audio/Shogun_destruction.ogg"
+          },
+          {
+            "text": "\"There are so much more lands to burn and to subjugate.\"",
+            "audio": "assets/audio/Shogun_land.ogg"
+          },
+          {
+            "text": "\"I take orders from nobody. But your ruthlessness pleases me.\"",
+            "audio": "assets/audio/Shogun_orders.ogg"
+          },
+          {
+            "text": "\"Heel Dog! [Dog whimpers] It's time to conquer.\" [Dog whimpers]",
+            "audio": "assets/audio/Shogun_conquer.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When the fight starts",
+        "lines": [
+          {
+            "text": "\"You were my second in command, and now, you're a mongrel brute.\"",
+            "context": "Butcher",
+            "audio": "assets/audio/Shogun_butcher_start.ogg"
+          },
+          {
+            "text": "\"Without a power, you are not an emperor. Crawl away.\"",
+            "context": "Emperor",
+            "audio": "assets/audio/Shogun_emperor_start.ogg"
+          },
+          {
+            "text": "\"Lynx, silly little Lynx. You made the wrong choice back then.\"",
+            "context": "Lynx",
+            "audio": "assets/audio/Shogun_lynx_start.ogg"
+          },
+          {
+            "text": "\"Greet our darling, Dog. Let's show how we missed her.\" [Dog sobs]",
+            "context": "Widow",
+            "audio": "assets/audio/Shogun_widow_start.ogg"
+          },
+          {
+            "text": "Shogun: \"Widow.\" Widow: \"Shogun.\" Shogun: \"Did you think I wouldn't come after you?\"",
+            "context": "Widow",
+            "audio": "assets/audio/Shogun_widow_start_2.ogg"
+          },
+          {
+            "text": "\"They say you know everything. So why haven't you given up yet?\"",
+            "context": "Itu",
+            "audio": "assets/audio/Shogun_itu_start.ogg"
+          },
+          {
+            "text": "\"You are more wretched than this Dog of mine.\"",
+            "context": "June",
+            "audio": "assets/audio/Shogun_june_start.ogg"
+          },
+          {
+            "text": "\"You may rule the Dreadwhere, but all living flesh is mine.\"",
+            "context": "King of the Legion",
+            "audio": "assets/audio/Shogun_kotl_start.ogg"
+          },
+          {
+            "text": "\"​I don't need your frosty wasteland, but I'll seize it anyway.\"",
+            "context": "Nonna",
+            "audio": "assets/audio/Shogun_nonna_start.ogg"
+          },
+          {
+            "text": "\"You can start begging.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_begging.ogg"
+          },
+          {
+            "text": "\"HAHAHAHAHAHAHAAA\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_laugh.ogg"
+          },
+          {
+            "text": "\"Don't open your insolent mouth.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_mouth.ogg"
+          },
+          {
+            "text": "\"Anyone disobeying my will is doomed.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_doomed.ogg"
+          },
+          {
+            "text": "\"You appear strong when you are weak.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_strong.ogg"
+          },
+          {
+            "text": "\"Total annihilation. I won't settle for less.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_settle.ogg"
+          },
+          {
+            "text": "\"I'll feed your bones to my Dog.\" [Dog sobs]",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_feed.ogg"
+          },
+          {
+            "text": "\"Will you still be so daring after decapitation?\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_daring.ogg"
+          },
+          {
+            "text": "\"I've enslaved entire nations. You are nothing.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_nations.ogg"
+          },
+          {
+            "text": "\"The real power starts where all other things end.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_real_power.ogg"
+          },
+          {
+            "text": "\"If you fight well, I'll think about getting a new Dog.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_new_dog.ogg"
+          },
+          {
+            "text": "\"I've burned more cities than you have ever been to.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_more_cities.ogg"
+          },
+          {
+            "text": "\"Another hummock on the road to ABSOLUTE POWER.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_absolute.ogg"
+          },
+          {
+            "text": "\"You are going to regret it. Ask my Dog here.\" [Dog sobs]",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_regret.ogg"
+          },
+          {
+            "text": "\"Heralds, Legion, Dynasty - Just ashes of burning cities.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_ashes.ogg"
+          },
+          {
+            "text": "\"All you are but fuel for the Shadow Shogunate's inferno.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_inferno.ogg"
+          },
+          {
+            "text": "\"I'm accustomed to screams of agony. Don't let me down.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_down.ogg"
+          },
+          {
+            "text": "\"So you are going to defeat ME. I'LL CRUSH YOU TO DUST!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_crush.ogg"
+          },
+          {
+            "text": "\"If you miss too often, Dog, I'll break your neck again.\" [Dog sobs]",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_neck.ogg"
+          },
+          {
+            "text": "\"Shadow Mind permits his pawns too much. I will not make that mistake.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_shadow_mind.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When performing the moves",
+        "lines": [
+          {
+            "text": "\"On your knees, slug.\"",
+            "audio": "assets/audio/Shogun_knees.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the unique ability",
+        "lines": [
+          {
+            "text": "\"HAHA!\"",
+            "context": "When hitting • Normal",
+            "audio": "assets/audio/Shogun_haha.ogg"
+          },
+          {
+            "text": "\"HAHAHA!\"",
+            "context": "When hitting • Normal",
+            "audio": "assets/audio/Shogun_hahaha.ogg"
+          },
+          {
+            "text": "\"Good boy.\"",
+            "context": "When hitting • Normal",
+            "audio": "assets/audio/Shogun_good_boy.ogg"
+          },
+          {
+            "text": "\"Useless.\"",
+            "context": "When missing • Normal",
+            "audio": "assets/audio/Shogun_useless.ogg"
+          },
+          {
+            "text": "\"Damn Dog.\"",
+            "context": "When missing • Normal",
+            "audio": "assets/audio/Shogun_dog.ogg"
+          }
+        ]
+      },
+      {
+        "category": "When using the shadow ability",
+        "lines": [
+          {
+            "text": "\"NO ONE DEFIES SHOGUN.\"",
+            "audio": "assets/audio/Shogun_no_one.ogg"
+          }
+        ]
+      },
+      {
+        "category": "If Shogun wins",
+        "lines": [
+          {
+            "text": "\"You chose gluttony over power. You've always been beef-witted.\"",
+            "context": "Butcher",
+            "audio": "assets/audio/Shogun_butcher_win.ogg"
+          },
+          {
+            "text": "\"I prefer your true side. The human one is too pathetic.\"",
+            "context": "Emperor",
+            "audio": "assets/audio/Shogun_emperor_win.ogg"
+          },
+          {
+            "text": "\"You always called yourself a predator. But you're easy prey.\"",
+            "context": "Lynx",
+            "audio": "assets/audio/Shogun_lynx_win.ogg"
+          },
+          {
+            "text": "\"See what I've become, darling. You were just a dead weight.\"",
+            "context": "Widow",
+            "audio": "assets/audio/Shogun_widow_win.ogg"
+          },
+          {
+            "text": "\"Space, time. It's all dust. Only power matters.\"",
+            "context": "Itu",
+            "audio": "assets/audio/Shogun_itu_win.ogg"
+          },
+          {
+            "text": "\"Another princess in my collection.\"",
+            "context": "June",
+            "audio": "assets/audio/Shogun_june_win.ogg"
+          },
+          {
+            "text": "\"There are a lot of kings, but there is only one Shogun.\"",
+            "context": "King of the Legion",
+            "audio": "assets/audio/Shogun_kotl_win.ogg"
+          },
+          {
+            "text": "\"Now these filthy northerners have no hope.\"",
+            "context": "Nonna",
+            "audio": "assets/audio/Shogun_nonna_win.ogg"
+          },
+          {
+            "text": "\"I WANT MOREE!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_more.ogg"
+          },
+          {
+            "text": "\"Even my foot soldiers fight better.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_better.ogg"
+          },
+          {
+            "text": "\"Now, you are in your place, carrion.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_place.ogg"
+          },
+          {
+            "text": "\"They will all fall under my dominion.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_fall.ogg"
+          },
+          {
+            "text": "[sighs] \"No time for quartering today.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_no_time.ogg"
+          },
+          {
+            "text": "\"A worthy end for an unworthy vermin.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_end.ogg"
+          },
+          {
+            "text": "\"You're not even worth torturing, scum.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_worth.ogg"
+          },
+          {
+            "text": "\"I bring endless agony here. Get used to it.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_agony.ogg"
+          },
+          {
+            "text": "\"No living thing can stand against Shogun.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_stand.ogg"
+          },
+          {
+            "text": "\"Soon, I will have the whole world on a leash.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_world.ogg"
+          },
+          {
+            "text": "\"They can't defeat me. THEY CANNOT DEFEAT ME!\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_defeat.ogg"
+          },
+          {
+            "text": "\"Shadow Shogunate has no place for the likes of you.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_shadow.ogg"
+          },
+          {
+            "text": "\"Dog, you look tired. ​I have some pain to cheer you up.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_cheer.ogg"
+          },
+          {
+            "text": "\"Scream as hard as you want. Scavengers do not care.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_scream.ogg"
+          },
+          {
+            "text": "\"I was promised an opponent. Not a pitiful piece of flesh.\"",
+            "context": "Other heroes",
+            "audio": "assets/audio/Shogun_opponent.ogg"
+          }
+        ]
       }
     ]
   }

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
   <title>Funtastic Shadow — Shadow Fight 4: Arena Heroes &amp; Quiz</title>
   <meta name="description" content="Shadow Fight 4: Arena — every hero's story, best moves, strengths, weaknesses, and a fun hero quiz all in one place." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -163,12 +164,19 @@
         </div>
 
         <div class="fun-grid">
-          <!-- Guess Your Favorite Hero Quiz -->
+          <!-- Multi-Mode Hero Quiz -->
           <div class="fun-card" id="quizCard">
             <div class="fun-card-head">
-              <span class="tag tag--gold">INTERACTIVE QUIZ</span>
-              <h3>Guess Your Favorite Hero</h3>
-              <p class="fun-sub">Answer 4 quick questions about how you fight in Shadow Fight 4: Arena and we&rsquo;ll reveal your ideal champion.</p>
+              <span class="tag tag--gold">INTERACTIVE QUIZ ARENA</span>
+              <h3>Hero Quiz Challenges</h3>
+              <p class="fun-sub">Switch modes to find your main hero, test your SF4 lore trivia, guess quotes, or identify darkened silhouettes.</p>
+            </div>
+
+            <div class="quiz-mode-tabs" role="tablist" aria-label="Quiz Modes">
+              <button type="button" class="quiz-mode-tab is-active" data-quiz-mode="match" role="tab" aria-selected="true">Find Your Hero</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="trivia" role="tab" aria-selected="false">SF4 Trivia</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="quote" role="tab" aria-selected="false">Guess Quote</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="silhouette" role="tab" aria-selected="false">Silhouette</button>
             </div>
 
             <div id="quizBody">
@@ -229,27 +237,6 @@
 
       <div class="hero-modal-body" id="heroModalBody">
         <!-- Populated dynamically when a hero card is clicked -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Video Theater Modal (opens when clicking an organic video breakdown inside Hero Details) -->
-  <div class="modal" id="videoModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div>
-          <span class="modal-eyebrow" id="modalMeta">COMBAT BREAKDOWN</span>
-          <h3 class="modal-title" id="modalTitle">Video Title</h3>
-        </div>
-        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close Video Player">&times;</button>
-      </div>
-      <div class="modal-player" id="modalPlayer"></div>
-      <div class="modal-footer">
-        <span class="modal-note">Watch directly on YouTube if embed playback is restricted:</span>
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm" id="modalExternalLink">
-          Open on YouTube &rarr;
-        </a>
       </div>
     </div>
   </div>
