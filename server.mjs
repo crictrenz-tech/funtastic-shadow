@@ -16,13 +16,16 @@ const MIME = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
+  '.xml': 'application/xml; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
   '.ogg': 'audio/ogg',
   '.mp3': 'audio/mpeg',
   '.wav': 'audio/wav',
 };
 
 const server = http.createServer((req, res) => {
-  const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
+  const [rawPath, rawQuery] = (req.url || '/').split('?');
+  const urlPath = decodeURIComponent(rawPath);
   const safePath = path.normalize(urlPath).replace(/^(\.\.[/\\])+/, '');
   let filePath = path.join(__dirname, safePath === '/' || safePath === '\\' ? 'index.html' : safePath);
 
@@ -33,38 +36,50 @@ const server = http.createServer((req, res) => {
   }
 
   fs.stat(filePath, (err, stat) => {
-    if (err || !stat.isFile()) {
-      res.writeHead(404);
-      res.end('Not found');
-      return;
+    if (!err && stat.isDirectory()) {
+      if (!rawPath.endsWith('/')) {
+        const target = rawPath + '/' + (rawQuery ? `?${rawQuery}` : '');
+        res.writeHead(301, { Location: target });
+        res.end();
+        return;
+      }
+      filePath = path.join(filePath, 'index.html');
     }
 
-    const ext = path.extname(filePath).toLowerCase();
-    const contentType = MIME[ext] || 'application/octet-stream';
-    const range = req.headers.range;
-    if (range) {
-      const m = range.match(/bytes=(\d+)-(\d*)/);
-      if (m) {
-        const start = Number(m[1]);
-        const end = m[2] ? Math.min(Number(m[2]), stat.size - 1) : stat.size - 1;
-        if (start <= end && start < stat.size) {
-          res.writeHead(206, {
-            'Content-Type': contentType,
-            'Content-Range': `bytes ${start}-${end}/${stat.size}`,
-            'Accept-Ranges': 'bytes',
-            'Content-Length': end - start + 1,
-          });
-          fs.createReadStream(filePath, { start, end }).pipe(res);
-          return;
+    fs.stat(filePath, (err2, stat2) => {
+      if (err2 || !stat2.isFile()) {
+        res.writeHead(404);
+        res.end('Not found');
+        return;
+      }
+
+      const ext = path.extname(filePath).toLowerCase();
+      const contentType = MIME[ext] || 'application/octet-stream';
+      const range = req.headers.range;
+      if (range) {
+        const m = range.match(/bytes=(\d+)-(\d*)/);
+        if (m) {
+          const start = Number(m[1]);
+          const end = m[2] ? Math.min(Number(m[2]), stat2.size - 1) : stat2.size - 1;
+          if (start <= end && start < stat2.size) {
+            res.writeHead(206, {
+              'Content-Type': contentType,
+              'Content-Range': `bytes ${start}-${end}/${stat2.size}`,
+              'Accept-Ranges': 'bytes',
+              'Content-Length': end - start + 1,
+            });
+            fs.createReadStream(filePath, { start, end }).pipe(res);
+            return;
+          }
         }
       }
-    }
-    res.writeHead(200, {
-      'Content-Type': contentType,
-      'Content-Length': stat.size,
-      'Accept-Ranges': 'bytes',
+      res.writeHead(200, {
+        'Content-Type': contentType,
+        'Content-Length': stat2.size,
+        'Accept-Ranges': 'bytes',
+      });
+      fs.createReadStream(filePath).pipe(res);
     });
-    fs.createReadStream(filePath).pipe(res);
   });
 });
 

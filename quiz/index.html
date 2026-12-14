@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Shadow Fight 4: Arena Quiz, Lore Trivia &amp; Random Hero Spin | Funtastic Shadow</title>
+  <meta name="description" content="Take the Shadow Fight 4: Arena hero personality quiz, SF4 trivia challenge, quote guesser, silhouette game, and random 3v3 squad spinner." />
+  <link rel="canonical" href="https://funtasticshadow.com/quiz/" />
+  <meta property="og:site_name" content="Funtastic Shadow" />
+  <meta property="og:title" content="Shadow Fight 4: Arena Quiz, Lore Trivia &amp; Random Hero Spin | Funtastic Shadow" />
+  <meta property="og:description" content="Take the Shadow Fight 4: Arena hero personality quiz, SF4 trivia challenge, quote guesser, silhouette game, and random 3v3 squad spinner." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://funtasticshadow.com/quiz/" />
+  <meta property="og:image" content="https://funtasticshadow.com/assets/loading-screen-2.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shadow Fight 4: Arena Quiz, Lore Trivia &amp; Random Hero Spin | Funtastic Shadow" />
+  <meta name="twitter:description" content="Take the Shadow Fight 4: Arena hero personality quiz, SF4 trivia challenge, quote guesser, silhouette game, and random 3v3 squad spinner." />
+  <meta name="twitter:image" content="https://funtasticshadow.com/assets/loading-screen-2.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Shadow Fight 4: Arena Hero Quiz & Random Spin","url":"https://funtasticshadow.com/quiz/","applicationCategory":"GameApplication"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="ambient-glow ambient-glow--purple" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--crimson" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="../" class="brand" aria-label="Funtastic Shadow Home">
+        <div class="brand-avatar">
+          <img src="../assets/lynx.webp" alt="Funtastic Shadow" />
+        </div>
+        <span class="brand-name">FUNTASTIC SHADOW</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../" class="nav-link">Home</a>
+        <a href="../heroes/" class="nav-link">Heroes</a>
+        <a href="../quiz/" class="nav-link is-active" aria-current="page">Quiz</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="../" class="mobile-link">Home</a>
+      <a href="../heroes/" class="mobile-link">Heroes</a>
+      <a href="../quiz/" class="mobile-link is-active" aria-current="page">Quiz</a>
+    </div>
+  </header>
+
+  
+  <main>
+    <section class="page-banner-head">
+      <div class="container">
+        <span class="eyebrow">FUN CORNER</span>
+        <h1 class="page-banner-title">HERO QUIZ ARENA &amp; RANDOM HERO SPIN</h1>
+        <p class="page-banner-sub">Match your playstyle to your main Shadow Fight 4 champion, test your lore knowledge, guess quotes, or spin a random 3v3 squad.</p>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="fun-grid">
+          <div class="fun-card" id="quizCard">
+            <div class="fun-card-head">
+              <span class="tag tag--gold">INTERACTIVE QUIZ ARENA</span>
+              <h2>Hero Quiz Challenges</h2>
+              <p class="fun-sub">Switch modes to find your main hero, test your SF4 lore trivia, guess quotes, or identify darkened silhouettes.</p>
+            </div>
+
+            <div class="quiz-mode-tabs" role="tablist" aria-label="Quiz Modes">
+              <button type="button" class="quiz-mode-tab is-active" data-quiz-mode="match" role="tab" aria-selected="true">Find Your Hero</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="trivia" role="tab" aria-selected="false">SF4 Trivia</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="quote" role="tab" aria-selected="false">Guess Quote</button>
+              <button type="button" class="quiz-mode-tab" data-quiz-mode="silhouette" role="tab" aria-selected="false">Silhouette</button>
+            </div>
+
+            <div id="quizBody"></div>
+          </div>
+
+          <div class="fun-card fun-card--daily" id="dailyHeroCard">
+            <div class="fun-card-head">
+              <span class="tag">DAILY SPOTLIGHT</span>
+              <h2>Random Hero of the Day</h2>
+              <p class="fun-sub">Discover a featured Shadow Tournament fighter or spin to roll someone new.</p>
+            </div>
+            <div id="dailyHeroBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head section-head--wrap">
+          <div>
+            <span class="eyebrow">QUICK CHAMPION LINKS</span>
+            <h2 class="section-title">EXPLORE POPULAR HERO PAGES</h2>
+          </div>
+          <a href="../heroes/" class="btn btn--ghost btn--sm">All 31 Heroes &rarr;</a>
+        </div>
+        <div class="hero-quick-links-grid">
+          
+            <a href="../heroes/itu/" class="hero-quick-pill">
+              <img src="../assets/heroes/itu.webp" alt="Itu" loading="lazy" />
+              <span>Itu</span>
+            </a>
+            <a href="../heroes/ironclad/" class="hero-quick-pill">
+              <img src="../assets/heroes/ironclad.webp" alt="Ironclad" loading="lazy" />
+              <span>Ironclad</span>
+            </a>
+            <a href="../heroes/marcus/" class="hero-quick-pill">
+              <img src="../assets/heroes/marcus.webp" alt="Marcus" loading="lazy" />
+              <span>Marcus</span>
+            </a>
+            <a href="../heroes/king-of-the-legion/" class="hero-quick-pill">
+              <img src="../assets/heroes/king-of-the-legion.webp" alt="King of the Legion" loading="lazy" />
+              <span>King of the Legion</span>
+            </a>
+            <a href="../heroes/lynx/" class="hero-quick-pill">
+              <img src="../assets/heroes/lynx.webp" alt="Lynx" loading="lazy" />
+              <span>Lynx</span>
+            </a>
+            <a href="../heroes/widow/" class="hero-quick-pill">
+              <img src="../assets/heroes/widow.webp" alt="Widow" loading="lazy" />
+              <span>Widow</span>
+            </a>
+            <a href="../heroes/jack-bulwark/" class="hero-quick-pill">
+              <img src="../assets/heroes/jack-bulwark.webp" alt="Jack Bulwark" loading="lazy" />
+              <span>Jack Bulwark</span>
+            </a>
+            <a href="../heroes/shang/" class="hero-quick-pill">
+              <img src="../assets/heroes/shang.webp" alt="Shang" loading="lazy" />
+              <span>Shang</span>
+            </a>
+            <a href="../heroes/sarge/" class="hero-quick-pill">
+              <img src="../assets/heroes/sarge.webp" alt="Sarge" loading="lazy" />
+              <span>Sarge</span>
+            </a>
+            <a href="../heroes/butcher/" class="hero-quick-pill">
+              <img src="../assets/heroes/butcher.webp" alt="Butcher" loading="lazy" />
+              <span>Butcher</span>
+            </a>
+            <a href="../heroes/nonna/" class="hero-quick-pill">
+              <img src="../assets/heroes/nonna.png" alt="Nonna" loading="lazy" />
+              <span>Nonna</span>
+            </a>
+            <a href="../heroes/june/" class="hero-quick-pill">
+              <img src="../assets/heroes/june.webp" alt="June" loading="lazy" />
+              <span>June</span>
+            </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">FUNTASTIC SHADOW</span>
+        <span class="footer-tagline">Shadow Fight 4: Arena Hero Guide &amp; Quiz &bull; Hero data from Shadow Fight Fandom</span>
+      </div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../heroes/">Heroes</a>
+        <a href="../quiz/">Quiz</a>
+        <a href="https://www.youtube.com/@FunTasticShadow" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://discord.gg/R6vhmKpXAW" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="mailto:funtastic.connect@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../data.js"></script>
+  <script src="../heroes-data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

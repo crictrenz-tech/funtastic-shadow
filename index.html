@@ -1,34 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <title>Funtastic Shadow — Shadow Fight 4: Arena Heroes &amp; Quiz</title>
-  <meta name="description" content="Shadow Fight 4: Arena — every hero's story, best moves, strengths, weaknesses, and a fun hero quiz all in one place." />
+  <title>Funtastic Shadow — Shadow Fight 4: Arena Heroes, Lore &amp; Quiz</title>
+  <meta name="description" content="Dedicated Shadow Fight 4: Arena hero guides, combat power stats, family relationships, talent trees, skins, voice lines, and interactive hero quizzes." />
+  <link rel="canonical" href="https://funtasticshadow.com/" />
+  <meta property="og:site_name" content="Funtastic Shadow" />
+  <meta property="og:title" content="Funtastic Shadow — Shadow Fight 4: Arena Heroes, Lore &amp; Quiz" />
+  <meta property="og:description" content="Dedicated Shadow Fight 4: Arena hero guides, combat power stats, family relationships, talent trees, skins, voice lines, and interactive hero quizzes." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://funtasticshadow.com/" />
+  <meta property="og:image" content="https://funtasticshadow.com/assets/loading-screen-2.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Funtastic Shadow — Shadow Fight 4: Arena Heroes, Lore &amp; Quiz" />
+  <meta name="twitter:description" content="Dedicated Shadow Fight 4: Arena hero guides, combat power stats, family relationships, talent trees, skins, voice lines, and interactive hero quizzes." />
+  <meta name="twitter:image" content="https://funtasticshadow.com/assets/loading-screen-2.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Funtastic Shadow","url":"https://funtasticshadow.com/","description":"Shadow Fight 4: Arena hero database, guides, voice lines, and quiz."}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="ambient-glow ambient-glow--purple" aria-hidden="true"></div>
   <div class="ambient-glow ambient-glow--crimson" aria-hidden="true"></div>
 
-  <!-- Step 1: Simple Header (Site Name on Left, 3 Menu Items on Right) -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Funtastic Shadow Home">
+      <a href="./" class="brand" aria-label="Funtastic Shadow Home">
         <div class="brand-avatar">
-          <img src="assets/lynx.webp" alt="Funtastic Shadow" />
+          <img src="./assets/lynx.webp" alt="Funtastic Shadow" />
         </div>
         <span class="brand-name">FUNTASTIC SHADOW</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#heroes" class="nav-link">Heroes</a>
-        <a href="#quiz" class="nav-link">Quiz</a>
+        <a href="./" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="./heroes/" class="nav-link">Heroes</a>
+        <a href="./quiz/" class="nav-link">Quiz</a>
       </nav>
 
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
@@ -37,14 +48,14 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#home" class="mobile-link">Home</a>
-      <a href="#heroes" class="mobile-link">Heroes</a>
-      <a href="#quiz" class="mobile-link">Quiz</a>
+      <a href="./" class="mobile-link is-active" aria-current="page">Home</a>
+      <a href="./heroes/" class="mobile-link">Heroes</a>
+      <a href="./quiz/" class="mobile-link">Quiz</a>
     </div>
   </header>
 
+  
   <main>
-    <!-- Step 2 (Part A): Creative Home Intro -->
     <section class="intro-section" id="home">
       <div class="intro-bg-layer" aria-hidden="true">
         <img src="assets/hero-bg.png" alt="" class="intro-bg-img" />
@@ -59,27 +70,27 @@
           </div>
           <h1 class="intro-title">EVERY HERO&rsquo;S MOVES, STATS &amp; FUN QUIZ IN ONE PLACE</h1>
           <p class="intro-lead">
-            Captured across timelines by the <strong>Shadow Mind</strong> and thrust into the Shadow Tournament—explore all <strong>31 heroes</strong> with their story, best moves, talent trees, popularity ratings, and an interactive hero quiz.
+            Captured across timelines by the <strong>Shadow Mind</strong> and thrust into the Shadow Tournament&mdash;explore dedicated guides for all <strong>31 heroes</strong> with lore, combat power %, talent builds, voice lines, and an interactive quiz.
           </p>
 
           <div class="home-faction-strip" aria-label="Quick jump by faction">
-            <button type="button" class="home-faction-chip" data-jump-faction="Legion">
-              <img src="assets/icons/Legioniconsf4.png" alt="" />
+            <a href="heroes/?faction=Legion" class="home-faction-chip">
+              <img src="assets/icons/Legioniconsf4.png" alt="Legion" />
               <span><strong>Legion</strong> &bull; 10 Heroes</span>
-            </button>
-            <button type="button" class="home-faction-chip" data-jump-faction="Dynasty">
-              <img src="assets/icons/Dynastyiconsf4.png" alt="" />
+            </a>
+            <a href="heroes/?faction=Dynasty" class="home-faction-chip">
+              <img src="assets/icons/Dynastyiconsf4.png" alt="Dynasty" />
               <span><strong>Dynasty</strong> &bull; 11 Heroes</span>
-            </button>
-            <button type="button" class="home-faction-chip" data-jump-faction="Heralds">
-              <img src="assets/icons/Heraldiconsf4.png" alt="" />
+            </a>
+            <a href="heroes/?faction=Heralds" class="home-faction-chip">
+              <img src="assets/icons/Heraldiconsf4.png" alt="Heralds" />
               <span><strong>Heralds</strong> &bull; 10 Heroes</span>
-            </button>
+            </a>
           </div>
 
           <div class="intro-actions">
-            <a href="#heroes" class="btn btn--primary">Explore All 31 Heroes</a>
-            <a href="#quiz" class="btn btn--ghost">Take the Hero Quiz</a>
+            <a href="heroes/" class="btn btn--primary">Explore All 31 Heroes</a>
+            <a href="quiz/" class="btn btn--ghost">Take the Hero Quiz</a>
           </div>
         </div>
 
@@ -97,111 +108,269 @@
               </div>
             </div>
             <div class="intro-stats-strip">
-              <div><strong>31</strong><span>Champions</span></div>
+              <div><strong>31</strong><span>Hero Pages</span></div>
               <div><strong>3</strong><span>Factions</span></div>
               <div><strong>6</strong><span>Talent Tiers</span></div>
-              <div><strong>Quiz</strong><span>+ Daily Spin</span></div>
+              <div><strong>963</strong><span>Voice Clips</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Step 2 (Part B): Hero Cards (Name + Small Picture + 1-Line Fun Fact) -->
-    <section class="section section--alt" id="heroes">
+    <section class="section section--alt" id="featured-heroes">
       <div class="container">
         <div class="section-head section-head--wrap">
           <div>
-            <span class="eyebrow">ALL 31 CHAMPIONS</span>
-            <h2 class="section-title">HERO CARDS</h2>
-            <p class="section-subtitle">Click any hero card to open their Story, Best Move, Strengths, and Weaknesses.</p>
+            <span class="eyebrow">TOP RATED CHAMPIONS</span>
+            <h2 class="section-title">FEATURED HERO PROFILES</h2>
+            <p class="section-subtitle">Every champion has a dedicated SEO guide page with power ratings, family relationships, talents, skins, weapons, and voice lines.</p>
           </div>
+          <a href="heroes/" class="btn btn--ghost">View All 31 Heroes &rarr;</a>
+        </div>
 
-          <div class="hero-controls">
-            <div class="search-box">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
-              </svg>
-              <input type="search" id="heroSearch" placeholder="Search hero name..." aria-label="Search heroes" />
+        <div class="heroes-grid" id="featuredHeroesGrid">
+          
+      <a href="./heroes/itu/" class="hero-card" data-slug="itu" data-faction="Heralds">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Legendary">
+              <img src="./assets/icons/Legendary_card.png" alt="" class="mini-fandom-icon" />
+              Legendary
+            </span>
+            <span class="pop-badge" title="Fan Favorite • S-Tier">&#9733; 9.8</span>
+          </div>
+          <img src="./assets/heroes/itu.webp" alt="Itu" class="hero-card-art-img" loading="lazy" />
+        </div>
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Heraldiconsf4.png" alt="" class="mini-fandom-icon" />
+              Heralds &bull; Hard
+            </span>
+            <span role="button" tabindex="0" class="card-story-chip" data-yt-url="https://www.youtube.com/watch?v=LjLZFxpX0cA" title="Watch Itu Story in YouTube App">&#9654; Story</span>
+          </div>
+          <h3 class="hero-card-name">Itu</h3>
+          <p class="hero-card-fact">Ambassador of Infinity who bends time itself to slow enemies mid-combo.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>Fan Favorite • S-Tier</span>
+              <span class="pop-meter-score">9.8 / 10</span>
             </div>
-            <select id="heroSort" class="sort-select" aria-label="Sort heroes">
-              <option value="popular">Sort: Most Popular</option>
-              <option value="faction">Sort: By Faction</option>
-              <option value="name">Sort: A to Z</option>
-            </select>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 98%"></div>
+            </div>
           </div>
         </div>
-
-        <div class="hero-filter-bar">
-          <div class="filter-tabs hero-faction-tabs" role="tablist" aria-label="Filter heroes by faction">
-            <button class="filter-tab is-active" data-faction="all" role="tab" aria-selected="true">All (31)</button>
-            <button class="filter-tab" data-faction="Legion" role="tab" aria-selected="false">Legion (10)</button>
-            <button class="filter-tab" data-faction="Dynasty" role="tab" aria-selected="false">Dynasty (11)</button>
-            <button class="filter-tab" data-faction="Heralds" role="tab" aria-selected="false">Heralds (10)</button>
+      </a>
+    
+      <a href="./heroes/ironclad/" class="hero-card" data-slug="ironclad" data-faction="Legion">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Common">
+              <img src="./assets/icons/Common_card.png" alt="" class="mini-fandom-icon" />
+              Common
+            </span>
+            <span class="pop-badge" title="Fan Favorite • S-Tier">&#9733; 9.6</span>
           </div>
-          <span class="hero-count-label" id="heroCountLabel">Showing 31 of 31 heroes</span>
+          <img src="./assets/heroes/ironclad.webp" alt="Ironclad" class="hero-card-art-img" loading="lazy" />
         </div>
-
-        <div class="heroes-grid" id="heroesGrid">
-          <!-- Populated dynamically from heroes-data.js -->
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Legioniconsf4.png" alt="" class="mini-fandom-icon" />
+              Legion &bull; Easy
+            </span>
+            <span role="button" tabindex="0" class="card-story-chip" data-yt-url="https://www.youtube.com/watch?v=ymM-TtcnvNg" title="Watch Ironclad Story in YouTube App">&#9654; Story</span>
+          </div>
+          <h3 class="hero-card-name">Ironclad</h3>
+          <p class="hero-card-fact">Wrongly convicted and banned from weapons—so he breaks jaws using bare gauntlets.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>Fan Favorite • S-Tier</span>
+              <span class="pop-meter-score">9.6 / 10</span>
+            </div>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 96%"></div>
+            </div>
+          </div>
         </div>
-
-        <div class="empty-state" id="heroesEmpty" hidden>
-          <p>No heroes matched that search.</p>
-          <button type="button" class="btn btn--ghost btn--sm" id="resetHeroFiltersBtn">Show All Heroes</button>
+      </a>
+    
+      <a href="./heroes/marcus/" class="hero-card" data-slug="marcus" data-faction="Legion">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Epic">
+              <img src="./assets/icons/Epic_card.png" alt="" class="mini-fandom-icon" />
+              Epic
+            </span>
+            <span class="pop-badge" title="Meta Surge • S-Tier">&#9733; 9.5</span>
+          </div>
+          <img src="./assets/heroes/marcus.webp" alt="Marcus" class="hero-card-art-img" loading="lazy" />
+        </div>
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Legioniconsf4.png" alt="" class="mini-fandom-icon" />
+              Legion &bull; Normal
+            </span>
+            <span role="button" tabindex="0" class="card-story-chip" data-yt-url="https://www.youtube.com/watch?v=ZhMtCCqjpNc" title="Watch Marcus Story in YouTube App">&#9654; Story</span>
+          </div>
+          <h3 class="hero-card-name">Marcus</h3>
+          <p class="hero-card-fact">A legendary Legion general trapped between past and present by the Shadow Mind.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>Meta Surge • S-Tier</span>
+              <span class="pop-meter-score">9.5 / 10</span>
+            </div>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 95%"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+    
+      <a href="./heroes/king-of-the-legion/" class="hero-card" data-slug="king-of-the-legion" data-faction="Legion">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Legendary">
+              <img src="./assets/icons/Legendary_card.png" alt="" class="mini-fandom-icon" />
+              Legendary
+            </span>
+            <span class="pop-badge" title="Iconic Boss • A-Tier">&#9733; 9.4</span>
+          </div>
+          <img src="./assets/heroes/king-of-the-legion.webp" alt="King of the Legion" class="hero-card-art-img" loading="lazy" />
+        </div>
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Legioniconsf4.png" alt="" class="mini-fandom-icon" />
+              Legion &bull; Hard
+            </span>
+            <span role="button" tabindex="0" class="card-story-chip" data-yt-url="https://www.youtube.com/watch?v=4fZyxweeEhE" title="Watch King of the Legion Story in YouTube App">&#9654; Story</span>
+          </div>
+          <h3 class="hero-card-name">King of the Legion</h3>
+          <p class="hero-card-fact">Rises from defeat once per round with Dark Incarnation to reclaim his throne.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>Iconic Boss • A-Tier</span>
+              <span class="pop-meter-score">9.4 / 10</span>
+            </div>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 94%"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+    
+      <a href="./heroes/lynx/" class="hero-card" data-slug="lynx" data-faction="Heralds">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Epic">
+              <img src="./assets/icons/Epic_card.png" alt="" class="mini-fandom-icon" />
+              Epic
+            </span>
+            <span class="pop-badge" title="Assassin Pick • A-Tier">&#9733; 9.4</span>
+          </div>
+          <img src="./assets/heroes/lynx.webp" alt="Lynx" class="hero-card-art-img" loading="lazy" />
+        </div>
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Heraldiconsf4.png" alt="" class="mini-fandom-icon" />
+              Heralds &bull; Normal
+            </span>
+            <span role="button" tabindex="0" class="card-story-chip" data-yt-url="https://www.youtube.com/watch?v=7UmZ3TWWyEs" title="Watch Lynx Story in YouTube App">&#9654; Story</span>
+          </div>
+          <h3 class="hero-card-name">Lynx</h3>
+          <p class="hero-card-fact">Leader of the Order of Assassins who marks foes and vanishes in demonic invisibility.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>Assassin Pick • A-Tier</span>
+              <span class="pop-meter-score">9.4 / 10</span>
+            </div>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 94%"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+    
+      <a href="./heroes/widow/" class="hero-card" data-slug="widow" data-faction="Dynasty">
+        <div class="hero-card-stage">
+          <div class="hero-card-overlay-top">
+            <span class="rarity-badge rarity-badge--Epic">
+              <img src="./assets/icons/Epic_card.png" alt="" class="mini-fandom-icon" />
+              Epic
+            </span>
+            <span class="pop-badge" title="High Pick • S-Tier">&#9733; 9.3</span>
+          </div>
+          <img src="./assets/heroes/widow.webp" alt="Widow" class="hero-card-art-img" loading="lazy" />
+        </div>
+        <div class="hero-card-body">
+          <div class="hero-card-kicker-row">
+            <span class="hero-card-kicker">
+              <img src="./assets/icons/Dynastyiconsf4.png" alt="" class="mini-fandom-icon" />
+              Dynasty &bull; Normal
+            </span>
+            <div class="card-ability-icons"><img src="./assets/icons/Price_of_love.png" alt="Price of Love" title="Price of Love" class="card-ability-icon" loading="lazy" /><img src="./assets/icons/Sanguine_silk.png" alt="Sanguine Silk" title="Sanguine Silk" class="card-ability-icon" loading="lazy" /><img src="./assets/icons/Demonic_Intuition.png" alt="Demonic Intuition" title="Demonic Intuition" class="card-ability-icon" loading="lazy" /></div>
+          </div>
+          <h3 class="hero-card-name">Widow</h3>
+          <p class="hero-card-fact">A cunning shadow demon who ensnares opponents in crimson silk and deadly illusions.</p>
+          <div class="hero-pop-footer">
+            <div class="pop-meter-row">
+              <span>High Pick • S-Tier</span>
+              <span class="pop-meter-score">9.3 / 10</span>
+            </div>
+            <div class="pop-bar-track">
+              <div class="pop-bar-fill" style="width: 93%"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+    
         </div>
       </div>
     </section>
 
-    <!-- Step 4: Fun Section (Guess Your Favorite Hero Quiz + Random Hero of the Day) -->
-    <section class="section" id="quiz">
+    <section class="section" id="daily-and-quiz">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">FUN CORNER</span>
-            <h2 class="section-title">HERO QUIZ &amp; RANDOM HERO OF THE DAY</h2>
+            <span class="eyebrow">PLAY &amp; DISCOVER</span>
+            <h2 class="section-title">DAILY HERO SPIN &amp; QUIZ CHALLENGES</h2>
           </div>
         </div>
 
         <div class="fun-grid">
-          <!-- Multi-Mode Hero Quiz -->
-          <div class="fun-card" id="quizCard">
+          <div class="fun-card">
             <div class="fun-card-head">
-              <span class="tag tag--gold">INTERACTIVE QUIZ ARENA</span>
-              <h3>Hero Quiz Challenges</h3>
-              <p class="fun-sub">Switch modes to find your main hero, test your SF4 lore trivia, guess quotes, or identify darkened silhouettes.</p>
+              <span class="tag tag--gold">4 INTERACTIVE MODES</span>
+              <h3>Shadow Fight 4 Quiz Arena</h3>
+              <p class="fun-sub">Find out which SF4 champion matches your playstyle, challenge yourself on lore trivia, guess lore quotes, or test your silhouette memory.</p>
             </div>
-
-            <div class="quiz-mode-tabs" role="tablist" aria-label="Quiz Modes">
-              <button type="button" class="quiz-mode-tab is-active" data-quiz-mode="match" role="tab" aria-selected="true">Find Your Hero</button>
-              <button type="button" class="quiz-mode-tab" data-quiz-mode="trivia" role="tab" aria-selected="false">SF4 Trivia</button>
-              <button type="button" class="quiz-mode-tab" data-quiz-mode="quote" role="tab" aria-selected="false">Guess Quote</button>
-              <button type="button" class="quiz-mode-tab" data-quiz-mode="silhouette" role="tab" aria-selected="false">Silhouette</button>
-            </div>
-
-            <div id="quizBody">
-              <!-- Populated dynamically by app.js -->
+            <div class="fun-actions" style="margin-top:0.8rem;">
+              <a href="quiz/?mode=match" class="btn btn--primary btn--sm">Find Your Hero</a>
+              <a href="quiz/?mode=trivia" class="btn btn--ghost btn--sm">SF4 Trivia</a>
+              <a href="quiz/?mode=quote" class="btn btn--ghost btn--sm">Guess Quote</a>
+              <a href="quiz/?mode=silhouette" class="btn btn--ghost btn--sm">Silhouette</a>
             </div>
           </div>
 
-          <!-- Random Hero of the Day -->
           <div class="fun-card fun-card--daily" id="dailyHeroCard">
             <div class="fun-card-head">
               <span class="tag">DAILY SPOTLIGHT</span>
               <h3>Random Hero of the Day</h3>
-              <p class="fun-sub">Discover a featured Shadow Tournament fighter or spin to roll someone new.</p>
+              <p class="fun-sub">Discover today&rsquo;s featured champion, spin for someone new, or roll a 3v3 team.</p>
             </div>
-
-            <div id="dailyHeroBody">
-              <!-- Populated dynamically by app.js -->
-            </div>
+            <div id="dailyHeroBody"></div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Minimal Clean Footer -->
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -209,9 +378,9 @@
         <span class="footer-tagline">Shadow Fight 4: Arena Hero Guide &amp; Quiz &bull; Hero data from Shadow Fight Fandom</span>
       </div>
       <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#heroes">Heroes</a>
-        <a href="#quiz">Quiz</a>
+        <a href="./">Home</a>
+        <a href="./heroes/">Heroes</a>
+        <a href="./quiz/">Quiz</a>
         <a href="https://www.youtube.com/@FunTasticShadow" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://discord.gg/R6vhmKpXAW" target="_blank" rel="noopener noreferrer">Discord</a>
         <a href="mailto:funtastic.connect@gmail.com">Contact</a>
@@ -219,30 +388,8 @@
     </div>
   </footer>
 
-  <!-- Step 3: Hero Details Pop-up Modal -->
-  <div class="modal modal--hero" id="heroModal" hidden role="dialog" aria-modal="true" aria-labelledby="heroModalName">
-    <div class="modal-backdrop" id="heroModalBackdrop"></div>
-    <div class="modal-dialog modal-dialog--hero">
-      <div class="modal-header hero-modal-header">
-        <div class="details-title-group">
-          <h3 class="details-name" id="heroModalName">Hero Name</h3>
-          <div class="hero-modal-badges" id="heroModalBadges"></div>
-        </div>
-        <div class="details-actions">
-          <button type="button" class="btn btn--ghost btn--sm" id="heroPrevBtn" aria-label="Previous Hero">&larr; Prev</button>
-          <button type="button" class="btn btn--ghost btn--sm" id="heroNextBtn" aria-label="Next Hero">Next &rarr;</button>
-          <button type="button" class="details-close" id="heroModalCloseBtn" aria-label="Close Hero Pop-up">&times;</button>
-        </div>
-      </div>
-
-      <div class="hero-modal-body" id="heroModalBody">
-        <!-- Populated dynamically when a hero card is clicked -->
-      </div>
-    </div>
-  </div>
-
-  <script src="data.js"></script>
-  <script src="heroes-data.js"></script>
-  <script src="app.js"></script>
+  <script src="./data.js"></script>
+  <script src="./heroes-data.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
